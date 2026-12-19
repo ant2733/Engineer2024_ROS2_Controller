@@ -1,0 +1,59 @@
+[0m/root/.mujoco/mujoco210/include[0m
+[01m[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:[m[K In function ‘[01m[Kuint8_t Math_Sum_8(uint8_t*, uint32_t)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:94:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+   94 |     for (int i = 0; [01;35m[Ki < Length[m[K; i++)
+      |                     [01;35m[K~~^~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:[m[K In function ‘[01m[Kuint16_t Math_Sum_16(uint16_t*, uint32_t)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:111:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  111 |     for (int i = 0; [01;35m[Ki < Length[m[K; i++)
+      |                     [01;35m[K~~^~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:[m[K In function ‘[01m[Kuint32_t Math_Sum_32(uint32_t*, uint32_t)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:128:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint32_t[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  128 |     for (int i = 0; [01;35m[Ki < Length[m[K; i++)
+      |                     [01;35m[K~~^~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:[m[K In function ‘[01m[Kvoid keyboard(GLFWwindow*, int, int, int, int)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:24:27:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kwindow[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   24 | void keyboard([01;35m[KGLFWwindow* window[m[K, int key, int scancode, int act, int mods)
+      |               [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:24:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kscancode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   24 | void keyboard(GLFWwindow* window, int key, [01;35m[Kint scancode[m[K, int act, int mods)
+      |                                            [01;35m[K~~~~^~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:24:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmods[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   24 | void keyboard(GLFWwindow* window, int key, int scancode, int act, [01;35m[Kint mods[m[K)
+      |                                                                   [01;35m[K~~~~^~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:[m[K In function ‘[01m[Kvoid mouse_button(GLFWwindow*, int, int, int)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:36:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kbutton[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   36 | void mouse_button(GLFWwindow* window, [01;35m[Kint button[m[K, int act, int mods)
+      |                                       [01;35m[K~~~~^~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:36:55:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kact[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   36 | void mouse_button(GLFWwindow* window, int button, [01;35m[Kint act[m[K, int mods)
+      |                                                   [01;35m[K~~~~^~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:36:64:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmods[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   36 | void mouse_button(GLFWwindow* window, int button, int act, [01;35m[Kint mods[m[K)
+      |                                                            [01;35m[K~~~~^~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:[m[K In function ‘[01m[Kvoid scroll(GLFWwindow*, double, double)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:84:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kwindow[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   84 | void scroll([01;35m[KGLFWwindow* window[m[K, double xoffset, double yoffset)
+      |             [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:84:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kxoffset[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   84 | void scroll(GLFWwindow* window, [01;35m[Kdouble xoffset[m[K, double yoffset)
+      |                                 [01;35m[K~~~~~~~^~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:100:18:[m[K [01;31m[Kerror: [m[Ktoo many arguments to function ‘[01m[Kvoid mju_error(const char*)[m[K’
+  100 |         [01;31m[Kmju_error("Load model error (%s): %s", xml_path_cstr, error)[m[K;
+      |         [01;31m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_sim/include/engineer_arm_sim/sim.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:1[m[K:
+[01m[K/root/.mujoco/mujoco210/include/mujoco.h:732:12:[m[K [01;36m[Knote: [m[Kdeclared here
+  732 | MJAPI void [01;36m[Kmju_error[m[K(const char* msg);
+      |            [01;36m[K^~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:90:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   90 | int main([01;35m[Kint argc[m[K, char **argv)
+      |          [01;35m[K~~~~^~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:90:27:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   90 | int main(int argc, [01;35m[Kchar **argv[m[K)
+      |                    [01;35m[K~~~~~~~^~~~[m[K
+gmake[2]: *** [CMakeFiles/sim.dir/build.make:118: CMakeFiles/sim.dir/src/sim.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/sim.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

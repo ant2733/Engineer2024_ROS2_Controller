@@ -1,0 +1,612 @@
+<robot name="rm_heavy_arm">
+  <!-- SI units. CAD pose = zero. Limits, damping and inertia are estimates. Use rm_arm.xml for closed-loop gripper control in MuJoCo. -->
+  <mujoco>
+    <compiler strippath="false" discardvisual="false" fusestatic="false" inertiafromgeom="false" />
+  </mujoco>
+  <material name="alloy">
+    <color rgba="0.71 0.76 0.82 1" />
+  </material>
+  <material name="carbon">
+    <color rgba="0.19 0.23 0.29 1" />
+  </material>
+  <material name="drive">
+    <color rgba="0.095 0.13 0.17 1" />
+  </material>
+  <material name="steel">
+    <color rgba="0.42 0.49 0.56 1" />
+  </material>
+  <material name="amber">
+    <color rgba="0.97 0.4 0.075 1" />
+  </material>
+  <material name="rubber">
+    <color rgba="0.125 0.15 0.175 1" />
+  </material>
+  <link name="base_link" />
+  <link name="shoulder">
+    <inertial>
+      <origin xyz="-0.0015175184074 -0.00010247322593 0.053961308136" rpy="0 0 0" />
+      <mass value="1.3487286822" />
+      <inertia ixx="0.0020013441474" iyy="0.0023923080332" izz="0.0015289706846" ixy="5.5146406066e-05" ixz="-8.5853275875e-05" iyz="8.2393962704e-05" />
+    </inertial>
+    <visual name="shoulder_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/shoulder_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+    <visual name="shoulder_amber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/shoulder_amber.stl" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual name="shoulder_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/shoulder_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="shoulder_drive">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/shoulder_drive.stl" />
+      </geometry>
+      <material name="drive" />
+    </visual>
+    <visual name="shoulder_steel">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/shoulder_steel.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <collision name="shoulder_contact_0">
+      <origin xyz="0 0 0.002" rpy="3.1415926536 0 1.5707963268" />
+      <geometry>
+        <box size="0.089 0.098 0.011" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_contact_1">
+      <origin xyz="0 0.002 0.066" rpy="-1.5707963268 -1.1024361395 0" />
+      <geometry>
+        <cylinder radius="0.048" length="0.081" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J1" type="revolute">
+    <parent link="base_link" />
+    <child link="shoulder" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.1415926536" upper="3.1415926536" effort="30" velocity="3" />
+    <dynamics damping="0.55" friction="0" />
+  </joint>
+  <link name="upper_arm">
+    <inertial>
+      <origin xyz="0.084707496985 0.0076766874046 0.15685738711" rpy="0 0 0" />
+      <mass value="1.0386557188" />
+      <inertia ixx="0.014124313108" iyy="0.017358862369" izz="0.0048719868366" ixy="0.00027885597246" ixz="-0.0070177105251" iyz="0.00049786594359" />
+    </inertial>
+    <visual name="upper_arm_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/upper_arm_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+    <visual name="upper_arm_amber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/upper_arm_amber.stl" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual name="upper_arm_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/upper_arm_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="upper_arm_drive">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/upper_arm_drive.stl" />
+      </geometry>
+      <material name="drive" />
+    </visual>
+    <visual name="upper_arm_steel">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/upper_arm_steel.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <collision name="upper_arm_contact_0">
+      <origin xyz="0.07370315159 0.00118675 0.1373611988" rpy="0.49248168618 0.006708156423 1.5743957476" />
+      <geometry>
+        <box size="0.068 0.052 0.2500412306" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_contact_1">
+      <origin xyz="0.14594683483 0.00235 0.27200237387" rpy="-1.5707963268 -1.1024361395 0" />
+      <geometry>
+        <cylinder radius="0.03" length="0.068" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J2" type="revolute">
+    <parent link="shoulder" />
+    <child link="upper_arm" />
+    <origin xyz="0 0 0.066" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.25" upper="1.25" effort="40" velocity="3" />
+    <dynamics damping="0.6" friction="0" />
+  </joint>
+  <link name="elbow">
+    <inertial>
+      <origin xyz="0.094866481056 3.0126354973e-05 0.021863294714" rpy="0 0 0" />
+      <mass value="0.65309105977" />
+      <inertia ixx="0.00072737541214" iyy="0.0015290601729" izz="0.0015360810505" ixy="1.4169573463e-06" ixz="-0.00010464330322" iyz="-2.0451149536e-07" />
+    </inertial>
+    <visual name="elbow_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/elbow_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+    <visual name="elbow_amber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/elbow_amber.stl" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual name="elbow_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/elbow_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="elbow_drive">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/elbow_drive.stl" />
+      </geometry>
+      <material name="drive" />
+    </visual>
+    <visual name="elbow_steel">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/elbow_steel.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <collision name="elbow_contact_0">
+      <origin xyz="0.052841220251 0 0.01473280158" rpy="1.2988889757 0 1.5707963268" />
+      <geometry>
+        <box size="0.071 0.059 0.10971326264" />
+      </geometry>
+    </collision>
+    <collision name="elbow_contact_1">
+      <origin xyz="0.11234841952 0 0.020489817749" rpy="2.0391565141 0 1.5707963268" />
+      <geometry>
+        <box size="0.076 0.07 0.056" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J3" type="revolute">
+    <parent link="upper_arm" />
+    <child link="elbow" />
+    <origin xyz="0.14594683483 0.00235 0.27200237387" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.7" upper="0.9" effort="27" velocity="3" />
+    <dynamics damping="0.45" friction="0" />
+  </joint>
+  <link name="forearm">
+    <inertial>
+      <origin xyz="0.16442624871 0.035008266935 -0.056546600813" rpy="0 0 0" />
+      <mass value="0.60621145108" />
+      <inertia ixx="0.0012070543724" iyy="0.006010086295" izz="0.0060268240358" ixy="-0.0015147326208" ixz="0.0015215069746" iyz="0.00039932175176" />
+    </inertial>
+    <visual name="forearm_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/forearm_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+    <visual name="forearm_amber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/forearm_amber.stl" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual name="forearm_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/forearm_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="forearm_drive">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/forearm_drive.stl" />
+      </geometry>
+      <material name="drive" />
+    </visual>
+    <visual name="forearm_steel">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/forearm_steel.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <collision name="forearm_contact_0">
+      <origin xyz="0.032123150562 0 -0.016251252196" rpy="2.1196968224 -0.52522447224 1.2732431018" />
+      <geometry>
+        <box size="0.046 0.047 0.059" />
+      </geometry>
+    </collision>
+    <collision name="forearm_contact_1">
+      <origin xyz="0.1061848588 0 -0.053719416982" rpy="2.3037845741 0.8302658094 2.1573189446" />
+      <geometry>
+        <cylinder radius="0.0165" length="0.108" />
+      </geometry>
+    </collision>
+    <collision name="forearm_contact_2">
+      <origin xyz="0.14544648727 0 -0.073582058555" rpy="2.1196968224 -0.52522447224 1.2732431018" />
+      <geometry>
+        <box size="0.04 0.036 0.037" />
+      </geometry>
+    </collision>
+    <collision name="forearm_contact_3">
+      <origin xyz="0.16748262722 0.010753485171 -0.076543661637" rpy="2.1196968224 -0.52522447224 1.2732431018" />
+      <geometry>
+        <box size="0.064 0.052 0.014" />
+      </geometry>
+    </collision>
+    <collision name="forearm_contact_4">
+      <origin xyz="0.24016021595 0.060798550773 -0.075212494959" rpy="0.9740905061 -0.46836018728 -3.1415926536" />
+      <geometry>
+        <cylinder radius="0.0285" length="0.047" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J4" type="revolute">
+    <parent link="elbow" />
+    <child link="forearm" />
+    <origin xyz="0.13691328133 0 0.013665774635" rpy="0 0 0" />
+    <axis xyz="0.89230973785 0 -0.45142367211" />
+    <limit lower="-2.8" upper="2.8" effort="7" velocity="5" />
+    <dynamics damping="0.12" friction="0" />
+  </joint>
+  <link name="wrist">
+    <inertial>
+      <origin xyz="-0.0052582716585 0.0013918472589 0.0037248742291" rpy="0 0 0" />
+      <mass value="0.54850645334" />
+      <inertia ixx="0.0003491631561" iyy="0.00025545173274" izz="0.00030349654102" ixy="-2.1259068065e-05" ixz="-4.0386480269e-05" iyz="-2.4378853888e-05" />
+    </inertial>
+    <visual name="wrist_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wrist_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+    <visual name="wrist_amber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wrist_amber.stl" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual name="wrist_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wrist_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="wrist_drive">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/wrist_drive.stl" />
+      </geometry>
+      <material name="drive" />
+    </visual>
+    <collision name="wrist_contact_0">
+      <origin xyz="-0.0053111557048 0 0.0026869385256" rpy="2.3037845741 0.8302658094 2.1573189446" />
+      <geometry>
+        <cylinder radius="0.0335" length="0.048" />
+      </geometry>
+    </collision>
+    <collision name="wrist_contact_1">
+      <origin xyz="-0.028511208889 0 0.014423954001" rpy="2.1196968224 -0.52522447224 1.2732431018" />
+      <geometry>
+        <box size="0.064 0.06 0.008" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J5" type="revolute">
+    <parent link="forearm" />
+    <child link="wrist" />
+    <origin xyz="0.22164272455 0.0004135955835 -0.11181522299" rpy="0 0 0" />
+    <axis xyz="0.25366426573 0.82719116699 0.50140723325" />
+    <limit lower="-1.1" upper="1.1" effort="7" velocity="5" />
+    <dynamics damping="0.12" friction="0" />
+  </joint>
+  <link name="gripper">
+    <inertial>
+      <origin xyz="0.031460749474 -0.0062978943484 -0.014607417984" rpy="0 0 0" />
+      <mass value="0.74406842447" />
+      <inertia ixx="0.00058249497937" iyy="0.00089655605287" izz="0.00082105618389" ixy="1.0348783826e-05" ixz="0.00015916362816" iyz="5.9192229527e-06" />
+    </inertial>
+    <visual name="gripper_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/gripper_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+    <visual name="gripper_amber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/gripper_amber.stl" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+    <visual name="gripper_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/gripper_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="gripper_drive">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/gripper_drive.stl" />
+      </geometry>
+      <material name="drive" />
+    </visual>
+    <visual name="gripper_rubber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/gripper_rubber.stl" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual name="gripper_steel">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/gripper_steel.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <collision name="gripper_contact_0">
+      <origin xyz="0.005084624622 6.3802474593e-06 -0.0025761607296" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.06 0.01 0.075" />
+      </geometry>
+    </collision>
+    <collision name="gripper_contact_1">
+      <origin xyz="0.031919876534 -0.0039614704551 -0.013773277128" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.068 0.054 0.076" />
+      </geometry>
+    </collision>
+    <collision name="gripper_contact_2">
+      <origin xyz="0.071820351342 -0.0066067042568 -0.032373138639" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.046 0.051 0.085" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J6" type="revolute">
+    <parent link="wrist" />
+    <child link="gripper" />
+    <origin xyz="0.013384646068 0 -0.0067713550817" rpy="0 0 0" />
+    <axis xyz="0.89230973785 0 -0.45142367211" />
+    <limit lower="-3.1415926536" upper="3.1415926536" effort="1.2" velocity="6" />
+    <dynamics damping="0.05" friction="0" />
+  </joint>
+  <link name="finger_plus">
+    <inertial>
+      <origin xyz="0.027006505121 -0.0067217293711 -0.010929137621" rpy="0 0 0" />
+      <mass value="0.038562018045" />
+      <inertia ixx="9.3286466115e-06" iyy="1.9210516471e-05" izz="1.6176441241e-05" ixy="-1.7605422836e-06" ixz="5.2018608868e-06" iyz="4.2879366019e-07" />
+    </inertial>
+    <visual name="finger_plus_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/finger_plus_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="finger_plus_rubber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/finger_plus_rubber.stl" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual name="finger_plus_steel">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/finger_plus_steel.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <collision name="finger_plus_contact_0">
+      <origin xyz="0.055909381091 -0.0072303057247 -0.023949818062" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.027 0.0274 0.0264" />
+      </geometry>
+    </collision>
+    <collision name="finger_plus_contact_1">
+      <origin xyz="0.03451524226 -0.0073184801848 -0.013073557262" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.027 0.02 0.023" />
+      </geometry>
+    </collision>
+    <collision name="finger_plus_contact_2">
+      <origin xyz="0.016096160937 -0.0086410970856 -0.0029622701168" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.027 0.018 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="jaw_plus" type="revolute">
+    <parent link="gripper" />
+    <child link="finger_plus" />
+    <origin xyz="0.084602218929 0.030250220047 -0.0609374694" rpy="0 0 0" />
+    <axis xyz="0.39804038546 0.47172710263 0.78678929339" />
+    <limit lower="-0.28" upper="0.35" effort="2" velocity="2" />
+    <dynamics damping="0.007" friction="0" />
+  </joint>
+  <link name="finger_minus">
+    <inertial>
+      <origin xyz="0.023596674632 0.0061003348631 -0.016607851264" rpy="0 0 0" />
+      <mass value="0.03938227732" />
+      <inertia ixx="8.3556439758e-06" iyy="1.9868643956e-05" izz="1.7819663368e-05" ixy="1.244765194e-06" ixz="4.3640014745e-06" iyz="-9.8109231786e-07" />
+    </inertial>
+    <visual name="finger_minus_carbon">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/finger_minus_carbon.stl" />
+      </geometry>
+      <material name="carbon" />
+    </visual>
+    <visual name="finger_minus_rubber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/finger_minus_rubber.stl" />
+      </geometry>
+      <material name="rubber" />
+    </visual>
+    <visual name="finger_minus_steel">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/finger_minus_steel.stl" />
+      </geometry>
+      <material name="steel" />
+    </visual>
+    <collision name="finger_minus_contact_0">
+      <origin xyz="0.052413826852 0.0072435318937 -0.030859329633" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.027 0.0274 0.0264" />
+      </geometry>
+    </collision>
+    <collision name="finger_minus_contact_1">
+      <origin xyz="0.030977098266 0.0073317063538 -0.020067254171" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.027 0.02 0.023" />
+      </geometry>
+    </collision>
+    <collision name="finger_minus_contact_2">
+      <origin xyz="0.0119191706 0.0086543232546 -0.011218747088" rpy="-2.3212491618 -0.90558974213 0.86991635764" />
+      <geometry>
+        <box size="0.027 0.018 0.028" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="jaw_minus" type="revolute">
+    <parent link="gripper" />
+    <child link="finger_minus" />
+    <origin xyz="0.10240793124 -0.04347685473 -0.025741684443" rpy="0 0 0" />
+    <axis xyz="-0.39804038546 -0.47172710263 -0.78678929339" />
+    <limit lower="-0.28" upper="0.35" effort="2" velocity="2" />
+    <dynamics damping="0.007" friction="0" />
+    <mimic joint="jaw_plus" multiplier="1" offset="0" />
+  </joint>
+  <link name="carriage">
+    <inertial>
+      <origin xyz="0.00011793461254 3.6867209974e-07 -5.9879063877e-05" rpy="0 0 0" />
+      <mass value="0.078439310968" />
+      <inertia ixx="1.028655098e-05" iyy="7.5348339267e-06" izz="9.9766158869e-06" ixy="7.9001969904e-07" ixz="-2.1061072113e-07" iyz="1.561896092e-06" />
+    </inertial>
+    <visual name="carriage_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/carriage_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+    <visual name="carriage_amber">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/carriage_amber.stl" />
+      </geometry>
+      <material name="amber" />
+    </visual>
+  </link>
+  <joint name="slide" type="prismatic">
+    <parent link="gripper" />
+    <child link="carriage" />
+    <origin xyz="0.085557406217 -0.0066067042568 -0.039322778986" rpy="0 0 0" />
+    <axis xyz="0.89230973785 0 -0.45142367211" />
+    <limit lower="-0.0055" upper="0.00645" effort="95" velocity="0.04" />
+    <dynamics damping="2" friction="0" />
+    <mimic joint="jaw_plus" multiplier="0.0184" offset="0" />
+  </joint>
+  <link name="rod_plus">
+    <inertial>
+      <origin xyz="0.0068028578229 -0.00074647359429 -0.0029940421712" rpy="0 0 0" />
+      <mass value="0.0054609817247" />
+      <inertia ixx="2.7758327471e-07" iyy="4.2615123346e-07" izz="3.2301603622e-07" ixy="-1.7043982716e-08" ixz="1.3331668791e-08" iyz="-7.6763685854e-08" />
+    </inertial>
+    <visual name="rod_plus_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/rod_plus_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+  </link>
+  <joint name="rod_angle_plus" type="revolute">
+    <parent link="carriage" />
+    <child link="rod_plus" />
+    <origin xyz="-0.0050042963513 0.020720998113 -0.0098917771512" rpy="0 0 0" />
+    <axis xyz="0.39804038546 0.47172710263 0.78678929339" />
+    <limit lower="-0.12" upper="0.26" effort="0.4" velocity="3" />
+    <dynamics damping="0.002" friction="0" />
+    <mimic joint="jaw_plus" multiplier="0.42" offset="0" />
+  </joint>
+  <link name="rod_minus">
+    <inertial>
+      <origin xyz="0.0064747008367 0.00074778159049 -0.0037106871987" rpy="0 0 0" />
+      <mass value="0.0054609817247" />
+      <inertia ixx="2.9413148377e-07" iyy="4.2665408361e-07" izz="3.0741792524e-07" ixy="-5.2203094017e-08" ixz="2.4900229125e-08" iyz="-5.9406183669e-08" />
+    </inertial>
+    <visual name="rod_minus_alloy">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/rod_minus_alloy.stl" />
+      </geometry>
+      <material name="alloy" />
+    </visual>
+  </link>
+  <joint name="rod_angle_minus" type="revolute">
+    <parent link="carriage" />
+    <child link="rod_minus" />
+    <origin xyz="0.0050042963513 -0.020720998113 0.0098917771512" rpy="0 0 0" />
+    <axis xyz="-0.39804038546 -0.47172710263 -0.78678929339" />
+    <limit lower="-0.12" upper="0.26" effort="0.4" velocity="3" />
+    <dynamics damping="0.002" friction="0" />
+    <mimic joint="jaw_plus" multiplier="0.42" offset="0" />
+  </joint>
+  <link name="tcp" />
+  <joint name="tool_center" type="fixed">
+    <parent link="gripper" />
+    <child link="tcp" />
+    <origin xyz="0.14588205958 -0.0066067042568 -0.069841303425" rpy="2.0916938609 0.43446667753 1.8077671236" />
+  </joint>
+</robot>

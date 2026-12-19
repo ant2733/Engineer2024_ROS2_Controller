@@ -1,4 +1,5 @@
 // include rclcpp for ROS2
+#include <algorithm>
 #include "engineer_arm_sim/ROS2_controller_thread.hpp"
 #include "engineer_arm_sim/sim.hpp"
 
@@ -106,8 +107,10 @@ void ROS2_JointState_publisher(std::shared_ptr<rclcpp::Publisher<engineer_msg::m
     // ROS2 JointState message
     auto joint_state_msg = std::make_shared<engineer_msg::msg::JointState>();
     joint_state_msg->header.stamp = rclcpp::Clock().now();
-    joint_state_msg->header.frame_id = "engineer_arm";
-    for (int i = 0; i < m->njnt; i++) {
+    joint_state_msg->header.frame_id = "rm_arm";
+    // RM_Arm has 11 joints (J1-J6 + 5 closed-loop gripper joints); JointState holds the 6 arm joints.
+    const int num_arm_joints = std::min(6, m->njnt);
+    for (int i = 0; i < num_arm_joints; i++) {
         joint_state_msg->position[i] = d->qpos[m->jnt_qposadr[i]];
         joint_state_msg->velocity[i] = d->qvel[m->jnt_dofadr[i]];
         joint_state_msg->torque[i] = d->qfrc_applied[m->jnt_dofadr[i]];
@@ -125,12 +128,15 @@ void pos_control(const mjModel* m, mjData* d){
     //     target_pos[4] += 1.0f;
     // }
 
-    for (int i = 0; i < 6; i++) {
+    const int num_arm_joints = std::min(6, m->njnt);
+    for (int i = 0; i < num_arm_joints; i++) {
         d->qpos[m->jnt_qposadr[i]] = target_pos[i];
+        d->qvel[m->jnt_dofadr[i]] = 0.0;
+        if (i < m->nu) {
+            d->ctrl[i] = target_pos[i];
+        }
     }
 }
-//由于mujoco中使用PID控制和MIT控制的效果都不好，而且只需要做运动学仿真，所以暂时直接设置仿真中的关节角度
-void (*mjcb_control)(const mjModel* m, mjData* d) = pos_control;
 
 /**
  * @brief ROS2 controller thread function

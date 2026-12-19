@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-689d63d514d8417925b6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "engineer_msg__py",
+					"jsonFile" : "directory-engineer_msg__py-60c7a76b798ccb6c58fb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/zhongzhuang/build/engineer_msg/engineer_msg__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "engineer_msg__rs",
+					"jsonFile" : "directory-engineer_msg__rs-0df73c281c827dc3e89a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/zhongzhuang/build/engineer_msg/engineer_msg__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "engineer_msg",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_engineer_msg_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_engineer_msg_egg-d847e1ee10d061471f16.json",
+					"name" : "ament_cmake_python_build_engineer_msg_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_engineer_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_engineer_msg-9867cb8fea3e62a0965a.json",
+					"name" : "ament_cmake_python_copy_engineer_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg-a5829b07d2170a5c24cd.json",
+					"name" : "engineer_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__cpp-2928db1d7bbc08352d1e.json",
+					"name" : "engineer_msg__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "engineer_msg__py::@9b4a4aa4106ca19a14d8",
+					"jsonFile" : "target-engineer_msg__py-d51e2b1ccb94aab2abcf.json",
+					"name" : "engineer_msg__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_generator_c-d9e64c4afe8d527322cb.json",
+					"name" : "engineer_msg__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_generator_py-986d1a87ce8c01690e88.json",
+					"name" : "engineer_msg__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_c-035140ebc56cd7dde726.json",
+					"name" : "engineer_msg__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_c__pyext-6ca12fe7e0b15028b6f4.json",
+					"name" : "engineer_msg__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_cpp-b20f489a0200e138e947.json",
+					"name" : "engineer_msg__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_fastrtps_c-cc38cbbe714065f69be4.json",
+					"name" : "engineer_msg__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_fastrtps_c__pyext-c58760cda08901ca4e30.json",
+					"name" : "engineer_msg__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_fastrtps_cpp-626e81ad18b70912150d.json",
+					"name" : "engineer_msg__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_introspection_c-d961d392741dc3eadee1.json",
+					"name" : "engineer_msg__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_introspection_c__pyext-95622a5f6c6c8ade02f6.json",
+					"name" : "engineer_msg__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg__rosidl_typesupport_introspection_cpp-15f96b84f293f6c443a7.json",
+					"name" : "engineer_msg__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "engineer_msg__rs::@8a9f127f3ce040a130ff",
+					"jsonFile" : "target-engineer_msg__rs-38ac8cae2452482aee1c.json",
+					"name" : "engineer_msg__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "engineer_msg_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engineer_msg_uninstall-03f311cf23e82be7190f.json",
+					"name" : "engineer_msg_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-de3b2ece804ad591cab6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/zhongzhuang/build/engineer_msg",
+		"source" : "/zhongzhuang/engineer_msg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

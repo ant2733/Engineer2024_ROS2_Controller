@@ -1,0 +1,8 @@
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:msg/JointState.idl
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:msg/JointCommand.idl
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:msg/EndEffector.idl
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:msg/RobotArmState.idl
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:msg/SucketState.idl
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:msg/LiftState.idl
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:srv/FSMCommand.idl
+/zhongzhuang/build/engineer_msg/rosidl_adapter/engineer_msg:srv/FSMState.idl

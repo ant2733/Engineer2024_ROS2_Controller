@@ -8,5 +8,7 @@
 #include "engineer_msg/msg/joint_command.hpp"
 #include <iostream>
 #include "engineer_arm_sim/alg_pid.h"
+#include "mujoco.h"
 
 void ROS2_controller_thread_func();
+void pos_control(const mjModel* m, mjData* d);

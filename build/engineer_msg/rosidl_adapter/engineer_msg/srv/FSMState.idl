@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from engineer_msg/srv/FSMState.srv
+// generated code does not contain a copyright notice
+
+
+module engineer_msg {
+  module srv {
+    struct FSMState_Request {
+      string get;
+    };
+    struct FSMState_Response {
+      string status_now;
+    };
+  };
+};

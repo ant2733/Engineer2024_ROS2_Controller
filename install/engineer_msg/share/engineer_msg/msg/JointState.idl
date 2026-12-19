@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from engineer_msg/msg/JointState.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module engineer_msg {
+  module msg {
+    typedef double double__6[6];
+    struct JointState {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "The position of six joints of the robot")
+      double__6 position;
+
+      @verbatim (language="comment", text=
+        "The velocity of six joints of the robot")
+      double__6 velocity;
+
+      @verbatim (language="comment", text=
+        "The torque of six joints of the robot")
+      double__6 torque;
+
+      @verbatim (language="comment", text=
+        "The temperature of six joints of the robot")
+      double__6 temperature;
+
+      @verbatim (language="comment", text=
+        "The position of lift")
+      uint8 lift_position;
+    };
+  };
+};

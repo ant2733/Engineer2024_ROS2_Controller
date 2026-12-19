@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from engineer_msg/srv/FSMCommand.srv
+// generated code does not contain a copyright notice
+
+
+module engineer_msg {
+  module srv {
+    struct FSMCommand_Request {
+      string command;
+    };
+    struct FSMCommand_Response {
+      boolean is_successful;
+
+      string reason;
+
+      string status_now;
+    };
+  };
+};

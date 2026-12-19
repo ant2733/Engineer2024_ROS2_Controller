@@ -1,0 +1,26 @@
+// generated from rosidl_typesupport_introspection_c/resource/idl__rosidl_typesupport_introspection_c.h.em
+// with input from engineer_msg:msg/EndEffector.idl
+// generated code does not contain a copyright notice
+
+#ifndef ENGINEER_MSG__MSG__DETAIL__END_EFFECTOR__ROSIDL_TYPESUPPORT_INTROSPECTION_C_H_
+#define ENGINEER_MSG__MSG__DETAIL__END_EFFECTOR__ROSIDL_TYPESUPPORT_INTROSPECTION_C_H_
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "engineer_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h"
+
+ROSIDL_TYPESUPPORT_INTROSPECTION_C_PUBLIC_engineer_msg
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_introspection_c, engineer_msg, msg, EndEffector)();
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // ENGINEER_MSG__MSG__DETAIL__END_EFFECTOR__ROSIDL_TYPESUPPORT_INTROSPECTION_C_H_

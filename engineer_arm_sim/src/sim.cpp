@@ -92,10 +92,16 @@ int main(int argc, char **argv)
 
     // Initialize MuJoCo
     // mj_activate("your_license_key_path");
-    std::string xml_path = ament_index_cpp::get_package_share_directory("engineer_arm_sim") + "/mjcf/engineer_arm.xml";
+    std::string xml_path = ament_index_cpp::get_package_share_directory("engineer_arm_sim") + "/mjcf/rm_arm.xml";
     const char* xml_path_cstr = xml_path.c_str();
-    m = mj_loadXML(xml_path_cstr, NULL, NULL, NULL);
+    char error[1000] = "Could not load XML model";
+    m = mj_loadXML(xml_path_cstr, NULL, error, sizeof(error));
+    if (!m) {
+        std::string msg = "Load model error (" + xml_path + "): " + error;
+        mju_error(msg.c_str());
+    }
     d = mj_makeData(m);
+    mjcb_control = pos_control;
 
     // // Set simulation time step
     // model->opt.timestep = 0.001;
@@ -119,7 +125,12 @@ int main(int argc, char **argv)
     mjr_defaultContext(&con);
 
     cam.type = mjCAMERA_FREE;
-    cam.distance = 5;
+    cam.lookat[0] = 0.335;
+    cam.lookat[1] = 0.0;
+    cam.lookat[2] = 0.203;
+    cam.distance = 1.2;
+    cam.azimuth = -123.0;
+    cam.elevation = -22.0;
 
     // create scene and context
     mjv_makeScene(m, &scn, 2000);

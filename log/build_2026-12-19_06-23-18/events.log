@@ -1,0 +1,697 @@
+[0.000000] (-) TimerEvent: {}
+[0.000128] (-) JobUnselected: {'identifier': 'customctrl_serial_communication'}
+[0.000165] (-) JobUnselected: {'identifier': 'engineer_arm_controller'}
+[0.000186] (-) JobUnselected: {'identifier': 'engineer_hw'}
+[0.000205] (engineer_msg) JobQueued: {'identifier': 'engineer_msg', 'dependencies': OrderedDict()}
+[0.000234] (engineer_arm_sim) JobQueued: {'identifier': 'engineer_arm_sim', 'dependencies': OrderedDict([('engineer_msg', '/zhongzhuang/install/engineer_msg')])}
+[0.000348] (engineer_msg) JobStarted: {'identifier': 'engineer_msg'}
+[0.005991] (engineer_msg) JobProgress: {'identifier': 'engineer_msg', 'progress': 'cmake'}
+[0.006385] (engineer_msg) Command: {'cmd': ['/usr/bin/cmake', '/zhongzhuang/engineer_msg', '-DCMAKE_INSTALL_PREFIX=/zhongzhuang/install/engineer_msg'], 'cwd': '/zhongzhuang/build/engineer_msg', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_msg'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.045471] (engineer_msg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.080342] (engineer_msg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.088797] (engineer_msg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099448] (-) TimerEvent: {}
+[0.132519] (engineer_msg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.140512] (engineer_msg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.140622] (engineer_msg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.140820] (engineer_msg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.142861] (engineer_msg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199679] (-) TimerEvent: {}
+[0.211347] (engineer_msg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.216629] (engineer_msg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.216782] (engineer_msg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.216937] (engineer_msg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.218437] (engineer_msg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.299806] (-) TimerEvent: {}
+[0.312530] (engineer_msg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.362733] (engineer_msg) StdoutLine: {'line': b'-- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.378964] (engineer_msg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.381393] (engineer_msg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.385820] (engineer_msg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.392136] (engineer_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.399870] (-) TimerEvent: {}
+[0.400472] (engineer_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.415332] (engineer_msg) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.421909] (engineer_msg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.500015] (-) TimerEvent: {}
+[0.600278] (-) TimerEvent: {}
+[0.607856] (engineer_msg) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.700482] (-) TimerEvent: {}
+[0.800783] (-) TimerEvent: {}
+[0.826029] (engineer_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.900883] (-) TimerEvent: {}
+[0.911449] (engineer_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.927701] (engineer_msg) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[0.928233] (engineer_msg) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[0.945996] (engineer_msg) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[0.946156] (engineer_msg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[0.946225] (engineer_msg) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[0.946289] (engineer_msg) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[0.958902] (engineer_msg) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.001003] (-) TimerEvent: {}
+[1.031591] (engineer_msg) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.032712] (engineer_msg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.033139] (engineer_msg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.035558] (engineer_msg) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.058715] (engineer_msg) StdoutLine: {'line': b'-- Generating done\n'}
+[1.065944] (engineer_msg) StdoutLine: {'line': b'-- Build files have been written to: /zhongzhuang/build/engineer_msg\n'}
+[1.072131] (engineer_msg) CommandEnded: {'returncode': 0}
+[1.073117] (engineer_msg) JobProgress: {'identifier': 'engineer_msg', 'progress': 'build'}
+[1.073139] (engineer_msg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/zhongzhuang/build/engineer_msg', '--', '-j12', '-l12'], 'cwd': '/zhongzhuang/build/engineer_msg', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_msg'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.101222] (-) TimerEvent: {}
+[1.105171] (engineer_msg) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.112769] (engineer_msg) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[1.114440] (engineer_msg) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.119271] (engineer_msg) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_copy_engineer_msg\n'}
+[1.201418] (-) TimerEvent: {}
+[1.241870] (engineer_msg) StdoutLine: {'line': b'running egg_info\n'}
+[1.242197] (engineer_msg) StdoutLine: {'line': b'creating engineer_msg.egg-info\n'}
+[1.242291] (engineer_msg) StdoutLine: {'line': b'writing engineer_msg.egg-info/PKG-INFO\n'}
+[1.242445] (engineer_msg) StdoutLine: {'line': b'writing dependency_links to engineer_msg.egg-info/dependency_links.txt\n'}
+[1.242537] (engineer_msg) StdoutLine: {'line': b'writing top-level names to engineer_msg.egg-info/top_level.txt\n'}
+[1.242612] (engineer_msg) StdoutLine: {'line': b"writing manifest file 'engineer_msg.egg-info/SOURCES.txt'\n"}
+[1.243736] (engineer_msg) StdoutLine: {'line': b"reading manifest file 'engineer_msg.egg-info/SOURCES.txt'\n"}
+[1.243969] (engineer_msg) StdoutLine: {'line': b"writing manifest file 'engineer_msg.egg-info/SOURCES.txt'\n"}
+[1.260646] (engineer_msg) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_build_engineer_msg_egg\n'}
+[1.301636] (-) TimerEvent: {}
+[1.348566] (engineer_msg) StdoutLine: {'line': b'[  3%] Built target engineer_msg__rs\n'}
+[1.401773] (-) TimerEvent: {}
+[1.502029] (-) TimerEvent: {}
+[1.520143] (engineer_msg) StdoutLine: {'line': b'[  3%] Built target engineer_msg__cpp\n'}
+[1.526082] (engineer_msg) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.526241] (engineer_msg) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.526518] (engineer_msg) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.533733] (engineer_msg) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/end_effector__functions.c.o\x1b[0m\n'}
+[1.533968] (engineer_msg) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/joint_state__functions.c.o\x1b[0m\n'}
+[1.534047] (engineer_msg) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/robot_arm_state__functions.c.o\x1b[0m\n'}
+[1.534104] (engineer_msg) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/sucket_state__functions.c.o\x1b[0m\n'}
+[1.534160] (engineer_msg) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/srv/detail/fsm_command__functions.c.o\x1b[0m\n'}
+[1.534269] (engineer_msg) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/lift_state__functions.c.o\x1b[0m\n'}
+[1.534338] (engineer_msg) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/srv/detail/fsm_state__functions.c.o\x1b[0m\n'}
+[1.534393] (engineer_msg) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/joint_command__functions.c.o\x1b[0m\n'}
+[1.577783] (engineer_msg) StdoutLine: {'line': b'[ 17%] \x1b[32m\x1b[1mLinking C shared library libengineer_msg__rosidl_generator_c.so\x1b[0m\n'}
+[1.602144] (-) TimerEvent: {}
+[1.606566] (engineer_msg) StdoutLine: {'line': b'[ 17%] Built target engineer_msg__rosidl_generator_c\n'}
+[1.613522] (engineer_msg) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[1.614951] (engineer_msg) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.615091] (engineer_msg) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.702247] (-) TimerEvent: {}
+[1.802473] (-) TimerEvent: {}
+[1.809495] (engineer_msg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/lift_state__type_support.cpp.o\x1b[0m\n'}
+[1.809693] (engineer_msg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/joint_state__type_support.cpp.o\x1b[0m\n'}
+[1.809990] (engineer_msg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/joint_command__type_support.cpp.o\x1b[0m\n'}
+[1.810050] (engineer_msg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/end_effector__type_support.cpp.o\x1b[0m\n'}
+[1.810101] (engineer_msg) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/robot_arm_state__type_support.cpp.o\x1b[0m\n'}
+[1.810154] (engineer_msg) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/sucket_state__type_support.cpp.o\x1b[0m\n'}
+[1.810395] (engineer_msg) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/srv/fsm_command__type_support.cpp.o\x1b[0m\n'}
+[1.902660] (-) TimerEvent: {}
+[2.003659] (-) TimerEvent: {}
+[2.012149] (engineer_msg) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/joint_state__type_support.cpp.o\x1b[0m\n'}
+[2.037120] (engineer_msg) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/srv/fsm_state__type_support.cpp.o\x1b[0m\n'}
+[2.043763] (engineer_msg) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/joint_command__type_support.cpp.o\x1b[0m\n'}
+[2.044371] (engineer_msg) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/end_effector__type_support.cpp.o\x1b[0m\n'}
+[2.045226] (engineer_msg) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/joint_state__type_support.cpp.o\x1b[0m\n'}
+[2.047455] (engineer_msg) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/robot_arm_state__type_support.cpp.o\x1b[0m\n'}
+[2.064735] (engineer_msg) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/joint_command__type_support.cpp.o\x1b[0m\n'}
+[2.066081] (engineer_msg) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/sucket_state__type_support.cpp.o\x1b[0m\n'}
+[2.067331] (engineer_msg) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/lift_state__type_support.cpp.o\x1b[0m\n'}
+[2.070026] (engineer_msg) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/end_effector__type_support.cpp.o\x1b[0m\n'}
+[2.091993] (engineer_msg) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/srv/detail/fsm_command__type_support.cpp.o\x1b[0m\n'}
+[2.097644] (engineer_msg) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/robot_arm_state__type_support.cpp.o\x1b[0m\n'}
+[2.104665] (-) TimerEvent: {}
+[2.125552] (engineer_msg) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/sucket_state__type_support.cpp.o\x1b[0m\n'}
+[2.152450] (engineer_msg) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/lift_state__type_support.cpp.o\x1b[0m\n'}
+[2.154159] (engineer_msg) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/joint_state__type_support.cpp.o\x1b[0m\n'}
+[2.176276] (engineer_msg) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/joint_state__type_support.c.o\x1b[0m\n'}
+[2.180662] (engineer_msg) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/srv/fsm_command__type_support.cpp.o\x1b[0m\n'}
+[2.204794] (-) TimerEvent: {}
+[2.211727] (engineer_msg) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/srv/fsm_state__type_support.cpp.o\x1b[0m\n'}
+[2.222628] (engineer_msg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/joint_command__type_support.c.o\x1b[0m\n'}
+[2.242400] (engineer_msg) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.263269] (engineer_msg) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/end_effector__type_support.c.o\x1b[0m\n'}
+[2.288576] (engineer_msg) StdoutLine: {'line': b'[ 52%] Built target engineer_msg__rosidl_typesupport_c\n'}
+[2.300402] (engineer_msg) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/robot_arm_state__type_support.c.o\x1b[0m\n'}
+[2.303908] (engineer_msg) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/sucket_state__type_support.c.o\x1b[0m\n'}
+[2.305034] (-) TimerEvent: {}
+[2.309966] (engineer_msg) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.333700] (engineer_msg) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/lift_state__type_support.c.o\x1b[0m\n'}
+[2.339137] (engineer_msg) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/srv/detail/fsm_command__type_support.c.o\x1b[0m\n'}
+[2.341875] (engineer_msg) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/joint_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.356074] (engineer_msg) StdoutLine: {'line': b'[ 59%] Built target engineer_msg__rosidl_typesupport_cpp\n'}
+[2.364725] (engineer_msg) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/joint_command__type_support.cpp.o\x1b[0m\n'}
+[2.364994] (engineer_msg) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/srv/detail/fsm_state__type_support.c.o\x1b[0m\n'}
+[2.365174] (engineer_msg) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/joint_command__type_support_c.cpp.o\x1b[0m\n'}
+[2.376747] (engineer_msg) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/end_effector__type_support.cpp.o\x1b[0m\n'}
+[2.400199] (engineer_msg) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking C shared library libengineer_msg__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.404165] (engineer_msg) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/srv/detail/fsm_state__type_support.cpp.o\x1b[0m\n'}
+[2.405151] (-) TimerEvent: {}
+[2.415609] (engineer_msg) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/end_effector__type_support_c.cpp.o\x1b[0m\n'}
+[2.417101] (engineer_msg) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/robot_arm_state__type_support.cpp.o\x1b[0m\n'}
+[2.417365] (engineer_msg) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/robot_arm_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.429357] (engineer_msg) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/sucket_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.434615] (engineer_msg) StdoutLine: {'line': b'[ 70%] Built target engineer_msg__rosidl_typesupport_introspection_c\n'}
+[2.443303] (engineer_msg) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/lift_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.452311] (engineer_msg) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/sucket_state__type_support.cpp.o\x1b[0m\n'}
+[2.505269] (-) TimerEvent: {}
+[2.522416] (engineer_msg) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/lift_state__type_support.cpp.o\x1b[0m\n'}
+[2.605429] (-) TimerEvent: {}
+[2.659099] (engineer_msg) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/srv/detail/dds_fastrtps/fsm_command__type_support.cpp.o\x1b[0m\n'}
+[2.698269] (engineer_msg) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/srv/detail/dds_fastrtps/fsm_state__type_support.cpp.o\x1b[0m\n'}
+[2.705692] (-) TimerEvent: {}
+[2.726669] (engineer_msg) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/srv/detail/fsm_command__type_support_c.cpp.o\x1b[0m\n'}
+[2.728266] (engineer_msg) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/srv/detail/fsm_state__type_support_c.cpp.o\x1b[0m\n'}
+[2.762143] (engineer_msg) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[2.805800] (-) TimerEvent: {}
+[2.842445] (engineer_msg) StdoutLine: {'line': b'[ 79%] Built target engineer_msg__rosidl_typesupport_introspection_cpp\n'}
+[2.905948] (-) TimerEvent: {}
+[2.932183] (engineer_msg) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[2.973359] (engineer_msg) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.982814] (engineer_msg) StdoutLine: {'line': b'[ 81%] Built target engineer_msg__rosidl_typesupport_fastrtps_c\n'}
+[3.006050] (-) TimerEvent: {}
+[3.022235] (engineer_msg) StdoutLine: {'line': b'[ 81%] Built target engineer_msg__rosidl_typesupport_fastrtps_cpp\n'}
+[3.038669] (engineer_msg) StdoutLine: {'line': b'[ 81%] Built target engineer_msg\n'}
+[3.060427] (engineer_msg) StdoutLine: {'line': b'[ 82%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.106168] (-) TimerEvent: {}
+[3.206456] (-) TimerEvent: {}
+[3.306741] (-) TimerEvent: {}
+[3.407023] (-) TimerEvent: {}
+[3.507313] (-) TimerEvent: {}
+[3.607610] (-) TimerEvent: {}
+[3.645867] (engineer_msg) StdoutLine: {'line': b'[ 82%] Built target engineer_msg__py\n'}
+[3.661844] (engineer_msg) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_end_effector_s.c.o\x1b[0m\n'}
+[3.662155] (engineer_msg) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_sucket_state_s.c.o\x1b[0m\n'}
+[3.662299] (engineer_msg) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_lift_state_s.c.o\x1b[0m\n'}
+[3.662841] (engineer_msg) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_robot_arm_state_s.c.o\x1b[0m\n'}
+[3.664171] (engineer_msg) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_joint_state_s.c.o\x1b[0m\n'}
+[3.664531] (engineer_msg) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_joint_command_s.c.o\x1b[0m\n'}
+[3.664691] (engineer_msg) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/srv/_fsm_state_s.c.o\x1b[0m\n'}
+[3.666485] (engineer_msg) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/srv/_fsm_command_s.c.o\x1b[0m\n'}
+[3.707706] (-) TimerEvent: {}
+[3.754767] (engineer_msg) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/engineer_msg/libengineer_msg__rosidl_generator_py.so\x1b[0m\n'}
+[3.783409] (engineer_msg) StdoutLine: {'line': b'[ 93%] Built target engineer_msg__rosidl_generator_py\n'}
+[3.795325] (engineer_msg) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.797838] (engineer_msg) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.798881] (engineer_msg) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.807819] (-) TimerEvent: {}
+[3.866691] (engineer_msg) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.870354] (engineer_msg) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.871121] (engineer_msg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.890627] (engineer_msg) StdoutLine: {'line': b'[100%] Built target engineer_msg__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.897190] (engineer_msg) StdoutLine: {'line': b'[100%] Built target engineer_msg__rosidl_typesupport_introspection_c__pyext\n'}
+[3.897561] (engineer_msg) StdoutLine: {'line': b'[100%] Built target engineer_msg__rosidl_typesupport_c__pyext\n'}
+[3.905980] (engineer_msg) CommandEnded: {'returncode': 0}
+[3.906509] (engineer_msg) JobProgress: {'identifier': 'engineer_msg', 'progress': 'install'}
+[3.907895] (-) TimerEvent: {}
+[3.913525] (engineer_msg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/zhongzhuang/build/engineer_msg'], 'cwd': '/zhongzhuang/build/engineer_msg', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_msg'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.919996] (engineer_msg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.920209] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/rosidl_interfaces/engineer_msg\n'}
+[3.920293] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg\n'}
+[3.920359] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg\n'}
+[3.920422] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.920485] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_state.h\n'}
+[3.920547] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail\n'}
+[3.920614] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__functions.c\n'}
+[3.921126] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__functions.h\n'}
+[3.921481] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__struct.h\n'}
+[3.921547] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.h\n'}
+[3.921578] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__functions.c\n'}
+[3.921641] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__functions.h\n'}
+[3.921746] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__struct.h\n'}
+[3.921789] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.h\n'}
+[3.921843] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__functions.c\n'}
+[3.921901] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__functions.h\n'}
+[3.921933] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__struct.h\n'}
+[3.921964] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.h\n'}
+[3.922010] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__functions.c\n'}
+[3.922062] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__functions.h\n'}
+[3.922093] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__struct.h\n'}
+[3.922142] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.h\n'}
+[3.922172] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__functions.c\n'}
+[3.922220] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__functions.h\n'}
+[3.922250] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__struct.h\n'}
+[3.922304] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.h\n'}
+[3.922335] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__functions.c\n'}
+[3.922384] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__functions.h\n'}
+[3.922438] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__struct.h\n'}
+[3.922480] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.h\n'}
+[3.922509] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_command.h\n'}
+[3.922557] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/end_effector.h\n'}
+[3.922599] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/robot_arm_state.h\n'}
+[3.922630] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/sucket_state.h\n'}
+[3.922659] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/lift_state.h\n'}
+[3.922688] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv\n'}
+[3.922716] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_command.h\n'}
+[3.922763] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail\n'}
+[3.922817] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__functions.c\n'}
+[3.922848] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__functions.h\n'}
+[3.922877] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__struct.h\n'}
+[3.922917] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.h\n'}
+[3.922947] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__functions.c\n'}
+[3.922995] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__functions.h\n'}
+[3.923027] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__struct.h\n'}
+[3.923082] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.h\n'}
+[3.923111] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_state.h\n'}
+[3.923149] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/library_path.sh\n'}
+[3.923175] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/library_path.dsv\n'}
+[3.923220] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_c.so\n'}
+[3.924066] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_c.so" to ""\n'}
+[3.924120] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg\n'}
+[3.924175] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg\n'}
+[3.924208] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.924239] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail\n'}
+[3.924268] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924314] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924369] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924399] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924429] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924457] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924485] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv\n'}
+[3.924533] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail\n'}
+[3.924564] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924611] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_fastrtps_c.h\n'}
+[3.924638] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_c.so\n'}
+[3.925411] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.925443] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg\n'}
+[3.925473] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg\n'}
+[3.925502] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.925549] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_state.hpp\n'}
+[3.925605] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail\n'}
+[3.925638] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__builder.hpp\n'}
+[3.925669] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__struct.hpp\n'}
+[3.925716] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__traits.hpp\n'}
+[3.925764] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.hpp\n'}
+[3.925803] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__builder.hpp\n'}
+[3.925830] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__struct.hpp\n'}
+[3.925857] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__traits.hpp\n'}
+[3.925903] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.hpp\n'}
+[3.925952] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__builder.hpp\n'}
+[3.925993] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__struct.hpp\n'}
+[3.926042] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__traits.hpp\n'}
+[3.926091] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.hpp\n'}
+[3.926130] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__builder.hpp\n'}
+[3.926184] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__struct.hpp\n'}
+[3.926237] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__traits.hpp\n'}
+[3.926290] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.hpp\n'}
+[3.926331] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__builder.hpp\n'}
+[3.926379] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__struct.hpp\n'}
+[3.926417] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__traits.hpp\n'}
+[3.926466] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.hpp\n'}
+[3.926513] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__builder.hpp\n'}
+[3.926560] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__struct.hpp\n'}
+[3.926620] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__traits.hpp\n'}
+[3.926685] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.hpp\n'}
+[3.926727] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_command.hpp\n'}
+[3.926775] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/end_effector.hpp\n'}
+[3.926824] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/robot_arm_state.hpp\n'}
+[3.926880] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/sucket_state.hpp\n'}
+[3.926912] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/lift_state.hpp\n'}
+[3.926942] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv\n'}
+[3.926991] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_command.hpp\n'}
+[3.927045] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail\n'}
+[3.927077] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__builder.hpp\n'}
+[3.927122] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__struct.hpp\n'}
+[3.927166] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__traits.hpp\n'}
+[3.927197] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.hpp\n'}
+[3.927240] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__builder.hpp\n'}
+[3.927293] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__struct.hpp\n'}
+[3.927326] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__traits.hpp\n'}
+[3.927376] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.hpp\n'}
+[3.927425] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_state.hpp\n'}
+[3.927482] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg\n'}
+[3.927516] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg\n'}
+[3.927548] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.927597] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail\n'}
+[3.927632] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.927689] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/dds_fastrtps\n'}
+[3.927718] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.927747] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.927794] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.927840] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.927887] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.927935] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv\n'}
+[3.927964] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail\n'}
+[3.928010] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.928064] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/dds_fastrtps\n'}
+[3.928091] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.928120] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.928875] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[3.928923] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg\n'}
+[3.928970] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg\n'}
+[3.929000] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.929048] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail\n'}
+[3.929107] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_introspection_c.h\n'}
+[3.929136] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.c\n'}
+[3.929165] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_introspection_c.h\n'}
+[3.929193] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.c\n'}
+[3.929233] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_introspection_c.h\n'}
+[3.929287] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.c\n'}
+[3.929317] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_introspection_c.h\n'}
+[3.929346] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.c\n'}
+[3.929392] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_introspection_c.h\n'}
+[3.929439] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.c\n'}
+[3.929496] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_introspection_c.h\n'}
+[3.929527] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.c\n'}
+[3.929556] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv\n'}
+[3.929585] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail\n'}
+[3.929635] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_introspection_c.h\n'}
+[3.929686] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.c\n'}
+[3.929723] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_introspection_c.h\n'}
+[3.929756] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.c\n'}
+[3.929783] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_c.so\n'}
+[3.930636] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.930665] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_c.so\n'}
+[3.931430] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_c.so" to ""\n'}
+[3.931468] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg\n'}
+[3.931505] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg\n'}
+[3.931534] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail\n'}
+[3.931562] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.931592] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.cpp\n'}
+[3.931623] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.931669] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.cpp\n'}
+[3.931736] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.931766] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.cpp\n'}
+[3.931795] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.931824] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.cpp\n'}
+[3.931877] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.931907] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.cpp\n'}
+[3.931947] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.931976] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.cpp\n'}
+[3.932003] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv\n'}
+[3.932051] (engineer_msg) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail\n'}
+[3.932080] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.932129] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.cpp\n'}
+[3.932155] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.932183] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.cpp\n'}
+[3.932227] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_cpp.so\n'}
+[3.932995] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[3.933042] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_cpp.so\n'}
+[3.933765] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_cpp.so" to ""\n'}
+[3.933813] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/pythonpath.sh\n'}
+[3.933851] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/pythonpath.dsv\n'}
+[3.933895] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info\n'}
+[3.933934] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[3.933982] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[3.934029] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[3.934078] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[3.934109] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg\n'}
+[3.934155] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/__init__.py\n'}
+[3.934184] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg\n'}
+[3.934229] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_state.py\n'}
+[3.934276] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_state_s.c\n'}
+[3.934306] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_command.py\n'}
+[3.934360] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_command_s.c\n'}
+[3.934389] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_end_effector.py\n'}
+[3.934417] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_end_effector_s.c\n'}
+[3.934468] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_robot_arm_state.py\n'}
+[3.934508] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_robot_arm_state_s.c\n'}
+[3.934535] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_sucket_state.py\n'}
+[3.934578] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_sucket_state_s.c\n'}
+[3.934627] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_lift_state.py\n'}
+[3.934678] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_lift_state_s.c\n'}
+[3.934730] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/__init__.py\n'}
+[3.934779] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv\n'}
+[3.934806] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_command.py\n'}
+[3.934862] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_command_s.c\n'}
+[3.934918] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_state.py\n'}
+[3.934967] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_state_s.c\n'}
+[3.935018] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/__init__.py\n'}
+[3.935063] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.935136] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.935205] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_c.c\n'}
+[3.935273] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/libengineer_msg__rosidl_generator_py.so\n'}
+[3.935363] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.935425] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.935489] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.965887] (engineer_msg) StdoutLine: {'line': b"Listing '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg'...\n"}
+[3.966024] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/__init__.py'...\n"}
+[3.966093] (engineer_msg) StdoutLine: {'line': b"Listing '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg'...\n"}
+[3.966156] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/__init__.py'...\n"}
+[3.966223] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_end_effector.py'...\n"}
+[3.966290] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_command.py'...\n"}
+[3.966349] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_state.py'...\n"}
+[3.966407] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_lift_state.py'...\n"}
+[3.966467] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_robot_arm_state.py'...\n"}
+[3.966525] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_sucket_state.py'...\n"}
+[3.966583] (engineer_msg) StdoutLine: {'line': b"Listing '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv'...\n"}
+[3.966654] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/__init__.py'...\n"}
+[3.966836] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_command.py'...\n"}
+[3.966962] (engineer_msg) StdoutLine: {'line': b"Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_state.py'...\n"}
+[3.969336] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.969521] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.969751] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.970037] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.970790] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.970975] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.971040] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_py.so\n'}
+[3.971270] (engineer_msg) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_py.so" to ""\n'}
+[3.971339] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/rust_packages/engineer_msg\n'}
+[3.971462] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust\n'}
+[3.971495] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src\n'}
+[3.971525] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/msg.rs\n'}
+[3.971577] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/msg\n'}
+[3.971613] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/msg/rmw.rs\n'}
+[3.971667] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/srv.rs\n'}
+[3.971696] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/srv\n'}
+[3.971724] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/srv/rmw.rs\n'}
+[3.971773] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/lib.rs\n'}
+[3.971805] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/Cargo.toml\n'}
+[3.971869] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/build.rs\n'}
+[3.971900] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointState.idl\n'}
+[3.971931] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointCommand.idl\n'}
+[3.971959] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/EndEffector.idl\n'}
+[3.971986] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/RobotArmState.idl\n'}
+[3.972030] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/SucketState.idl\n'}
+[3.972088] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/LiftState.idl\n'}
+[3.972118] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand.idl\n'}
+[3.972147] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState.idl\n'}
+[3.972176] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointState.msg\n'}
+[3.972204] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointCommand.msg\n'}
+[3.972248] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/EndEffector.msg\n'}
+[3.972305] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/RobotArmState.msg\n'}
+[3.972333] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/SucketState.msg\n'}
+[3.972361] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/LiftState.msg\n'}
+[3.972388] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand.srv\n'}
+[3.972415] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand_Request.msg\n'}
+[3.972467] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand_Response.msg\n'}
+[3.972496] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState.srv\n'}
+[3.972534] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState_Request.msg\n'}
+[3.972574] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState_Response.msg\n'}
+[3.972605] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/package_run_dependencies/engineer_msg\n'}
+[3.972634] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/parent_prefix_path/engineer_msg\n'}
+[3.972674] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/ament_prefix_path.sh\n'}
+[3.972712] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/ament_prefix_path.dsv\n'}
+[3.972750] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/path.sh\n'}
+[3.972792] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/path.dsv\n'}
+[3.972842] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.bash\n'}
+[3.972871] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.sh\n'}
+[3.972922] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.zsh\n'}
+[3.972949] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.dsv\n'}
+[3.972976] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/package.dsv\n'}
+[3.973024] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/packages/engineer_msg\n'}
+[3.973052] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_cExport.cmake\n'}
+[3.973108] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.973158] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.973243] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.973300] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_cppExport.cmake\n'}
+[3.973378] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.973444] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.973488] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.973547] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.973590] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cExport.cmake\n'}
+[3.973655] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.973712] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.973775] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.973818] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cppExport.cmake\n'}
+[3.973874] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.973920] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_pyExport.cmake\n'}
+[3.973979] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.974022] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake-extras.cmake\n'}
+[3.974067] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.974106] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.974157] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.974186] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.974235] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.974263] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.974314] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[3.974344] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msgConfig.cmake\n'}
+[3.974388] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msgConfig-version.cmake\n'}
+[3.974430] (engineer_msg) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/package.xml\n'}
+[3.976057] (engineer_msg) CommandEnded: {'returncode': 0}
+[3.990420] (engineer_msg) JobEnded: {'identifier': 'engineer_msg', 'rc': 0}
+[3.990925] (engineer_arm_sim) JobStarted: {'identifier': 'engineer_arm_sim'}
+[3.996376] (engineer_arm_sim) JobProgress: {'identifier': 'engineer_arm_sim', 'progress': 'cmake'}
+[3.996698] (engineer_arm_sim) Command: {'cmd': ['/usr/bin/cmake', '/zhongzhuang/engineer_arm_sim', '-DCMAKE_INSTALL_PREFIX=/zhongzhuang/install/engineer_arm_sim'], 'cwd': '/zhongzhuang/build/engineer_arm_sim', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_arm_sim'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/opt/ros/humble')]), 'shell': False}
+[4.008028] (-) TimerEvent: {}
+[4.039104] (engineer_arm_sim) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[4.074725] (engineer_arm_sim) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.082984] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.108139] (-) TimerEvent: {}
+[4.135463] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.140845] (engineer_arm_sim) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.140987] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.141086] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[4.143024] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[4.208316] (-) TimerEvent: {}
+[4.210079] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.215094] (engineer_arm_sim) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.215209] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.215438] (engineer_arm_sim) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.216884] (engineer_arm_sim) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[4.307349] (engineer_arm_sim) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.308521] (-) TimerEvent: {}
+[4.361339] (engineer_arm_sim) StdoutLine: {'line': b'-- Found ament_index_cpp: 1.4.1 (/opt/ros/humble/share/ament_index_cpp/cmake)\n'}
+[4.362240] (engineer_arm_sim) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[4.381202] (engineer_arm_sim) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.383623] (engineer_arm_sim) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.388017] (engineer_arm_sim) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.394330] (engineer_arm_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.402687] (engineer_arm_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.408715] (-) TimerEvent: {}
+[4.425967] (engineer_arm_sim) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[4.427275] (engineer_arm_sim) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.484559] (engineer_arm_sim) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.501632] (engineer_arm_sim) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[4.508811] (-) TimerEvent: {}
+[4.524920] (engineer_arm_sim) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.529242] (engineer_arm_sim) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.584587] (engineer_arm_sim) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.584746] (engineer_arm_sim) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.608915] (-) TimerEvent: {}
+[4.640356] (engineer_arm_sim) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[4.641389] (engineer_arm_sim) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.672154] (engineer_arm_sim) StderrLine: {'line': b'\x1b[0m/root/.mujoco/mujoco210/include\x1b[0m\n'}
+[4.672299] (engineer_arm_sim) StdoutLine: {'line': b'-- MuJoCo root dir: /root/.mujoco/mujoco210\n'}
+[4.674234] (engineer_arm_sim) StdoutLine: {'line': b'-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   \n'}
+[4.695038] (engineer_arm_sim) StdoutLine: {'line': b'-- Found GLEW: /usr/include (found version "2.2.0") \n'}
+[4.695640] (engineer_arm_sim) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[4.702278] (engineer_arm_sim) StdoutLine: {'line': b'-- Found engineer_msg: 0.0.0 (/zhongzhuang/install/engineer_msg/share/engineer_msg/cmake)\n'}
+[4.709036] (-) TimerEvent: {}
+[4.718305] (engineer_arm_sim) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.765100] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[4.766186] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[4.766328] (engineer_arm_sim) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /zhongzhuang/engineer_arm_sim/include\n'}
+[4.766397] (engineer_arm_sim) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[4.767290] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[4.767500] (engineer_arm_sim) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[4.767571] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[4.767855] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.768030] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[4.768962] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[4.768993] (engineer_arm_sim) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[4.769181] (engineer_arm_sim) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.769787] (engineer_arm_sim) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.776297] (engineer_arm_sim) StdoutLine: {'line': b'-- Generating done\n'}
+[4.778337] (engineer_arm_sim) StdoutLine: {'line': b'-- Build files have been written to: /zhongzhuang/build/engineer_arm_sim\n'}
+[4.783711] (engineer_arm_sim) CommandEnded: {'returncode': 0}
+[4.784579] (engineer_arm_sim) JobProgress: {'identifier': 'engineer_arm_sim', 'progress': 'build'}
+[4.784630] (engineer_arm_sim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/zhongzhuang/build/engineer_arm_sim', '--', '-j12', '-l12'], 'cwd': '/zhongzhuang/build/engineer_arm_sim', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_arm_sim'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/opt/ros/humble')]), 'shell': False}
+[4.809161] (-) TimerEvent: {}
+[4.822354] (engineer_arm_sim) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/sim.dir/src/ROS2_controller_thread.cpp.o\x1b[0m\n'}
+[4.822511] (engineer_arm_sim) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/sim.dir/src/drv_math.cpp.o\x1b[0m\n'}
+[4.823843] (engineer_arm_sim) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/sim.dir/src/alg_pid.cpp.o\x1b[0m\n'}
+[4.823966] (engineer_arm_sim) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/sim.dir/src/sim.cpp.o\x1b[0m\n'}
+[4.887218] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kuint8_t Math_Sum_8(uint8_t*, uint32_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.887400] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:94:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[4.887469] (engineer_arm_sim) StderrLine: {'line': b'   94 |     for (int i = 0; \x1b[01;35m\x1b[Ki < Length\x1b[m\x1b[K; i++)\n'}
+[4.887520] (engineer_arm_sim) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K~~^~~~~~~~\x1b[m\x1b[K\n'}
+[4.887580] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kuint16_t Math_Sum_16(uint16_t*, uint32_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.887651] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:111:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[4.887708] (engineer_arm_sim) StderrLine: {'line': b'  111 |     for (int i = 0; \x1b[01;35m\x1b[Ki < Length\x1b[m\x1b[K; i++)\n'}
+[4.887756] (engineer_arm_sim) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K~~^~~~~~~~\x1b[m\x1b[K\n'}
+[4.887803] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kuint32_t Math_Sum_32(uint32_t*, uint32_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.887855] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/drv_math.cpp:128:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kuint32_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wsign-compare\x1b[m\x1b[K]\n'}
+[4.887906] (engineer_arm_sim) StderrLine: {'line': b'  128 |     for (int i = 0; \x1b[01;35m\x1b[Ki < Length\x1b[m\x1b[K; i++)\n'}
+[4.887952] (engineer_arm_sim) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K~~^~~~~~~~\x1b[m\x1b[K\n'}
+[4.909274] (-) TimerEvent: {}
+[5.009642] (-) TimerEvent: {}
+[5.109980] (-) TimerEvent: {}
+[5.210315] (-) TimerEvent: {}
+[5.310649] (-) TimerEvent: {}
+[5.410989] (-) TimerEvent: {}
+[5.511328] (-) TimerEvent: {}
+[5.611664] (-) TimerEvent: {}
+[5.711998] (-) TimerEvent: {}
+[5.812356] (-) TimerEvent: {}
+[5.912788] (-) TimerEvent: {}
+[6.013172] (-) TimerEvent: {}
+[6.066148] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid keyboard(GLFWwindow*, int, int, int, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.066309] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:24:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kwindow\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.066382] (engineer_arm_sim) StderrLine: {'line': b'   24 | void keyboard(\x1b[01;35m\x1b[KGLFWwindow* window\x1b[m\x1b[K, int key, int scancode, int act, int mods)\n'}
+[6.066541] (engineer_arm_sim) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[6.066617] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:24:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kscancode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.066682] (engineer_arm_sim) StderrLine: {'line': b'   24 | void keyboard(GLFWwindow* window, int key, \x1b[01;35m\x1b[Kint scancode\x1b[m\x1b[K, int act, int mods)\n'}
+[6.066742] (engineer_arm_sim) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[6.066891] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:24:71:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmods\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.066973] (engineer_arm_sim) StderrLine: {'line': b'   24 | void keyboard(GLFWwindow* window, int key, int scancode, int act, \x1b[01;35m\x1b[Kint mods\x1b[m\x1b[K)\n'}
+[6.067049] (engineer_arm_sim) StderrLine: {'line': b'      |                                                                   \x1b[01;35m\x1b[K~~~~^~~~\x1b[m\x1b[K\n'}
+[6.067114] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid mouse_button(GLFWwindow*, int, int, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.067174] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:36:43:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kbutton\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.067233] (engineer_arm_sim) StderrLine: {'line': b'   36 | void mouse_button(GLFWwindow* window, \x1b[01;35m\x1b[Kint button\x1b[m\x1b[K, int act, int mods)\n'}
+[6.067291] (engineer_arm_sim) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[6.067348] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:36:55:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kact\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.067406] (engineer_arm_sim) StderrLine: {'line': b'   36 | void mouse_button(GLFWwindow* window, int button, \x1b[01;35m\x1b[Kint act\x1b[m\x1b[K, int mods)\n'}
+[6.067463] (engineer_arm_sim) StderrLine: {'line': b'      |                                                   \x1b[01;35m\x1b[K~~~~^~~\x1b[m\x1b[K\n'}
+[6.067520] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:36:64:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmods\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.067578] (engineer_arm_sim) StderrLine: {'line': b'   36 | void mouse_button(GLFWwindow* window, int button, int act, \x1b[01;35m\x1b[Kint mods\x1b[m\x1b[K)\n'}
+[6.067640] (engineer_arm_sim) StderrLine: {'line': b'      |                                                            \x1b[01;35m\x1b[K~~~~^~~~\x1b[m\x1b[K\n'}
+[6.067699] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid scroll(GLFWwindow*, double, double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.067765] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:84:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kwindow\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.067825] (engineer_arm_sim) StderrLine: {'line': b'   84 | void scroll(\x1b[01;35m\x1b[KGLFWwindow* window\x1b[m\x1b[K, double xoffset, double yoffset)\n'}
+[6.067881] (engineer_arm_sim) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[6.067939] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:84:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kxoffset\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.067996] (engineer_arm_sim) StderrLine: {'line': b'   84 | void scroll(GLFWwindow* window, \x1b[01;35m\x1b[Kdouble xoffset\x1b[m\x1b[K, double yoffset)\n'}
+[6.068052] (engineer_arm_sim) StderrLine: {'line': b'      |                                 \x1b[01;35m\x1b[K~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[6.068111] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.068170] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:100:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktoo many arguments to function \xe2\x80\x98\x1b[01m\x1b[Kvoid mju_error(const char*)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.068230] (engineer_arm_sim) StderrLine: {'line': b'  100 |         \x1b[01;31m\x1b[Kmju_error("Load model error (%s): %s", xml_path_cstr, error)\x1b[m\x1b[K;\n'}
+[6.068289] (engineer_arm_sim) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.068346] (engineer_arm_sim) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/include/engineer_arm_sim/sim.hpp:3\x1b[m\x1b[K,\n'}
+[6.068403] (engineer_arm_sim) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:1\x1b[m\x1b[K:\n'}
+[6.068459] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/root/.mujoco/mujoco210/include/mujoco.h:732:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[6.068515] (engineer_arm_sim) StderrLine: {'line': b'  732 | MJAPI void \x1b[01;36m\x1b[Kmju_error\x1b[m\x1b[K(const char* msg);\n'}
+[6.068572] (engineer_arm_sim) StderrLine: {'line': b'      |            \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[6.068633] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:90:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kargc\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.068690] (engineer_arm_sim) StderrLine: {'line': b'   90 | int main(\x1b[01;35m\x1b[Kint argc\x1b[m\x1b[K, char **argv)\n'}
+[6.068747] (engineer_arm_sim) StderrLine: {'line': b'      |          \x1b[01;35m\x1b[K~~~~^~~~\x1b[m\x1b[K\n'}
+[6.068803] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:90:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kargv\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[6.068860] (engineer_arm_sim) StderrLine: {'line': b'   90 | int main(int argc, \x1b[01;35m\x1b[Kchar **argv\x1b[m\x1b[K)\n'}
+[6.068917] (engineer_arm_sim) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[6.113385] (-) TimerEvent: {}
+[6.213766] (-) TimerEvent: {}
+[6.300157] (engineer_arm_sim) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/sim.dir/build.make:118: CMakeFiles/sim.dir/src/sim.cpp.o] Error 1\n'}
+[6.300324] (engineer_arm_sim) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[6.313862] (-) TimerEvent: {}
+[6.414128] (-) TimerEvent: {}
+[6.514526] (-) TimerEvent: {}
+[6.614908] (-) TimerEvent: {}
+[6.715285] (-) TimerEvent: {}
+[6.815663] (-) TimerEvent: {}
+[6.915931] (-) TimerEvent: {}
+[7.016309] (-) TimerEvent: {}
+[7.116677] (-) TimerEvent: {}
+[7.217056] (-) TimerEvent: {}
+[7.317326] (-) TimerEvent: {}
+[7.417708] (-) TimerEvent: {}
+[7.518100] (-) TimerEvent: {}
+[7.618475] (-) TimerEvent: {}
+[7.718841] (-) TimerEvent: {}
+[7.819149] (-) TimerEvent: {}
+[7.919503] (-) TimerEvent: {}
+[8.019869] (-) TimerEvent: {}
+[8.120228] (-) TimerEvent: {}
+[8.220582] (-) TimerEvent: {}
+[8.320941] (-) TimerEvent: {}
+[8.421187] (-) TimerEvent: {}
+[8.521503] (-) TimerEvent: {}
+[8.621727] (-) TimerEvent: {}
+[8.721937] (-) TimerEvent: {}
+[8.822250] (-) TimerEvent: {}
+[8.922574] (-) TimerEvent: {}
+[9.022824] (-) TimerEvent: {}
+[9.123169] (-) TimerEvent: {}
+[9.223504] (-) TimerEvent: {}
+[9.283034] (engineer_arm_sim) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/sim.dir/all] Error 2\n'}
+[9.283192] (engineer_arm_sim) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.285065] (engineer_arm_sim) CommandEnded: {'returncode': 2}
+[9.289490] (engineer_arm_sim) JobEnded: {'identifier': 'engineer_arm_sim', 'rc': 2}
+[9.300026] (-) EventReactorShutdown: {}

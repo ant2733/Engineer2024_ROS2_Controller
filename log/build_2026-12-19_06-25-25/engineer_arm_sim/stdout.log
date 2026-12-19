@@ -1,0 +1,77 @@
+[35m[1mConsolidate compiler generated dependencies of target sim[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/sim.dir/src/sim.cpp.o[0m
+[ 40%] [32m[1mLinking CXX executable sim[0m
+[100%] Built target sim
+-- Install configuration: ""
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/engineer_arm.xml
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/engineer_arm_urdf.urdf
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/base_link.STL
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link1.STL
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link2.STL
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link3.STL
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link4.STL
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link5.STL
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link6.STL
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/carriage_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/carriage_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_rubber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_rubber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_rubber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/rod_minus_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/rod_plus_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/rm_arm.urdf
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/rm_arm.xml
+-- Installing: /zhongzhuang/install/engineer_arm_sim/lib/engineer_arm_sim/sim
+-- Set runtime path of "/zhongzhuang/install/engineer_arm_sim/lib/engineer_arm_sim/sim" to ""
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch/sim.launch.py
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/package_run_dependencies/engineer_arm_sim
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/parent_prefix_path/engineer_arm_sim
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/ament_prefix_path.sh
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/ament_prefix_path.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/path.sh
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/path.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.bash
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.sh
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.zsh
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/packages/engineer_arm_sim
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/cmake/engineer_arm_simConfig.cmake
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/cmake/engineer_arm_simConfig-version.cmake
+-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.xml

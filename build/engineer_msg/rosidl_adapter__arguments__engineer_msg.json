@@ -1,0 +1,13 @@
+{
+  "package_name": "engineer_msg",
+  "non_idl_tuples": [
+    "/zhongzhuang/engineer_msg:msg/JointState.msg",
+    "/zhongzhuang/engineer_msg:msg/JointCommand.msg",
+    "/zhongzhuang/engineer_msg:msg/EndEffector.msg",
+    "/zhongzhuang/engineer_msg:msg/RobotArmState.msg",
+    "/zhongzhuang/engineer_msg:msg/SucketState.msg",
+    "/zhongzhuang/engineer_msg:msg/LiftState.msg",
+    "/zhongzhuang/engineer_msg:srv/FSMCommand.srv",
+    "/zhongzhuang/engineer_msg:srv/FSMState.srv"
+  ]
+}

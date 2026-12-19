@@ -1,0 +1,190 @@
+<mujoco model="RM Heavy Arm">
+  <!-- SI units. Upright mount (base_link +Z up). Controls J1-J6 in rad, grip in m. Adapted for MuJoCo 2.1.0 (gravity=0 replaces gravcomp=1). -->
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false" />
+  <option timestep="0.001" integrator="RK4" gravity="0 0 0" iterations="80" tolerance="1e-10" cone="elliptic" />
+  <statistic center="0.335 0 0.203" extent="0.71" />
+  <visual>
+    <global fovy="41" offwidth="1600" offheight="1050" />
+    <headlight ambient=".38 .40 .44" diffuse=".39 .39 .40" specular=".12 .12 .12" />
+    <rgba haze=".84 .89 .94 1" />
+    <quality shadowsize="2048" offsamples="4" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".60 .71 .81" rgb2=".93 .95 .97" width="512" height="2048" />
+    <texture type="2d" name="floor_grid" builtin="checker" rgb1=".595 .623 .65" rgb2=".56 .59 .62" width="512" height="512" />
+    <material name="floor_mat" texture="floor_grid" texrepeat="5 5" texuniform="true" specular=".06" shininess=".12" />
+    <material name="alloy" rgba="0.71 0.76 0.82 1" specular=".42" shininess=".46" />
+    <material name="carbon" rgba="0.19 0.23 0.29 1" specular=".22" shininess=".46" />
+    <material name="drive" rgba="0.095 0.13 0.17 1" specular=".22" shininess=".46" />
+    <material name="steel" rgba="0.42 0.49 0.56 1" specular=".42" shininess=".46" />
+    <material name="amber" rgba="0.97 0.4 0.075 1" specular=".22" shininess=".46" />
+    <material name="rubber" rgba="0.125 0.15 0.175 1" specular=".22" shininess=".46" />
+    <mesh name="shoulder_alloy" file="shoulder_alloy.stl" />
+    <mesh name="shoulder_amber" file="shoulder_amber.stl" />
+    <mesh name="shoulder_carbon" file="shoulder_carbon.stl" />
+    <mesh name="shoulder_drive" file="shoulder_drive.stl" />
+    <mesh name="shoulder_steel" file="shoulder_steel.stl" />
+    <mesh name="upper_arm_alloy" file="upper_arm_alloy.stl" />
+    <mesh name="upper_arm_amber" file="upper_arm_amber.stl" />
+    <mesh name="upper_arm_carbon" file="upper_arm_carbon.stl" />
+    <mesh name="upper_arm_drive" file="upper_arm_drive.stl" />
+    <mesh name="upper_arm_steel" file="upper_arm_steel.stl" />
+    <mesh name="elbow_alloy" file="elbow_alloy.stl" />
+    <mesh name="elbow_amber" file="elbow_amber.stl" />
+    <mesh name="elbow_carbon" file="elbow_carbon.stl" />
+    <mesh name="elbow_drive" file="elbow_drive.stl" />
+    <mesh name="elbow_steel" file="elbow_steel.stl" />
+    <mesh name="forearm_alloy" file="forearm_alloy.stl" />
+    <mesh name="forearm_amber" file="forearm_amber.stl" />
+    <mesh name="forearm_carbon" file="forearm_carbon.stl" />
+    <mesh name="forearm_drive" file="forearm_drive.stl" />
+    <mesh name="forearm_steel" file="forearm_steel.stl" />
+    <mesh name="wrist_alloy" file="wrist_alloy.stl" />
+    <mesh name="wrist_amber" file="wrist_amber.stl" />
+    <mesh name="wrist_carbon" file="wrist_carbon.stl" />
+    <mesh name="wrist_drive" file="wrist_drive.stl" />
+    <mesh name="gripper_alloy" file="gripper_alloy.stl" />
+    <mesh name="gripper_amber" file="gripper_amber.stl" />
+    <mesh name="gripper_carbon" file="gripper_carbon.stl" />
+    <mesh name="gripper_drive" file="gripper_drive.stl" />
+    <mesh name="gripper_rubber" file="gripper_rubber.stl" />
+    <mesh name="gripper_steel" file="gripper_steel.stl" />
+    <mesh name="finger_plus_carbon" file="finger_plus_carbon.stl" />
+    <mesh name="finger_plus_rubber" file="finger_plus_rubber.stl" />
+    <mesh name="finger_plus_steel" file="finger_plus_steel.stl" />
+    <mesh name="finger_minus_carbon" file="finger_minus_carbon.stl" />
+    <mesh name="finger_minus_rubber" file="finger_minus_rubber.stl" />
+    <mesh name="finger_minus_steel" file="finger_minus_steel.stl" />
+    <mesh name="carriage_alloy" file="carriage_alloy.stl" />
+    <mesh name="carriage_amber" file="carriage_amber.stl" />
+    <mesh name="rod_plus_alloy" file="rod_plus_alloy.stl" />
+    <mesh name="rod_minus_alloy" file="rod_minus_alloy.stl" />
+  </asset>
+  <worldbody>
+    <light name="key" pos="0.55 0.5 1.7" dir="-0.25 -0.52 -1.5" diffuse=".42 .40 .36" directional="true" castshadow="true" />
+    <light name="fill" pos="0.6 -0.65 1" dir="-.25 .72 -1" diffuse=".23 .24 .29" directional="true" castshadow="false" />
+    <geom name="floor" type="plane" size="0 0 .01" pos="0 0 -0.012" material="floor_mat" />
+    <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+      <body name="shoulder" pos="0 0 0">
+        <inertial mass="1.3487286822" pos="-0.0015175184074 -0.00010247322593 0.053961308136" fullinertia="0.0020013441474 0.0023923080332 0.0015289706846 5.5146406066e-05 -8.5853275875e-05 8.2393962704e-05" />
+        <joint name="J1" type="hinge" axis="0 0 1" limited="true" range="-3.1415926536 3.1415926536" damping="0.55" armature="0.016" solreflimit=".005 1" />
+        <geom name="shoulder_alloy" type="mesh" mesh="shoulder_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="shoulder_amber" type="mesh" mesh="shoulder_amber" material="amber" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="shoulder_carbon" type="mesh" mesh="shoulder_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="shoulder_drive" type="mesh" mesh="shoulder_drive" material="drive" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="shoulder_steel" type="mesh" mesh="shoulder_steel" material="steel" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="shoulder_contact_0" type="box" pos="0 0 0.002" size="0.0445 0.049 0.0055" quat="0 0.70710678119 0.70710678119 0" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+        <geom name="shoulder_contact_1" type="cylinder" pos="0 0.002 0.066" size="0.048 0.0405" quat="0.60237523026 -0.60237523026 -0.37032969361 -0.37032969361" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+        <body name="upper_arm" pos="0 0 0.066">
+          <inertial mass="1.0386557188" pos="0.084707496985 0.0076766874046 0.15685738711" fullinertia="0.014124313108 0.017358862369 0.0048719868366 0.00027885597246 -0.0070177105251 0.00049786594359" />
+          <joint name="J2" type="hinge" axis="0 1 0" limited="true" range="-1.25 1.25" damping="0.6" armature="0.025" solreflimit=".005 1" />
+          <geom name="upper_arm_alloy" type="mesh" mesh="upper_arm_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+          <geom name="upper_arm_amber" type="mesh" mesh="upper_arm_amber" material="amber" group="1" contype="0" conaffinity="0" density="0" />
+          <geom name="upper_arm_carbon" type="mesh" mesh="upper_arm_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+          <geom name="upper_arm_drive" type="mesh" mesh="upper_arm_drive" material="drive" group="1" contype="0" conaffinity="0" density="0" />
+          <geom name="upper_arm_steel" type="mesh" mesh="upper_arm_steel" material="steel" group="1" contype="0" conaffinity="0" density="0" />
+          <geom name="upper_arm_contact_0" type="box" pos="0.07370315159 0.00118675 0.1373611988" size="0.034 0.026 0.1250206153" quat="0.68511733287 0.16974856167 0.17496925502 0.68642947621" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+          <geom name="upper_arm_contact_1" type="cylinder" pos="0.14594683483 0.00235 0.27200237387" size="0.03 0.034" quat="0.60237523026 -0.60237523026 -0.37032969361 -0.37032969361" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+          <body name="elbow" pos="0.14594683483 0.00235 0.27200237387">
+            <inertial mass="0.65309105977" pos="0.094866481056 3.0126354973e-05 0.021863294714" fullinertia="0.00072737541214 0.0015290601729 0.0015360810505 1.4169573463e-06 -0.00010464330322 -2.0451149536e-07" />
+            <joint name="J3" type="hinge" axis="0 1 0" limited="true" range="-1.7 0.9" damping="0.45" armature="0.012" solreflimit=".005 1" />
+            <geom name="elbow_alloy" type="mesh" mesh="elbow_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+            <geom name="elbow_amber" type="mesh" mesh="elbow_amber" material="amber" group="1" contype="0" conaffinity="0" density="0" />
+            <geom name="elbow_carbon" type="mesh" mesh="elbow_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+            <geom name="elbow_drive" type="mesh" mesh="elbow_drive" material="drive" group="1" contype="0" conaffinity="0" density="0" />
+            <geom name="elbow_steel" type="mesh" mesh="elbow_steel" material="steel" group="1" contype="0" conaffinity="0" density="0" />
+            <geom name="elbow_contact_0" type="box" pos="0.052841220251 0 0.01473280158" size="0.0355 0.0295 0.054856631322" quat="0.56315388657 0.42761863856 0.42761863856 0.56315388657" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+            <geom name="elbow_contact_1" type="box" pos="0.11234841952 0 0.020489817749" size="0.038 0.035 0.028" quat="0.37032969361 0.60237523026 0.60237523026 0.37032969361" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+            <body name="forearm" pos="0.13691328133 0 0.013665774635">
+              <inertial mass="0.60621145108" pos="0.16442624871 0.035008266935 -0.056546600813" fullinertia="0.0012070543724 0.006010086295 0.0060268240358 -0.0015147326208 0.0015215069746 0.00039932175176" />
+              <joint name="J4" type="hinge" axis="0.89230973785 0 -0.45142367211" limited="true" range="-2.8 2.8" damping="0.12" armature="0.002" solreflimit=".005 1" />
+              <geom name="forearm_alloy" type="mesh" mesh="forearm_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+              <geom name="forearm_amber" type="mesh" mesh="forearm_amber" material="amber" group="1" contype="0" conaffinity="0" density="0" />
+              <geom name="forearm_carbon" type="mesh" mesh="forearm_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+              <geom name="forearm_drive" type="mesh" mesh="forearm_drive" material="drive" group="1" contype="0" conaffinity="0" density="0" />
+              <geom name="forearm_steel" type="mesh" mesh="forearm_steel" material="steel" group="1" contype="0" conaffinity="0" density="0" />
+              <geom name="forearm_contact_0" type="box" pos="0.032123150562 0 -0.016251252196" size="0.023 0.0235 0.0295" quat="0.24511221025 0.75282942109 0.39869750288 0.4628262831" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+              <geom name="forearm_contact_1" type="cylinder" pos="0.1061848588 0 -0.053719416982" size="0.0165 0.054" quat="0.50058810931 0.2504090808 0.81425249666 0.15394709728" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+              <geom name="forearm_contact_2" type="box" pos="0.14544648727 0 -0.073582058555" size="0.02 0.018 0.0185" quat="0.24511221025 0.75282942109 0.39869750288 0.4628262831" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+              <geom name="forearm_contact_3" type="box" pos="0.16748262722 0.010753485171 -0.076543661637" size="0.032 0.026 0.007" quat="0.24511221025 0.75282942109 0.39869750288 0.4628262831" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+              <geom name="forearm_contact_4" type="cylinder" pos="0.24016021595 0.060798550773 -0.075212494959" size="0.0285 0.0235" quat="-0.10860120191 0.20506318543 0.45524221394 0.85959839202" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+              <body name="wrist" pos="0.22164272455 0.0004135955835 -0.11181522299">
+                <inertial mass="0.54850645334" pos="-0.0052582716585 0.0013918472589 0.0037248742291" fullinertia="0.0003491631561 0.00025545173274 0.00030349654102 -2.1259068065e-05 -4.0386480269e-05 -2.4378853888e-05" />
+                <joint name="J5" type="hinge" axis="0.25366426573 0.82719116699 0.50140723325" limited="true" range="-1.1 1.1" damping="0.12" armature="0.002" solreflimit=".005 1" />
+                <geom name="wrist_alloy" type="mesh" mesh="wrist_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+                <geom name="wrist_amber" type="mesh" mesh="wrist_amber" material="amber" group="1" contype="0" conaffinity="0" density="0" />
+                <geom name="wrist_carbon" type="mesh" mesh="wrist_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+                <geom name="wrist_drive" type="mesh" mesh="wrist_drive" material="drive" group="1" contype="0" conaffinity="0" density="0" />
+                <geom name="wrist_contact_0" type="cylinder" pos="-0.0053111557048 0 0.0026869385256" size="0.0335 0.024" quat="0.50058810931 0.2504090808 0.81425249666 0.15394709728" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+                <geom name="wrist_contact_1" type="box" pos="-0.028511208889 0 0.014423954001" size="0.032 0.03 0.004" quat="0.24511221025 0.75282942109 0.39869750288 0.4628262831" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+                <body name="gripper" pos="0.013384646068 0 -0.0067713550817">
+                  <inertial mass="0.74406842447" pos="0.031460749474 -0.0062978943484 -0.014607417984" fullinertia="0.00058249497937 0.00089655605287 0.00082105618389 1.0348783826e-05 0.00015916362816 5.9192229527e-06" />
+                  <joint name="J6" type="hinge" axis="0.89230973785 0 -0.45142367211" limited="true" range="-3.1415926536 3.1415926536" damping="0.05" armature="0.001" solreflimit=".005 1" />
+                  <geom name="gripper_alloy" type="mesh" mesh="gripper_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+                  <geom name="gripper_amber" type="mesh" mesh="gripper_amber" material="amber" group="1" contype="0" conaffinity="0" density="0" />
+                  <geom name="gripper_carbon" type="mesh" mesh="gripper_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+                  <geom name="gripper_drive" type="mesh" mesh="gripper_drive" material="drive" group="1" contype="0" conaffinity="0" density="0" />
+                  <geom name="gripper_rubber" type="mesh" mesh="gripper_rubber" material="rubber" group="1" contype="0" conaffinity="0" density="0" />
+                  <geom name="gripper_steel" type="mesh" mesh="gripper_steel" material="steel" group="1" contype="0" conaffinity="0" density="0" />
+                  <geom name="gripper_contact_0" type="box" pos="0.005084624622 6.3802474593e-06 -0.0025761607296" size="0.03 0.005 0.0375" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+                  <geom name="gripper_contact_1" type="box" pos="0.031919876534 -0.0039614704551 -0.013773277128" size="0.034 0.027 0.038" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+                  <geom name="gripper_contact_2" type="box" pos="0.071820351342 -0.0066067042568 -0.032373138639" size="0.023 0.0255 0.0425" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction=".65 .005 .0001" solref=".005 1" />
+                  <body name="finger_plus" pos="0.084602218929 0.030250220047 -0.0609374694">
+                    <inertial mass="0.038562018045" pos="0.027006505121 -0.0067217293711 -0.010929137621" fullinertia="9.3286466115e-06 1.9210516471e-05 1.6176441241e-05 -1.7605422836e-06 5.2018608868e-06 4.2879366019e-07" />
+                    <joint name="jaw_plus" type="hinge" axis="0.39804038546 0.47172710263 0.78678929339" limited="true" range="-0.28 0.35" damping="0.007" armature="5e-05" solreflimit=".005 1" />
+                    <geom name="finger_plus_carbon" type="mesh" mesh="finger_plus_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+                    <geom name="finger_plus_rubber" type="mesh" mesh="finger_plus_rubber" material="rubber" group="1" contype="0" conaffinity="0" density="0" />
+                    <geom name="finger_plus_steel" type="mesh" mesh="finger_plus_steel" material="steel" group="1" contype="0" conaffinity="0" density="0" />
+                    <geom name="finger_plus_contact_0" type="box" pos="0.055909381091 -0.0072303057247 -0.023949818062" size="0.0135 0.0137 0.0132" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction="1.2 .005 .0001" solref=".005 1" />
+                    <geom name="finger_plus_contact_1" type="box" pos="0.03451524226 -0.0073184801848 -0.013073557262" size="0.0135 0.01 0.0115" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction="1.2 .005 .0001" solref=".005 1" />
+                    <geom name="finger_plus_contact_2" type="box" pos="0.016096160937 -0.0086410970856 -0.0029622701168" size="0.0135 0.009 0.014" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction="1.2 .005 .0001" solref=".005 1" />
+                  </body>
+                  <body name="finger_minus" pos="0.10240793124 -0.04347685473 -0.025741684443">
+                    <inertial mass="0.03938227732" pos="0.023596674632 0.0061003348631 -0.016607851264" fullinertia="8.3556439758e-06 1.9868643956e-05 1.7819663368e-05 1.244765194e-06 4.3640014745e-06 -9.8109231786e-07" />
+                    <joint name="jaw_minus" type="hinge" axis="-0.39804038546 -0.47172710263 -0.78678929339" limited="true" range="-0.28 0.35" damping="0.007" armature="5e-05" solreflimit=".005 1" />
+                    <geom name="finger_minus_carbon" type="mesh" mesh="finger_minus_carbon" material="carbon" group="1" contype="0" conaffinity="0" density="0" />
+                    <geom name="finger_minus_rubber" type="mesh" mesh="finger_minus_rubber" material="rubber" group="1" contype="0" conaffinity="0" density="0" />
+                    <geom name="finger_minus_steel" type="mesh" mesh="finger_minus_steel" material="steel" group="1" contype="0" conaffinity="0" density="0" />
+                    <geom name="finger_minus_contact_0" type="box" pos="0.052413826852 0.0072435318937 -0.030859329633" size="0.0135 0.0137 0.0132" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction="1.2 .005 .0001" solref=".005 1" />
+                    <geom name="finger_minus_contact_1" type="box" pos="0.030977098266 0.0073317063538 -0.020067254171" size="0.0135 0.01 0.0115" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction="1.2 .005 .0001" solref=".005 1" />
+                    <geom name="finger_minus_contact_2" type="box" pos="0.0119191706 0.0086543232546 -0.011218747088" size="0.0135 0.009 0.014" quat="-0.49424530806 0.67434543684 0.50568920837 0.21273982188" group="3" rgba=".31 .77 .74 0" friction="1.2 .005 .0001" solref=".005 1" />
+                  </body>
+                  <body name="carriage" pos="0.085557406217 -0.0066067042568 -0.039322778986">
+                    <inertial mass="0.078439310968" pos="0.00011793461254 3.6867209974e-07 -5.9879063877e-05" fullinertia="1.028655098e-05 7.5348339267e-06 9.9766158869e-06 7.9001969904e-07 -2.1061072113e-07 1.561896092e-06" />
+                    <joint name="slide" type="slide" axis="0.89230973785 0 -0.45142367211" limited="true" range="-0.0055 0.00645" damping="2" armature="0.18" solreflimit=".005 1" />
+                    <geom name="carriage_alloy" type="mesh" mesh="carriage_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+                    <geom name="carriage_amber" type="mesh" mesh="carriage_amber" material="amber" group="1" contype="0" conaffinity="0" density="0" />
+                    <body name="rod_plus" pos="-0.0050042963513 0.020720998113 -0.0098917771512">
+                      <inertial mass="0.0054609817247" pos="0.0068028578229 -0.00074647359429 -0.0029940421712" fullinertia="2.7758327471e-07 4.2615123346e-07 3.2301603622e-07 -1.7043982716e-08 1.3331668791e-08 -7.6763685854e-08" />
+                      <joint name="rod_angle_plus" type="hinge" axis="0.39804038546 0.47172710263 0.78678929339" limited="true" range="-0.12 0.26" damping="0.002" armature="4e-06" solreflimit=".005 1" />
+                      <geom name="rod_plus_alloy" type="mesh" mesh="rod_plus_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+                    </body>
+                    <body name="rod_minus" pos="0.0050042963513 -0.020720998113 0.0098917771512">
+                      <inertial mass="0.0054609817247" pos="0.0064747008367 0.00074778159049 -0.0037106871987" fullinertia="2.9413148377e-07 4.2665408361e-07 3.0741792524e-07 -5.2203094017e-08 2.4900229125e-08 -5.9406183669e-08" />
+                      <joint name="rod_angle_minus" type="hinge" axis="-0.39804038546 -0.47172710263 -0.78678929339" limited="true" range="-0.12 0.26" damping="0.002" armature="4e-06" solreflimit=".005 1" />
+                      <geom name="rod_minus_alloy" type="mesh" mesh="rod_minus_alloy" material="alloy" group="1" contype="0" conaffinity="0" density="0" />
+                    </body>
+                  </body>
+                  <site name="tcp" pos="0.14588205958 -0.0066067042568 -0.069841303425" quat="0.44926457951 0.43782067921 0.73077006569 0.26916445074" type="sphere" size=".003" rgba="0 .8 .5 0" group="4" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <connect name="pin_rod_plus" body1="rod_plus" body2="finger_plus" anchor="0.013660421189 -0.0014989501235 -0.006012161015" solref=".003 1" solimp=".995 .999 .0001" />
+    <connect name="pin_rod_minus" body1="rod_minus" body2="finger_minus" anchor="0.012941111485 0.001485739652 -0.0074377583863" solref=".003 1" solimp=".995 .999 .0001" />
+  </equality>
+  <actuator>
+    <position name="J1" joint="J1" kp="350" ctrllimited="true" ctrlrange="-3.1415926536 3.1415926536" forcelimited="true" forcerange="-30 30" />
+    <position name="J2" joint="J2" kp="400" ctrllimited="true" ctrlrange="-1.25 1.25" forcelimited="true" forcerange="-40 40" />
+    <position name="J3" joint="J3" kp="265" ctrllimited="true" ctrlrange="-1.7 0.9" forcelimited="true" forcerange="-27 27" />
+    <position name="J4" joint="J4" kp="65" ctrllimited="true" ctrlrange="-2.8 2.8" forcelimited="true" forcerange="-7 7" />
+    <position name="J5" joint="J5" kp="75" ctrllimited="true" ctrlrange="-1.1 1.1" forcelimited="true" forcerange="-7 7" />
+    <position name="J6" joint="J6" kp="25" ctrllimited="true" ctrlrange="-3.1415926536 3.1415926536" forcelimited="true" forcerange="-1.2 1.2" />
+    <position name="grip" joint="slide" kp="26000" ctrllimited="true" ctrlrange="-0.0055 0.00645" forcelimited="true" forcerange="-95 95" />
+  </actuator>
+</mujoco>

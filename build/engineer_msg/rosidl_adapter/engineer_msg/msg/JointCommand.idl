@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from engineer_msg/msg/JointCommand.msg
+// generated code does not contain a copyright notice
+
+
+module engineer_msg {
+  module msg {
+    typedef double double__6[6];
+    @verbatim (language="comment", text=
+      "The target position of six joints of the robot")
+    struct JointCommand {
+      double__6 position;
+
+      @verbatim (language="comment", text=
+        "The target velocity of six joints of the robot")
+      double__6 velocity;
+
+      @verbatim (language="comment", text=
+        "The target torque of six joints of the robot")
+      double__6 torque;
+    };
+  };
+};

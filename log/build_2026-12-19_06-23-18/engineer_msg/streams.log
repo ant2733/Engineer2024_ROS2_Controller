@@ -1,0 +1,470 @@
+[0.007s] Invoking command in '/zhongzhuang/build/engineer_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /zhongzhuang/engineer_msg -DCMAKE_INSTALL_PREFIX=/zhongzhuang/install/engineer_msg
+[0.045s] -- The C compiler identification is GNU 11.4.0
+[0.080s] -- The CXX compiler identification is GNU 11.4.0
+[0.089s] -- Detecting C compiler ABI info
+[0.132s] -- Detecting C compiler ABI info - done
+[0.140s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.140s] -- Detecting C compile features
+[0.141s] -- Detecting C compile features - done
+[0.143s] -- Detecting CXX compiler ABI info
+[0.211s] -- Detecting CXX compiler ABI info - done
+[0.216s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.216s] -- Detecting CXX compile features
+[0.217s] -- Detecting CXX compile features - done
+[0.218s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.312s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.362s] -- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+[0.379s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.381s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.386s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.392s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.400s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.415s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.422s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.608s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.826s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.911s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.927s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.928s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.946s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.946s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.946s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.946s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.959s] -- Found PythonExtra: .so  
+[1.031s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.032s] -- Added test 'lint_cmake' to check CMake code style
+[1.033s] -- Added test 'xmllint' to check XML markup files
+[1.035s] -- Configuring done
+[1.058s] -- Generating done
+[1.066s] -- Build files have been written to: /zhongzhuang/build/engineer_msg
+[1.073s] Invoked command in '/zhongzhuang/build/engineer_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /zhongzhuang/engineer_msg -DCMAKE_INSTALL_PREFIX=/zhongzhuang/install/engineer_msg
+[1.073s] Invoking command in '/zhongzhuang/build/engineer_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /zhongzhuang/build/engineer_msg -- -j12 -l12
+[1.105s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.112s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.114s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.119s] [  3%] Built target ament_cmake_python_copy_engineer_msg
+[1.242s] running egg_info
+[1.242s] creating engineer_msg.egg-info
+[1.242s] writing engineer_msg.egg-info/PKG-INFO
+[1.242s] writing dependency_links to engineer_msg.egg-info/dependency_links.txt
+[1.242s] writing top-level names to engineer_msg.egg-info/top_level.txt
+[1.242s] writing manifest file 'engineer_msg.egg-info/SOURCES.txt'
+[1.243s] reading manifest file 'engineer_msg.egg-info/SOURCES.txt'
+[1.244s] writing manifest file 'engineer_msg.egg-info/SOURCES.txt'
+[1.260s] [  3%] Built target ament_cmake_python_build_engineer_msg_egg
+[1.348s] [  3%] Built target engineer_msg__rs
+[1.520s] [  3%] Built target engineer_msg__cpp
+[1.526s] [  5%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.526s] [  5%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.526s] [  6%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.534s] [  7%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/end_effector__functions.c.o[0m
+[1.534s] [  9%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/joint_state__functions.c.o[0m
+[1.534s] [ 10%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/robot_arm_state__functions.c.o[0m
+[1.534s] [ 11%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/sucket_state__functions.c.o[0m
+[1.534s] [ 13%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/srv/detail/fsm_command__functions.c.o[0m
+[1.534s] [ 13%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/lift_state__functions.c.o[0m
+[1.534s] [ 14%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/srv/detail/fsm_state__functions.c.o[0m
+[1.534s] [ 15%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_c.dir/rosidl_generator_c/engineer_msg/msg/detail/joint_command__functions.c.o[0m
+[1.578s] [ 17%] [32m[1mLinking C shared library libengineer_msg__rosidl_generator_c.so[0m
+[1.606s] [ 17%] Built target engineer_msg__rosidl_generator_c
+[1.613s] [ 18%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.615s] [ 20%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.615s] [ 20%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.809s] [ 25%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/lift_state__type_support.cpp.o[0m
+[1.810s] [ 25%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/joint_state__type_support.cpp.o[0m
+[1.810s] [ 25%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/joint_command__type_support.cpp.o[0m
+[1.810s] [ 25%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/end_effector__type_support.cpp.o[0m
+[1.810s] [ 26%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/robot_arm_state__type_support.cpp.o[0m
+[1.810s] [ 27%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/msg/sucket_state__type_support.cpp.o[0m
+[1.810s] [ 28%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/srv/fsm_command__type_support.cpp.o[0m
+[2.012s] [ 29%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/joint_state__type_support.cpp.o[0m
+[2.037s] [ 30%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/engineer_msg/srv/fsm_state__type_support.cpp.o[0m
+[2.044s] [ 31%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/joint_command__type_support.cpp.o[0m
+[2.044s] [ 32%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/end_effector__type_support.cpp.o[0m
+[2.045s] [ 34%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/joint_state__type_support.cpp.o[0m
+[2.047s] [ 35%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/robot_arm_state__type_support.cpp.o[0m
+[2.064s] [ 36%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/joint_command__type_support.cpp.o[0m
+[2.066s] [ 37%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/sucket_state__type_support.cpp.o[0m
+[2.067s] [ 38%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/msg/detail/lift_state__type_support.cpp.o[0m
+[2.070s] [ 39%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/end_effector__type_support.cpp.o[0m
+[2.092s] [ 40%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/srv/detail/fsm_command__type_support.cpp.o[0m
+[2.097s] [ 42%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/robot_arm_state__type_support.cpp.o[0m
+[2.125s] [ 43%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/sucket_state__type_support.cpp.o[0m
+[2.152s] [ 44%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/msg/lift_state__type_support.cpp.o[0m
+[2.154s] [ 45%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/joint_state__type_support.cpp.o[0m
+[2.176s] [ 46%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/joint_state__type_support.c.o[0m
+[2.180s] [ 47%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/srv/fsm_command__type_support.cpp.o[0m
+[2.212s] [ 48%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/engineer_msg/srv/fsm_state__type_support.cpp.o[0m
+[2.222s] [ 50%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/joint_command__type_support.c.o[0m
+[2.242s] [ 51%] [32m[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_c.so[0m
+[2.263s] [ 52%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/end_effector__type_support.c.o[0m
+[2.288s] [ 52%] Built target engineer_msg__rosidl_typesupport_c
+[2.300s] [ 53%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/robot_arm_state__type_support.c.o[0m
+[2.304s] [ 54%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/sucket_state__type_support.c.o[0m
+[2.310s] [ 55%] [32m[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_cpp.so[0m
+[2.333s] [ 56%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/msg/detail/lift_state__type_support.c.o[0m
+[2.339s] [ 57%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/srv/detail/fsm_command__type_support.c.o[0m
+[2.342s] [ 59%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/joint_state__type_support_c.cpp.o[0m
+[2.356s] [ 59%] Built target engineer_msg__rosidl_typesupport_cpp
+[2.365s] [ 62%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/joint_command__type_support.cpp.o[0m
+[2.365s] [ 62%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/engineer_msg/srv/detail/fsm_state__type_support.c.o[0m
+[2.365s] [ 62%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/joint_command__type_support_c.cpp.o[0m
+[2.377s] [ 63%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/end_effector__type_support.cpp.o[0m
+[2.400s] [ 64%] [32m[1mLinking C shared library libengineer_msg__rosidl_typesupport_introspection_c.so[0m
+[2.404s] [ 65%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/engineer_msg/srv/detail/fsm_state__type_support.cpp.o[0m
+[2.415s] [ 67%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/end_effector__type_support_c.cpp.o[0m
+[2.417s] [ 68%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/robot_arm_state__type_support.cpp.o[0m
+[2.417s] [ 69%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/robot_arm_state__type_support_c.cpp.o[0m
+[2.429s] [ 70%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/sucket_state__type_support_c.cpp.o[0m
+[2.434s] [ 70%] Built target engineer_msg__rosidl_typesupport_introspection_c
+[2.443s] [ 71%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/msg/detail/lift_state__type_support_c.cpp.o[0m
+[2.452s] [ 72%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/sucket_state__type_support.cpp.o[0m
+[2.522s] [ 73%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/msg/detail/dds_fastrtps/lift_state__type_support.cpp.o[0m
+[2.659s] [ 75%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/srv/detail/dds_fastrtps/fsm_command__type_support.cpp.o[0m
+[2.698s] [ 76%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/engineer_msg/srv/detail/dds_fastrtps/fsm_state__type_support.cpp.o[0m
+[2.726s] [ 77%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/srv/detail/fsm_command__type_support_c.cpp.o[0m
+[2.728s] [ 78%] [32mBuilding CXX object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/engineer_msg/srv/detail/fsm_state__type_support_c.cpp.o[0m
+[2.762s] [ 79%] [32m[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_introspection_cpp.so[0m
+[2.842s] [ 79%] Built target engineer_msg__rosidl_typesupport_introspection_cpp
+[2.932s] [ 80%] [32m[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_fastrtps_c.so[0m
+[2.973s] [ 81%] [32m[1mLinking CXX shared library libengineer_msg__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.983s] [ 81%] Built target engineer_msg__rosidl_typesupport_fastrtps_c
+[3.022s] [ 81%] Built target engineer_msg__rosidl_typesupport_fastrtps_cpp
+[3.039s] [ 81%] Built target engineer_msg
+[3.060s] [ 82%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.646s] [ 82%] Built target engineer_msg__py
+[3.662s] [ 85%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_end_effector_s.c.o[0m
+[3.662s] [ 85%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_sucket_state_s.c.o[0m
+[3.662s] [ 86%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_lift_state_s.c.o[0m
+[3.663s] [ 87%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_robot_arm_state_s.c.o[0m
+[3.664s] [ 88%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_joint_state_s.c.o[0m
+[3.664s] [ 89%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/msg/_joint_command_s.c.o[0m
+[3.664s] [ 90%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/srv/_fsm_state_s.c.o[0m
+[3.666s] [ 92%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_generator_py.dir/rosidl_generator_py/engineer_msg/srv/_fsm_command_s.c.o[0m
+[3.754s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/engineer_msg/libengineer_msg__rosidl_generator_py.so[0m
+[3.783s] [ 93%] Built target engineer_msg__rosidl_generator_py
+[3.795s] [ 94%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.798s] [ 95%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.799s] [ 96%] [32mBuilding C object CMakeFiles/engineer_msg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_c.c.o[0m
+[3.866s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.870s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.871s] [100%] [32m[1mLinking C shared library rosidl_generator_py/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.890s] [100%] Built target engineer_msg__rosidl_typesupport_fastrtps_c__pyext
+[3.897s] [100%] Built target engineer_msg__rosidl_typesupport_introspection_c__pyext
+[3.897s] [100%] Built target engineer_msg__rosidl_typesupport_c__pyext
+[3.906s] Invoked command in '/zhongzhuang/build/engineer_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /zhongzhuang/build/engineer_msg -- -j12 -l12
+[3.914s] Invoking command in '/zhongzhuang/build/engineer_msg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /zhongzhuang/build/engineer_msg
+[3.920s] -- Install configuration: ""
+[3.920s] -- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/rosidl_interfaces/engineer_msg
+[3.920s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg
+[3.920s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg
+[3.920s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_generator_c__visibility_control.h
+[3.920s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_state.h
+[3.920s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail
+[3.920s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__functions.c
+[3.921s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__functions.h
+[3.921s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__struct.h
+[3.921s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.h
+[3.921s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__functions.c
+[3.921s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__functions.h
+[3.921s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__struct.h
+[3.921s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__functions.c
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__functions.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__struct.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__functions.c
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__functions.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__struct.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__functions.c
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__functions.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__struct.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__functions.c
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__functions.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__struct.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_command.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/end_effector.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/robot_arm_state.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/sucket_state.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/lift_state.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_command.h
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail
+[3.922s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__functions.c
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__functions.h
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__struct.h
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.h
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__functions.c
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__functions.h
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__struct.h
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.h
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_state.h
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/library_path.sh
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/library_path.dsv
+[3.923s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_c.so
+[3.924s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_c.so" to ""
+[3.924s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg
+[3.924s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.924s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv
+[3.924s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_fastrtps_c.h
+[3.924s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_c.so
+[3.925s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_c.so" to ""
+[3.925s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg
+[3.925s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_state.hpp
+[3.925s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__builder.hpp
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__struct.hpp
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__traits.hpp
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.hpp
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__builder.hpp
+[3.925s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__struct.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__traits.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__builder.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__struct.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__traits.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__builder.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__struct.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__traits.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__builder.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__struct.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__traits.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__builder.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__struct.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__traits.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_command.hpp
+[3.926s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/end_effector.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/robot_arm_state.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/sucket_state.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/lift_state.hpp
+[3.927s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_command.hpp
+[3.927s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__builder.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__struct.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__traits.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__builder.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__struct.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__traits.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/fsm_state.hpp
+[3.927s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg
+[3.927s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.927s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/dds_fastrtps
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_fastrtps_cpp.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_fastrtps_cpp.hpp
+[3.927s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.928s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.928s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.928s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv
+[3.928s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail
+[3.928s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_fastrtps_cpp.hpp
+[3.928s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/dds_fastrtps
+[3.928s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.928s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_cpp.so
+[3.929s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.929s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg
+[3.929s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.929s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.c
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.c
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.c
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.c
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.c
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.c
+[3.929s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv
+[3.929s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.c
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_introspection_c.h
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.c
+[3.929s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_c.so
+[3.930s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_c.so" to ""
+[3.930s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_c.so
+[3.931s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_c.so" to ""
+[3.931s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg
+[3.931s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg
+[3.931s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail
+[3.931s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__rosidl_typesupport_introspection_cpp.hpp
+[3.931s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_state__type_support.cpp
+[3.931s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__rosidl_typesupport_introspection_cpp.hpp
+[3.931s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.cpp
+[3.931s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__rosidl_typesupport_introspection_cpp.hpp
+[3.931s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/end_effector__type_support.cpp
+[3.931s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__rosidl_typesupport_introspection_cpp.hpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/robot_arm_state__type_support.cpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__rosidl_typesupport_introspection_cpp.hpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.cpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__rosidl_typesupport_introspection_cpp.hpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/lift_state__type_support.cpp
+[3.932s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv
+[3.932s] -- Up-to-date: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__rosidl_typesupport_introspection_cpp.hpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_command__type_support.cpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__rosidl_typesupport_introspection_cpp.hpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/srv/detail/fsm_state__type_support.cpp
+[3.932s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_cpp.so
+[3.933s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_introspection_cpp.so" to ""
+[3.933s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_cpp.so
+[3.933s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_typesupport_cpp.so" to ""
+[3.933s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/pythonpath.sh
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/pythonpath.dsv
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/PKG-INFO
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/top_level.txt
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/__init__.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_state.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_state_s.c
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_command.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_command_s.c
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_end_effector.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_end_effector_s.c
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_robot_arm_state.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_robot_arm_state_s.c
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_sucket_state.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_sucket_state_s.c
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_lift_state.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_lift_state_s.c
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/__init__.py
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv
+[3.934s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_command.py
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_command_s.c
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_state.py
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_state_s.c
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/__init__.py
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_introspection_c.c
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/_engineer_msg_s.ep.rosidl_typesupport_c.c
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/libengineer_msg__rosidl_generator_py.so
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.935s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.966s] Listing '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/__init__.py'...
+[3.966s] Listing '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/__init__.py'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_end_effector.py'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_command.py'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_joint_state.py'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_lift_state.py'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_robot_arm_state.py'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/msg/_sucket_state.py'...
+[3.966s] Listing '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv'...
+[3.966s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/__init__.py'...
+[3.967s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_command.py'...
+[3.967s] Compiling '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/srv/_fsm_state.py'...
+[3.969s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.969s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.969s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.970s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.970s] -- Installing: /zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.971s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages/engineer_msg/engineer_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_py.so
+[3.971s] -- Set runtime path of "/zhongzhuang/install/engineer_msg/lib/libengineer_msg__rosidl_generator_py.so" to ""
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/rust_packages/engineer_msg
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/msg.rs
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/msg
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/msg/rmw.rs
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/srv.rs
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/srv
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/srv/rmw.rs
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/src/lib.rs
+[3.971s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/Cargo.toml
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/rust/build.rs
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointState.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointCommand.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/EndEffector.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/RobotArmState.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/SucketState.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/LiftState.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState.idl
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointState.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/JointCommand.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/EndEffector.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/RobotArmState.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/SucketState.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/msg/LiftState.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand.srv
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand_Request.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMCommand_Response.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState.srv
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState_Request.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/srv/FSMState_Response.msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/package_run_dependencies/engineer_msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/parent_prefix_path/engineer_msg
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/ament_prefix_path.sh
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/ament_prefix_path.dsv
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/path.sh
+[3.972s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/environment/path.dsv
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.bash
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.sh
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.zsh
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/local_setup.dsv
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/package.dsv
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/ament_index/resource_index/packages/engineer_msg
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_cExport.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_cExport-noconfig.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cExport.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_cppExport.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cExport.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cExport.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cExport-noconfig.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cppExport.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.973s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cppExport.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msg__rosidl_typesupport_cppExport-noconfig.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_pyExport.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/export_engineer_msg__rosidl_generator_pyExport-noconfig.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_libraries-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/ament_cmake_export_targets-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msgConfig.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/cmake/engineer_msgConfig-version.cmake
+[3.974s] -- Installing: /zhongzhuang/install/engineer_msg/share/engineer_msg/package.xml
+[3.976s] Invoked command in '/zhongzhuang/build/engineer_msg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /zhongzhuang/build/engineer_msg
