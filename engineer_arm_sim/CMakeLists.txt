@@ -19,6 +19,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(ament_index_cpp REQUIRED)
 find_package(rclcpp REQUIRED)
+find_package(std_msgs REQUIRED)
 # uncomment the following section in order to fill in
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
@@ -67,7 +68,7 @@ add_executable(sim
                   src/alg_pid.cpp
                   src/ROS2_controller_thread.cpp 
                   src/sim.cpp)
-ament_target_dependencies(sim rclcpp ament_index_cpp engineer_msg)
+ament_target_dependencies(sim rclcpp std_msgs ament_index_cpp engineer_msg)
 # add_dependencies(sim ROS2_controller_thread alg_pid drv_math)
 target_link_libraries(sim 
                         ${MUJOCO_LIBS} 

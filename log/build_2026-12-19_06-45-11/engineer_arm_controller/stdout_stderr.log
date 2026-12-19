@@ -1,0 +1,796 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found engineer_msg: 0.0.0 (/zhongzhuang/install/engineer_msg/share/engineer_msg/cmake)
+-- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+-- Found rosbag2_cpp: 0.15.16 (/opt/ros/humble/share/rosbag2_cpp/cmake)
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /zhongzhuang/engineer_arm_controller/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /zhongzhuang/build/engineer_arm_controller
+[ 14%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoPerlace2.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoTakeout2.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_Defend.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_BigSourceLand.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoTakeout1.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_LittleSourceLand.cpp.o[0m
+[ 64%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_CustomControl.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoPerlace1.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSM.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_Passive.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/Kinematics_Controller/Kinematics_Controller.cpp.o[0m
+[ 92%] [32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/main.cpp.o[0m
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_CustomControl.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_CustomControl.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/Kinematics_Controller/Kinematics_Controller.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/Kinematics_Controller/Kinematics_Controller.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_Passive.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_Passive.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_BigSourceLand.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_BigSourceLand.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout2.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_Defend.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_Defend.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout2.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:[m[K In member function ‘[01m[Kvirtual void FSMState_AutoTakeout2::run()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:92:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+   92 |                 RCLCPP_INFO(node->get_logger(), [01;35m[K"counter: %d"[m[K, [32m[Kthis->BagPlay_Counter[m[K);
+      |                                                 [01;35m[K^~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                      [32m[K|[m[K
+      |                                                                      [32m[Kuint64_t {aka long unsigned int}[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:92:60:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   92 |                 RCLCPP_INFO(node->get_logger(), "counter: [01;36m[K%d[m[K", this->BagPlay_Counter);
+      |                                                           [01;36m[K~^[m[K
+      |                                                            [01;36m[K|[m[K
+      |                                                            [01;36m[Kint[m[K
+      |                                                           [32m[K%ld[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout1.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout1.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:[m[K In member function ‘[01m[Kvirtual void FSMState_AutoTakeout1::run()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:92:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+   92 |                 RCLCPP_INFO(node->get_logger(), [01;35m[K"counter: %d"[m[K, [32m[Kthis->BagPlay_Counter[m[K);
+      |                                                 [01;35m[K^~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                      [32m[K|[m[K
+      |                                                                      [32m[Kuint64_t {aka long unsigned int}[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:92:60:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   92 |                 RCLCPP_INFO(node->get_logger(), "counter: [01;36m[K%d[m[K", this->BagPlay_Counter);
+      |                                                           [01;36m[K~^[m[K
+      |                                                            [01;36m[K|[m[K
+      |                                                            [01;36m[Kint[m[K
+      |                                                           [32m[K%ld[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace1.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace1.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:[m[K In member function ‘[01m[Kvirtual void FSMState_AutoPerlace1::run()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:95:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+   95 |                 RCLCPP_INFO(node->get_logger(), [01;35m[K"counter: %d"[m[K, [32m[Kthis->BagPlay_Counter[m[K);
+      |                                                 [01;35m[K^~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                      [32m[K|[m[K
+      |                                                                      [32m[Kuint64_t {aka long unsigned int}[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:95:60:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   95 |                 RCLCPP_INFO(node->get_logger(), "counter: [01;36m[K%d[m[K", this->BagPlay_Counter);
+      |                                                           [01;36m[K~^[m[K
+      |                                                            [01;36m[K|[m[K
+      |                                                            [01;36m[Kint[m[K
+      |                                                           [32m[K%ld[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace2.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace2.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:[m[K In member function ‘[01m[Kvirtual void FSMState_AutoPerlace2::run()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:84:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+   84 |                 RCLCPP_INFO(node->get_logger(), [01;35m[K"counter: %d"[m[K, [32m[Kthis->BagPlay_Counter[m[K);
+      |                                                 [01;35m[K^~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                      [32m[K|[m[K
+      |                                                                      [32m[Kuint64_t {aka long unsigned int}[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:84:60:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   84 |                 RCLCPP_INFO(node->get_logger(), "counter: [01;36m[K%d[m[K", this->BagPlay_Counter);
+      |                                                           [01;36m[K~^[m[K
+      |                                                            [01;36m[K|[m[K
+      |                                                            [01;36m[Kint[m[K
+      |                                                           [32m[K%ld[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSM.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:[m[K In member function ‘[01m[Kvirtual void FSMState_LittleSourceLand::run()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:109:53:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+  109 |                     RCLCPP_INFO(node->get_logger(), [01;35m[K"counter: %d"[m[K, [32m[Kthis->BagPlay_Counter[m[K);
+      |                                                     [01;35m[K^~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                          [32m[K|[m[K
+      |                                                                          [32m[Kuint64_t {aka long unsigned int}[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:109:64:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  109 |                     RCLCPP_INFO(node->get_logger(), "counter: [01;36m[K%d[m[K", this->BagPlay_Counter);
+      |                                                               [01;36m[K~^[m[K
+      |                                                                [01;36m[K|[m[K
+      |                                                                [01;36m[Kint[m[K
+      |                                                               [32m[K%ld[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:182:53:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+  182 |                     RCLCPP_INFO(node->get_logger(), [01;35m[K"counter: %d"[m[K, [32m[Kthis->BagPlay_Counter[m[K);
+      |                                                     [01;35m[K^~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                          [32m[K|[m[K
+      |                                                                          [32m[Kuint64_t {aka long unsigned int}[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:182:64:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  182 |                     RCLCPP_INFO(node->get_logger(), "counter: [01;36m[K%d[m[K", this->BagPlay_Counter);
+      |                                                               [01;36m[K~^[m[K
+      |                                                                [01;36m[K|[m[K
+      |                                                                [01;36m[Kint[m[K
+      |                                                               [32m[K%ld[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:242:53:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wformat=[m[K]
+  242 |                     RCLCPP_INFO(node->get_logger(), [01;35m[K"counter: %d"[m[K, [32m[Kthis->BagPlay_Counter[m[K);
+      |                                                     [01;35m[K^~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                                          [32m[K|[m[K
+      |                                                                          [32m[Kuint64_t {aka long unsigned int}[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:242:64:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  242 |                     RCLCPP_INFO(node->get_logger(), "counter: [01;36m[K%d[m[K", this->BagPlay_Counter);
+      |                                                               [01;36m[K~^[m[K
+      |                                                                [01;36m[K|[m[K
+      |                                                                [01;36m[Kint[m[K
+      |                                                               [32m[K%ld[m[K
+In file included from [01m[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4[m[K,
+                 from [01m[K/zhongzhuang/engineer_arm_controller/src/main.cpp:1[m[K:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:[m[K In member function ‘[01m[Kvoid FSMStateList::deletePtr()[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   32 |         [01;35m[Kdelete invalid[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   33 |         [01;35m[Kdelete passive[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   34 |         [01;35m[Kdelete custom_control[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   35 |         [01;35m[Kdelete auto_perlace_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   36 |         [01;35m[Kdelete auto_perlace_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   37 |         [01;35m[Kdelete auto_takeout_1[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   38 |         [01;35m[Kdelete auto_takeout_2[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   39 |         [01;35m[Kdelete little_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   40 |         [01;35m[Kdelete auto_defent_on[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   41 |         [01;35m[Kdelete auto_defent_off[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   42 |         [01;35m[Kdelete big_source_land[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:[m[K [01;35m[Kwarning: [m[Kdeleting object of abstract class type ‘[01m[KFSMState[m[K’ which has non-virtual destructor will cause undefined behavior [[01;35m[K-Wdelete-non-virtual-dtor[m[K]
+   43 |         [01;35m[Kdelete defend[m[K;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/zhongzhuang/engineer_arm_controller/src/main.cpp:[m[K In function ‘[01m[Kvoid fsmStateCallback(std::shared_ptr<engineer_msg::srv::FSMState_Request_<std::allocator<void> > >, std::shared_ptr<engineer_msg::srv::FSMState_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/zhongzhuang/engineer_arm_controller/src/main.cpp:165:83:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krequest[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+  165 | void fsmStateCallback([01;35m[Kconst std::shared_ptr<engineer_msg::srv::FSMState::Request> request[m[K,
+      |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable engineer_arm_controller[0m
+[100%] Built target engineer_arm_controller
+-- Install configuration: ""
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/engineer_arm_urdf.urdf
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/base_link.STL
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link1.STL
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link2.STL
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link3.STL
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link4.STL
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link5.STL
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link6.STL
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/carriage_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/carriage_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_minus_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_minus_rubber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_minus_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_plus_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_plus_rubber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_plus_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_rubber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/rod_minus_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/rod_plus_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_steel.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_alloy.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_amber.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_carbon.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_drive.stl
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/rm_arm.urdf
+-- Installing: /zhongzhuang/install/engineer_arm_controller/lib/engineer_arm_controller/engineer_arm_controller
+-- Set runtime path of "/zhongzhuang/install/engineer_arm_controller/lib/engineer_arm_controller/engineer_arm_controller" to ""
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/ament_index/resource_index/package_run_dependencies/engineer_arm_controller
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/ament_index/resource_index/parent_prefix_path/engineer_arm_controller
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/ament_prefix_path.sh
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/ament_prefix_path.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/path.sh
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/path.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.bash
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.sh
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.zsh
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.dsv
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/ament_index/resource_index/packages/engineer_arm_controller
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/cmake/engineer_arm_controllerConfig.cmake
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/cmake/engineer_arm_controllerConfig-version.cmake
+-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.xml

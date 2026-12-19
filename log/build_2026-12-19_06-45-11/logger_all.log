@@ -1,0 +1,581 @@
+[0.064s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'engineer_msg', 'engineer_arm_sim', 'engineer_arm_controller']
+[0.064s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['engineer_msg', 'engineer_arm_sim', 'engineer_arm_controller'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f85443bf8e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f85444e0a30>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f85444e0a30>>, mixin_verb=('build',))
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.133s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/Gazebo.meta'
+[0.134s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastdds.meta'
+[0.134s] INFO:colcon.colcon_metadata.package_discovery.colcon_meta:Using configuration from '/root/.colcon/metadata/default/fastrtps.meta'
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.134s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/zhongzhuang'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(customctrl_serial_communication) by extension 'ros'
+[0.143s] DEBUG:colcon.colcon_core.package_identification:Package 'customctrl_serial_communication' with type 'ros.ament_cmake' and name 'customctrl_serial_communication'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_controller) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'engineer_arm_controller' with type 'ros.ament_cmake' and name 'engineer_arm_controller'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_arm_sim) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'engineer_arm_sim' with type 'ros.ament_cmake' and name 'engineer_arm_sim'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'ros'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extensions ['cmake', 'python']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'cmake'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'python'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extensions ['python_setup_py']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag) by extension 'python_setup_py'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'ros'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extensions ['cmake', 'python']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'cmake'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'python'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extensions ['python_setup_py']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_1) by extension 'python_setup_py'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'ros'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extensions ['cmake', 'python']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'cmake'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'python'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extensions ['python_setup_py']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_2) by extension 'python_setup_py'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'ros'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extensions ['cmake', 'python']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'cmake'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'python'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extensions ['python_setup_py']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_1_3) by extension 'python_setup_py'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'ros'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extensions ['cmake', 'python']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'cmake'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'python'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extensions ['python_setup_py']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_1) by extension 'python_setup_py'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'ros'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extensions ['cmake', 'python']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'cmake'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'python'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extensions ['python_setup_py']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_2) by extension 'python_setup_py'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'ros'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extensions ['cmake', 'python']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'cmake'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'python'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extensions ['python_setup_py']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_3) by extension 'python_setup_py'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'ros'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extensions ['cmake', 'python']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'cmake'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'python'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extensions ['python_setup_py']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_perlace_2_4) by extension 'python_setup_py'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'ros'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extensions ['cmake', 'python']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'cmake'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'python'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extensions ['python_setup_py']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_1) by extension 'python_setup_py'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'ros'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extensions ['cmake', 'python']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'cmake'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'python'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extensions ['python_setup_py']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_1_2) by extension 'python_setup_py'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'ros'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extensions ['cmake', 'python']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'cmake'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'python'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extensions ['python_setup_py']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_1) by extension 'python_setup_py'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'ros'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extensions ['cmake', 'python']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'cmake'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'python'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extensions ['python_setup_py']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/auto_takeout_2_2) by extension 'python_setup_py'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'ros'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extensions ['cmake', 'python']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'cmake'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'python'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extensions ['python_setup_py']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_1) by extension 'python_setup_py'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'ros'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extensions ['cmake', 'python']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'cmake'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'python'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extensions ['python_setup_py']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_2) by extension 'python_setup_py'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'ros'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extensions ['cmake', 'python']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'cmake'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'python'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extensions ['python_setup_py']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_1_3) by extension 'python_setup_py'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'ros'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extensions ['cmake', 'python']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'cmake'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'python'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extensions ['python_setup_py']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_1) by extension 'python_setup_py'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'ros'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extensions ['cmake', 'python']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'cmake'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'python'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extensions ['python_setup_py']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_2) by extension 'python_setup_py'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'ros'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'python'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extensions ['python_setup_py']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_2_3) by extension 'python_setup_py'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'ros'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'python'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extensions ['python_setup_py']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_1) by extension 'python_setup_py'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'ros'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'python'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extensions ['python_setup_py']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_2) by extension 'python_setup_py'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'ros'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'python'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extensions ['python_setup_py']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_bag/little_resource_3_3) by extension 'python_setup_py'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_hw) by extension 'ros'
+[0.151s] DEBUG:colcon.colcon_core.package_identification:Package 'engineer_hw' with type 'ros.ament_cmake' and name 'engineer_hw'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(engineer_msg) by extension 'ros'
+[0.151s] DEBUG:colcon.colcon_core.package_identification:Package 'engineer_msg' with type 'ros.ament_cmake' and name 'engineer_msg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.152s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.152s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.152s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.152s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.152s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.164s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'customctrl_serial_communication' in 'customctrl_serial_communication'
+[0.164s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'engineer_hw' in 'engineer_hw'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'cmake_args' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'cmake_target' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'cmake_clean_first' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'cmake_force_configure' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'ament_cmake_args' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_msg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.164s] DEBUG:colcon.colcon_core.verb:Building package 'engineer_msg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/zhongzhuang/build/engineer_msg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/zhongzhuang/install/engineer_msg', 'merge_install': False, 'path': '/zhongzhuang/engineer_msg', 'symlink_install': False, 'test_result_base': None}
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'cmake_args' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'cmake_target' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.164s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.164s] DEBUG:colcon.colcon_core.verb:Building package 'engineer_arm_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/zhongzhuang/build/engineer_arm_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/zhongzhuang/install/engineer_arm_controller', 'merge_install': False, 'path': '/zhongzhuang/engineer_arm_controller', 'symlink_install': False, 'test_result_base': None}
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'cmake_args' from command line to 'None'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'cmake_target' from command line to 'None'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.165s] Level 5:colcon.colcon_core.verb:set package 'engineer_arm_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.165s] DEBUG:colcon.colcon_core.verb:Building package 'engineer_arm_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/zhongzhuang/build/engineer_arm_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/zhongzhuang/install/engineer_arm_sim', 'merge_install': False, 'path': '/zhongzhuang/engineer_arm_sim', 'symlink_install': False, 'test_result_base': None}
+[0.165s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.166s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.166s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/zhongzhuang/engineer_msg' with build type 'ament_cmake'
+[0.166s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/zhongzhuang/engineer_msg'
+[0.167s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.167s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.167s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.174s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/zhongzhuang/build/engineer_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /zhongzhuang/build/engineer_msg -- -j12 -l12
+[0.370s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/zhongzhuang/build/engineer_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /zhongzhuang/build/engineer_msg -- -j12 -l12
+[0.378s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/zhongzhuang/build/engineer_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /zhongzhuang/build/engineer_msg
+[0.412s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(engineer_msg)
+[0.412s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/zhongzhuang/build/engineer_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /zhongzhuang/build/engineer_msg
+[0.414s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg' for CMake module files
+[0.414s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg' for CMake config files
+[0.414s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_msg', 'cmake_prefix_path')
+[0.414s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/cmake_prefix_path.ps1'
+[0.415s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/cmake_prefix_path.dsv'
+[0.415s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/cmake_prefix_path.sh'
+[0.415s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/lib'
+[0.416s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_msg', 'ld_library_path_lib')
+[0.416s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/ld_library_path_lib.ps1'
+[0.416s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/ld_library_path_lib.dsv'
+[0.416s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/ld_library_path_lib.sh'
+[0.416s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/bin'
+[0.416s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/lib/pkgconfig/engineer_msg.pc'
+[0.417s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/lib/python3.10/site-packages'
+[0.417s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/bin'
+[0.418s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.ps1'
+[0.418s] INFO:colcon.colcon_core.shell:Creating package descriptor '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.dsv'
+[0.419s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.sh'
+[0.420s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.bash'
+[0.420s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.zsh'
+[0.420s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/zhongzhuang/install/engineer_msg/share/colcon-core/packages/engineer_msg)
+[0.421s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(engineer_msg)
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg' for CMake module files
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg' for CMake config files
+[0.421s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_msg', 'cmake_prefix_path')
+[0.421s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/cmake_prefix_path.ps1'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/cmake_prefix_path.dsv'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/cmake_prefix_path.sh'
+[0.422s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/lib'
+[0.422s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_msg', 'ld_library_path_lib')
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/ld_library_path_lib.ps1'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/ld_library_path_lib.dsv'
+[0.423s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_msg/share/engineer_msg/hook/ld_library_path_lib.sh'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/bin'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/lib/pkgconfig/engineer_msg.pc'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/lib/python3.10/site-packages'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_msg/bin'
+[0.423s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.ps1'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package descriptor '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.dsv'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.sh'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.bash'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_msg/share/engineer_msg/package.zsh'
+[0.425s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/zhongzhuang/install/engineer_msg/share/colcon-core/packages/engineer_msg)
+[0.425s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/zhongzhuang/engineer_arm_controller' with build type 'ament_cmake'
+[0.425s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/zhongzhuang/engineer_arm_controller'
+[0.425s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.425s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.427s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/zhongzhuang/engineer_arm_sim' with build type 'ament_cmake'
+[0.427s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/zhongzhuang/engineer_arm_sim'
+[0.427s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.427s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.439s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/zhongzhuang/build/engineer_arm_controller': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /zhongzhuang/engineer_arm_controller -DCMAKE_INSTALL_PREFIX=/zhongzhuang/install/engineer_arm_controller
+[0.441s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/zhongzhuang/build/engineer_arm_sim': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /zhongzhuang/build/engineer_arm_sim -- -j12 -l12
+[1.241s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/zhongzhuang/build/engineer_arm_controller' returned '0': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /zhongzhuang/engineer_arm_controller -DCMAKE_INSTALL_PREFIX=/zhongzhuang/install/engineer_arm_controller
+[1.243s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/zhongzhuang/build/engineer_arm_controller': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /zhongzhuang/build/engineer_arm_controller -- -j12 -l12
+[12.733s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/zhongzhuang/build/engineer_arm_sim' returned '0': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /zhongzhuang/build/engineer_arm_sim -- -j12 -l12
+[12.735s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/zhongzhuang/build/engineer_arm_sim': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /zhongzhuang/build/engineer_arm_sim
+[12.751s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(engineer_arm_sim)
+[12.751s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/zhongzhuang/build/engineer_arm_sim' returned '0': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /zhongzhuang/build/engineer_arm_sim
+[12.751s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim' for CMake module files
+[12.752s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim' for CMake config files
+[12.752s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_arm_sim', 'cmake_prefix_path')
+[12.752s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/hook/cmake_prefix_path.ps1'
+[12.753s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/hook/cmake_prefix_path.dsv'
+[12.753s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/hook/cmake_prefix_path.sh'
+[12.753s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/lib'
+[12.753s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/bin'
+[12.753s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/lib/pkgconfig/engineer_arm_sim.pc'
+[12.753s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/lib/python3.10/site-packages'
+[12.754s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/bin'
+[12.754s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.ps1'
+[12.754s] INFO:colcon.colcon_core.shell:Creating package descriptor '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.dsv'
+[12.755s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.sh'
+[12.755s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.bash'
+[12.755s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.zsh'
+[12.755s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/zhongzhuang/install/engineer_arm_sim/share/colcon-core/packages/engineer_arm_sim)
+[12.755s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(engineer_arm_sim)
+[12.756s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim' for CMake module files
+[12.756s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim' for CMake config files
+[12.756s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_arm_sim', 'cmake_prefix_path')
+[12.756s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/hook/cmake_prefix_path.ps1'
+[12.756s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/hook/cmake_prefix_path.dsv'
+[12.756s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/hook/cmake_prefix_path.sh'
+[12.757s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/lib'
+[12.757s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/bin'
+[12.757s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/lib/pkgconfig/engineer_arm_sim.pc'
+[12.757s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/lib/python3.10/site-packages'
+[12.757s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_sim/bin'
+[12.757s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.ps1'
+[12.758s] INFO:colcon.colcon_core.shell:Creating package descriptor '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.dsv'
+[12.758s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.sh'
+[12.758s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.bash'
+[12.758s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.zsh'
+[12.758s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/zhongzhuang/install/engineer_arm_sim/share/colcon-core/packages/engineer_arm_sim)
+[18.825s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/zhongzhuang/build/engineer_arm_controller' returned '0': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /zhongzhuang/build/engineer_arm_controller -- -j12 -l12
+[18.830s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/zhongzhuang/build/engineer_arm_controller': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /zhongzhuang/build/engineer_arm_controller
+[18.848s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(engineer_arm_controller)
+[18.848s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller' for CMake module files
+[18.848s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/zhongzhuang/build/engineer_arm_controller' returned '0': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /zhongzhuang/build/engineer_arm_controller
+[18.848s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller' for CMake config files
+[18.849s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_arm_controller', 'cmake_prefix_path')
+[18.849s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/hook/cmake_prefix_path.ps1'
+[18.849s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/hook/cmake_prefix_path.dsv'
+[18.849s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/hook/cmake_prefix_path.sh'
+[18.850s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/lib'
+[18.850s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/bin'
+[18.850s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/lib/pkgconfig/engineer_arm_controller.pc'
+[18.850s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/lib/python3.10/site-packages'
+[18.850s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/bin'
+[18.850s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.ps1'
+[18.850s] INFO:colcon.colcon_core.shell:Creating package descriptor '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.dsv'
+[18.851s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.sh'
+[18.851s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.bash'
+[18.851s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.zsh'
+[18.851s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/zhongzhuang/install/engineer_arm_controller/share/colcon-core/packages/engineer_arm_controller)
+[18.852s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(engineer_arm_controller)
+[18.852s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller' for CMake module files
+[18.852s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller' for CMake config files
+[18.852s] Level 1:colcon.colcon_core.shell:create_environment_hook('engineer_arm_controller', 'cmake_prefix_path')
+[18.852s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/hook/cmake_prefix_path.ps1'
+[18.853s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/hook/cmake_prefix_path.dsv'
+[18.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/hook/cmake_prefix_path.sh'
+[18.853s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/lib'
+[18.853s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/bin'
+[18.853s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/lib/pkgconfig/engineer_arm_controller.pc'
+[18.853s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/lib/python3.10/site-packages'
+[18.854s] Level 1:colcon.colcon_core.environment:checking '/zhongzhuang/install/engineer_arm_controller/bin'
+[18.854s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.ps1'
+[18.855s] INFO:colcon.colcon_core.shell:Creating package descriptor '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.dsv'
+[18.855s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.sh'
+[18.855s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.bash'
+[18.855s] INFO:colcon.colcon_core.shell:Creating package script '/zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.zsh'
+[18.856s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/zhongzhuang/install/engineer_arm_controller/share/colcon-core/packages/engineer_arm_controller)
+[18.856s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[18.856s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[18.856s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[18.856s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[18.867s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[18.867s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[18.867s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[18.867s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[18.869s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[18.869s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[18.870s] INFO:colcon.colcon_core.shell:Creating prefix script '/zhongzhuang/install/local_setup.ps1'
+[18.871s] INFO:colcon.colcon_core.shell:Creating prefix util module '/zhongzhuang/install/_local_setup_util_ps1.py'
+[18.872s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/zhongzhuang/install/setup.ps1'
+[18.872s] INFO:colcon.colcon_core.shell:Creating prefix script '/zhongzhuang/install/local_setup.sh'
+[18.873s] INFO:colcon.colcon_core.shell:Creating prefix util module '/zhongzhuang/install/_local_setup_util_sh.py'
+[18.873s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/zhongzhuang/install/setup.sh'
+[18.874s] INFO:colcon.colcon_core.shell:Creating prefix script '/zhongzhuang/install/local_setup.bash'
+[18.875s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/zhongzhuang/install/setup.bash'
+[18.875s] INFO:colcon.colcon_core.shell:Creating prefix script '/zhongzhuang/install/local_setup.zsh'
+[18.876s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/zhongzhuang/install/setup.zsh'

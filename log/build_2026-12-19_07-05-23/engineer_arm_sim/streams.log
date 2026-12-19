@@ -1,0 +1,110 @@
+[0.012s] Invoking command in '/zhongzhuang/build/engineer_arm_sim': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /zhongzhuang/build/engineer_arm_sim -- -j12 -l12
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target sim[0m
+[0.058s] [ 20%] [32mBuilding CXX object CMakeFiles/sim.dir/src/sim.cpp.o[0m
+[0.058s] [ 40%] [32mBuilding CXX object CMakeFiles/sim.dir/src/ROS2_controller_thread.cpp.o[0m
+[3.408s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:[m[K In function ‘[01m[Kvoid keyboard(GLFWwindow*, int, int, int, int)[m[K’:
+[3.408s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:26:27:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kwindow[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.408s]    26 | void keyboard([01;35m[KGLFWwindow* window[m[K, int key, int scancode, int act, int mods)
+[3.408s]       |               [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[3.408s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:26:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kscancode[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.408s]    26 | void keyboard(GLFWwindow* window, int key, [01;35m[Kint scancode[m[K, int act, int mods)
+[3.408s]       |                                            [01;35m[K~~~~^~~~~~~~[m[K
+[3.409s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:26:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmods[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.409s]    26 | void keyboard(GLFWwindow* window, int key, int scancode, int act, [01;35m[Kint mods[m[K)
+[3.409s]       |                                                                   [01;35m[K~~~~^~~~[m[K
+[3.409s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:[m[K In function ‘[01m[Kvoid mouse_button(GLFWwindow*, int, int, int)[m[K’:
+[3.409s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:38:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kbutton[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.409s]    38 | void mouse_button(GLFWwindow* window, [01;35m[Kint button[m[K, int act, int mods)
+[3.409s]       |                                       [01;35m[K~~~~^~~~~~[m[K
+[3.409s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:38:55:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kact[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.409s]    38 | void mouse_button(GLFWwindow* window, int button, [01;35m[Kint act[m[K, int mods)
+[3.409s]       |                                                   [01;35m[K~~~~^~~[m[K
+[3.409s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:38:64:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmods[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.409s]    38 | void mouse_button(GLFWwindow* window, int button, int act, [01;35m[Kint mods[m[K)
+[3.409s]       |                                                            [01;35m[K~~~~^~~~[m[K
+[3.411s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:[m[K In function ‘[01m[Kvoid scroll(GLFWwindow*, double, double)[m[K’:
+[3.411s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:86:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kwindow[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.411s]    86 | void scroll([01;35m[KGLFWwindow* window[m[K, double xoffset, double yoffset)
+[3.411s]       |             [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[3.411s] [01m[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:86:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kxoffset[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.411s]    86 | void scroll(GLFWwindow* window, [01;35m[Kdouble xoffset[m[K, double yoffset)
+[3.411s]       |                                 [01;35m[K~~~~~~~^~~~~~~[m[K
+[11.616s] [ 60%] [32m[1mLinking CXX executable sim[0m
+[12.113s] [100%] Built target sim
+[12.120s] Invoked command in '/zhongzhuang/build/engineer_arm_sim' returned '0': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /zhongzhuang/build/engineer_arm_sim -- -j12 -l12
+[12.127s] Invoking command in '/zhongzhuang/build/engineer_arm_sim': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /zhongzhuang/build/engineer_arm_sim
+[12.132s] -- Install configuration: ""
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/engineer_arm.xml
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/engineer_arm_urdf.urdf
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/base_link.STL
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link1.STL
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link2.STL
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link3.STL
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link4.STL
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link5.STL
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link6.STL
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/carriage_alloy.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/carriage_amber.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_alloy.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_amber.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_carbon.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_drive.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_steel.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_carbon.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_rubber.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_steel.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_carbon.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_rubber.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_steel.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_alloy.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_amber.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_carbon.stl
+[12.132s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_drive.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_steel.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_alloy.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_amber.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_carbon.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_drive.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_rubber.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_steel.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/rod_minus_alloy.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/rod_plus_alloy.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_alloy.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_amber.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_carbon.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_drive.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_steel.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_alloy.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_amber.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_carbon.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_drive.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_steel.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_alloy.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_amber.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_carbon.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_drive.stl
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/rm_arm.urdf
+[12.133s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/rm_arm.xml
+[12.133s] -- Installing: /zhongzhuang/install/engineer_arm_sim/lib/engineer_arm_sim/sim
+[12.141s] -- Set runtime path of "/zhongzhuang/install/engineer_arm_sim/lib/engineer_arm_sim/sim" to ""
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch/sim.launch.py
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch/sim_only.launch.py
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/package_run_dependencies/engineer_arm_sim
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/parent_prefix_path/engineer_arm_sim
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/ament_prefix_path.sh
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/ament_prefix_path.dsv
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/path.sh
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/path.dsv
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.bash
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.sh
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.zsh
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.dsv
+[12.141s] -- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.dsv
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/packages/engineer_arm_sim
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/cmake/engineer_arm_simConfig.cmake
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/cmake/engineer_arm_simConfig-version.cmake
+[12.141s] -- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.xml
+[12.142s] Invoked command in '/zhongzhuang/build/engineer_arm_sim' returned '0': CMAKE_PREFIX_PATH=/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble LD_LIBRARY_PATH=/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /zhongzhuang/build/engineer_arm_sim

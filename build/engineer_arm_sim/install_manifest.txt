@@ -51,6 +51,7 @@
 /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/rm_arm.xml
 /zhongzhuang/install/engineer_arm_sim/lib/engineer_arm_sim/sim
 /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch/sim.launch.py
+/zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch/sim_only.launch.py
 /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/package_run_dependencies/engineer_arm_sim
 /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/parent_prefix_path/engineer_arm_sim
 /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/ament_prefix_path.sh

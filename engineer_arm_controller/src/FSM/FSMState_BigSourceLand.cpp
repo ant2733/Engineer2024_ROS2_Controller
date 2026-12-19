@@ -1,4 +1,5 @@
 #include "FSM/FSMState_BigSourceLand.hpp"
+#include <algorithm>
 
 
 
@@ -32,9 +33,9 @@ void FSMState_BigSourceLand::run()
     joint_command.position[0] = 0.0f;
     joint_command.position[1] = 0.0f;
     joint_command.position[2] = 0.0f;
-    joint_command.position[3] = -target_end_yaw;
-    joint_command.position[4] = target_end_pitch;
-    joint_command.position[5] = 0;
+    joint_command.position[3] = std::max(-2.8, std::min(2.8, -target_end_yaw));
+    joint_command.position[4] = std::max(-1.1, std::min(1.1, target_end_pitch));
+    joint_command.position[5] = 0.0;
     joint_command_publisher->publish(joint_command);
 
     remain_end_roll = joint_command.position[5];

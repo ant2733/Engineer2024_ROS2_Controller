@@ -1,7 +1,14 @@
 // include rclcpp for ROS2
 #include <algorithm>
+#include <chrono>
+#include <mutex>
 #include "engineer_arm_sim/ROS2_controller_thread.hpp"
 #include "engineer_arm_sim/sim.hpp"
+
+// Protects target command arrays between ROS2 callbacks and MuJoCo pos_control
+static std::mutex cmd_mutex;
+static bool has_sucket_state = false;
+static bool last_sucket_state = false;
 
 //init target pos of six joints
 double target_pos[6] = {0, 0, 0, 0, 0, 0};
@@ -9,6 +16,12 @@ double target_pos[6] = {0, 0, 0, 0, 0, 0};
 double target_vel[6] = {0, 0, 0, 0, 0, 0};
 //init target torque of six joints
 double target_torque[6] = {10, 0, 0, 0, 0, 0};
+//init target gripper slide position in meters (-0.0055 closed ~ +0.00645 open)
+double target_grip = 0.0;
+constexpr double GRIP_MIN = -0.0055;
+constexpr double GRIP_MAX = 0.00645;
+constexpr double GRIP_CLOSED = -0.0050;
+constexpr double GRIP_OPEN = 0.0055;
 
 //init position PID class (controller) for six joints
 Class_PID pos_pid[6];
@@ -82,6 +95,7 @@ void motor_MIT_controller()
 */
 void ROS2_JointCommand_callback(const engineer_msg::msg::JointCommand::SharedPtr msg)
 {
+    std::lock_guard<std::mutex> lock(cmd_mutex);
     //Set target position of six joints
     for(int i = 0; i < 6; i++) {
         target_pos[i] = msg->position[i];
@@ -97,23 +111,60 @@ void ROS2_JointCommand_callback(const engineer_msg::msg::JointCommand::SharedPtr
 }
 
 /**
+ * @brief ROS2 SucketState subscriber callback (mapped to RM_Arm two-finger gripper on state change)
+*/
+void ROS2_SucketCommand_callback(const engineer_msg::msg::SucketState::SharedPtr msg)
+{
+    std::lock_guard<std::mutex> lock(cmd_mutex);
+    // Only act on state transitions so periodic controller broadcasts don't override /gripper_command
+    if (!has_sucket_state) {
+        has_sucket_state = true;
+        last_sucket_state = msg->state;
+        if (msg->state) {
+            target_grip = GRIP_CLOSED;
+        }
+        return;
+    }
+    if (msg->state != last_sucket_state) {
+        last_sucket_state = msg->state;
+        target_grip = msg->state ? GRIP_CLOSED : GRIP_OPEN;
+    }
+}
+
+/**
+ * @brief ROS2 continuous gripper slide command callback (meters, [-0.0055, 0.00645])
+*/
+void ROS2_GripperCommand_callback(const std_msgs::msg::Float64::SharedPtr msg)
+{
+    std::lock_guard<std::mutex> lock(cmd_mutex);
+    target_grip = std::max(GRIP_MIN, std::min(GRIP_MAX, msg->data));
+}
+
+/**
  * @brief ROS2 JointState publisher function
  * 
  * @param joint_state_pub ROS2 JointState publisher
 */
 void ROS2_JointState_publisher(std::shared_ptr<rclcpp::Publisher<engineer_msg::msg::JointState, std::allocator<void>>> joint_state_pub)
 {
-    // std::cout << "ROS2_JointState_publisher" << std::endl;
-    // ROS2 JointState message
+    if (!sim_running.load() || !rclcpp::ok()) {
+        return;
+    }
     auto joint_state_msg = std::make_shared<engineer_msg::msg::JointState>();
     joint_state_msg->header.stamp = rclcpp::Clock().now();
     joint_state_msg->header.frame_id = "rm_arm";
-    // RM_Arm has 11 joints (J1-J6 + 5 closed-loop gripper joints); JointState holds the 6 arm joints.
-    const int num_arm_joints = std::min(6, m->njnt);
-    for (int i = 0; i < num_arm_joints; i++) {
-        joint_state_msg->position[i] = d->qpos[m->jnt_qposadr[i]];
-        joint_state_msg->velocity[i] = d->qvel[m->jnt_dofadr[i]];
-        joint_state_msg->torque[i] = d->qfrc_applied[m->jnt_dofadr[i]];
+    {
+        std::lock_guard<std::mutex> lock(sim_mutex);
+        if (!m || !d) {
+            return;
+        }
+        // RM_Arm has 11 joints (J1-J6 + 5 closed-loop gripper joints); JointState holds the 6 arm joints.
+        const int num_arm_joints = std::min(6, m->njnt);
+        for (int i = 0; i < num_arm_joints; i++) {
+            joint_state_msg->position[i] = d->qpos[m->jnt_qposadr[i]];
+            joint_state_msg->velocity[i] = d->qvel[m->jnt_dofadr[i]];
+            joint_state_msg->torque[i] = d->qfrc_applied[m->jnt_dofadr[i]];
+        }
     }
     joint_state_pub->publish(*joint_state_msg);
 }
@@ -122,19 +173,26 @@ void ROS2_JointState_publisher(std::shared_ptr<rclcpp::Publisher<engineer_msg::m
  * @brief motor position controller
 */
 void pos_control(const mjModel* m, mjData* d){
-    // static int count = 0;
-    // count++;
-    // if (count % 1000 == 0) {
-    //     target_pos[4] += 1.0f;
-    // }
+    double local_pos[6];
+    double local_grip;
+    {
+        std::lock_guard<std::mutex> lock(cmd_mutex);
+        for (int i = 0; i < 6; i++) {
+            local_pos[i] = target_pos[i];
+        }
+        local_grip = target_grip;
+    }
 
     const int num_arm_joints = std::min(6, m->njnt);
     for (int i = 0; i < num_arm_joints; i++) {
-        d->qpos[m->jnt_qposadr[i]] = target_pos[i];
+        d->qpos[m->jnt_qposadr[i]] = local_pos[i];
         d->qvel[m->jnt_dofadr[i]] = 0.0;
         if (i < m->nu) {
-            d->ctrl[i] = target_pos[i];
+            d->ctrl[i] = local_pos[i];
         }
+    }
+    if (m->nu > 6) {
+        d->ctrl[6] = local_grip;
     }
 }
 
@@ -144,23 +202,6 @@ void pos_control(const mjModel* m, mjData* d){
 */
 void ROS2_controller_thread_func()
 {
-    // //init position PID contorllers
-    // pos_pid[0].Init(6.0f, 0.0f, 0.0f, 0.0f, 0.0f, 8.0f);
-    // pos_pid[1].Init(6.0f, 0.0f, 0.0f, 0.0f, 0.0f, 8.0f);
-    // pos_pid[2].Init(5.0f, 0.0f, 0.0f, 0.0f, 0.0f, 8.0f);
-    // pos_pid[3].Init(10.0f, 0.0f, 0.0f, 0.0f, 0.0f, 8.0f);
-    // pos_pid[4].Init(8.0f, 0.0f, 0.0f, 0.0f, 0.0f, 8.0f);
-    // pos_pid[5].Init(8.0f, 0.0f, 0.0f, 0.0f, 0.0f, 8.0f);
-    // //init velocity PID contorllers
-    // vel_pid[0].Init(5.5f, 2.0f, 0.0f, 0.0f, 30.0f, 90.0f);
-    // vel_pid[1].Init(5.0f, 2.0f, 0.0f, 0.0f, 30.0f, 90.0f);
-    // vel_pid[2].Init(0.6f, 0.2, 0.0f, 0.0f, 12.0f, 36.0f);
-    // vel_pid[3].Init(0.2f, 0.1f, 0.0f, 0.0f, 3.0f, 6.0f);
-    // vel_pid[4].Init(0.1, 0.05, 0.0f, 0.0f, 3.0f, 6.0f);
-    // vel_pid[5].Init(0.1, 0.05, 0.0f, 0.0f, 3.0f, 6.0f);
-
-    // ROS2 node initialization
-    rclcpp::init(0, nullptr);
     auto node = rclcpp::Node::make_shared("ROS2_controller_thread");
     
     //ROS2 JointState publisher Initialization
@@ -169,15 +210,20 @@ void ROS2_controller_thread_func()
     //ROS2 JointCommand subscriber Initialization
     auto joint_command_sub = node->create_subscription<engineer_msg::msg::JointCommand>("joint_command", 10, ROS2_JointCommand_callback);
 
-    //ROS2 controller timer, 1ms
-    
-    //由于由于mujoco中使用PID控制和MIT位置控制的效果都不好，所以放弃使用基于力学的控制器，直接设置关节角度
-    // auto controller_timer = node->create_wall_timer(std::chrono::milliseconds(1), motor_position_controller);
+    //ROS2 SucketState subscriber (true=close gripper, false=open gripper)
+    auto sucket_command_sub = node->create_subscription<engineer_msg::msg::SucketState>("sucket_command", 10, ROS2_SucketCommand_callback);
+
+    //ROS2 continuous gripper slide subscriber (meters: -0.0055 closed ~ +0.00645 open)
+    auto gripper_command_sub = node->create_subscription<std_msgs::msg::Float64>("gripper_command", 10, ROS2_GripperCommand_callback);
 
     //ROS2 JointState Publish Timer, 20ms
     auto joint_state_pub_timer = node->create_wall_timer(std::chrono::milliseconds(20), [joint_state_pub]() -> void {ROS2_JointState_publisher(joint_state_pub);});
 
-    // ROS2 spin
-    rclcpp::spin(node);
-    
+    // Spin until window closes or SIGINT, ensuring node & DDS entities are destroyed cleanly before rclcpp::shutdown()
+    rclcpp::executors::SingleThreadedExecutor executor;
+    executor.add_node(node);
+    while (sim_running.load() && rclcpp::ok()) {
+        executor.spin_once(std::chrono::milliseconds(10));
+    }
+    executor.remove_node(node);
 }

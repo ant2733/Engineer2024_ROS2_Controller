@@ -29,6 +29,8 @@ find_package(rosbag2_cpp REQUIRED)
 # find_package(<dependency> REQUIRED)
 
 file(GLOB SOURCES "src/**" "src/**/**")
+# Exclude legacy RoboWalker 2024 IKFast solver (replaced by KDL+Eigen LM IK for RM_Arm)
+list(FILTER SOURCES EXCLUDE REGEX "ikfast_solver\\.cpp$")
 
 include_directories(include)
 include_directories(/usr/include/eigen3)

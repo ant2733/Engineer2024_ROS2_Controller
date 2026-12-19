@@ -26,10 +26,20 @@ void FSMState_LittleSourceLand::enter()
     reader_1 = std::make_unique<rosbag2_cpp::readers::SequentialReader>();
     reader_2 = std::make_unique<rosbag2_cpp::readers::SequentialReader>();
     reader_3 = std::make_unique<rosbag2_cpp::readers::SequentialReader>();
-    
-    reader_1->open(storage_options_1, converter_options);
-    reader_2->open(storage_options_2, converter_options);
-    reader_3->open(storage_options_3, converter_options);
+
+    try {
+        reader_1->open(storage_options_1, converter_options);
+        reader_2->open(storage_options_2, converter_options);
+        reader_3->open(storage_options_3, converter_options);
+    } catch (const std::exception& e) {
+        RCLCPP_ERROR(node->get_logger(), "Failed to open little_resource bags: %s", e.what());
+        reader_1.reset();
+        reader_2.reset();
+        reader_3.reset();
+        robotarm_state_code = 0x00;
+        fsm.setCommand(FSMCommand::CUSTOM_CONTROL);
+        return;
+    }
 
     if (reader_1->has_next())
     {
@@ -57,6 +67,11 @@ void FSMState_LittleSourceLand::enter()
 
 void FSMState_LittleSourceLand::run()
 {
+    if (!reader_1 || !reader_2 || !reader_3) {
+        robotarm_state_code = 0x00;
+        fsm.setCommand(FSMCommand::CUSTOM_CONTROL);
+        return;
+    }
     engineer_msg::msg::LiftState lift_state;
     engineer_msg::msg::SucketState sucket_state;
 

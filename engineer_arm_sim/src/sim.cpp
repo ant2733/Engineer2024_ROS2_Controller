@@ -7,6 +7,8 @@
 // MuJoCo data structures
 mjModel* m = NULL;                  // MuJoCo model
 mjData* d = NULL;                   // MuJoCo data
+std::mutex sim_mutex;
+std::atomic<bool> sim_running(true);
 mjvCamera cam;                      // abstract camera
 mjvOption opt;                      // visualization options
 mjvScene scn;                       // abstract scene
@@ -89,6 +91,7 @@ void scroll(GLFWwindow* window, double xoffset, double yoffset)
 
 int main(int argc, char **argv)
 {
+    rclcpp::init(argc, argv);
 
     // Initialize MuJoCo
     // mj_activate("your_license_key_path");
@@ -114,7 +117,11 @@ int main(int argc, char **argv)
         mju_error("Could not initialize GLFW");
 
     // create window, make OpenGL context current, request v-sync
-    GLFWwindow* window = glfwCreateWindow(1200, 900, "Demo", NULL, NULL);
+    GLFWwindow* window = glfwCreateWindow(1200, 900, "RM_Arm MuJoCo Sim", NULL, NULL);
+    if (!window) {
+        glfwTerminate();
+        mju_error("Could not create GLFW window (check DISPLAY / OpenGL)");
+    }
     glfwMakeContextCurrent(window);
     glfwSwapInterval(1);
 
@@ -142,26 +149,24 @@ int main(int argc, char **argv)
     glfwSetMouseButtonCallback(window, mouse_button);
     glfwSetScrollCallback(window, scroll);
 
-    //create a ROS2 controller thread
+    // Create joinable ROS2 thread (must be joined before destroying MuJoCo/rclcpp)
+    sim_running.store(true);
     std::thread ROS2_controller_thread(ROS2_controller_thread_func);
-    ROS2_controller_thread.detach();
 
-    while ( !glfwWindowShouldClose(window) ) {
-        mjtNum simstart = d->time;
-        // advance interactive simulation for 1/30 sec
-        //  Assuming MuJoCo can simulate faster than real-time, which it usually can,
-        //  this loop will finish on time for the next frame to be rendered at 30 fps.
-        //  Otherwise add a cpu timer and exit this loop when it is time to render.
-        while( d->time - simstart < 1.0/30.0 ){
-            mj_step(m, d);
+    while ( !glfwWindowShouldClose(window) && rclcpp::ok() ) {
+        {
+            std::lock_guard<std::mutex> lock(sim_mutex);
+            mjtNum simstart = d->time;
+            // advance interactive simulation for 1/30 sec
+            while( d->time - simstart < 1.0/30.0 ){
+                mj_step(m, d);
+            }
+            mjv_updateScene(m, d, &opt, NULL, &cam, mjCAT_ALL, &scn);
         }
-        // get framebuffer viewport
 
+        // get framebuffer viewport and render
         mjrRect viewport = {0, 0, 0, 0};
         glfwGetFramebufferSize(window, &viewport.width, &viewport.height);
-
-        // update scene and render
-        mjv_updateScene(m, d, &opt, NULL, &cam, mjCAT_ALL, &scn);
         mjr_render(viewport, &scn, &con);
 
         // swap OpenGL buffers (blocking call due to v-sync)
@@ -171,18 +176,27 @@ int main(int argc, char **argv)
         glfwPollEvents();
     }
 
-    // Do something with simulation data
+    // Stop and join ROS2 thread BEFORE tearing down rclcpp and MuJoCo data
+    sim_running.store(false);
+    if (ROS2_controller_thread.joinable()) {
+        ROS2_controller_thread.join();
+    }
+    if (rclcpp::ok()) {
+        rclcpp::shutdown();
+    }
 
-    //free visualization storage
+    // free visualization storage and GLFW window
     mjv_freeScene(&scn);
     mjr_freeContext(&con);
+    glfwDestroyWindow(window);
+    glfwTerminate();
 
-    // Clean up
+    // Clean up MuJoCo
     mj_deleteData(d);
+    d = NULL;
     mj_deleteModel(m);
+    m = NULL;
     mj_deactivate();
-
-    rclcpp::shutdown();
 
     return 0;
 }

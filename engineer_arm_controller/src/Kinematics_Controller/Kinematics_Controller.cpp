@@ -1,31 +1,64 @@
 #include "Kinematics_Controller/Kinematics_Controller.hpp"
+#include <algorithm>
+#include <cmath>
+#include <limits>
+#include <stdexcept>
+#include <vector>
 
-Kinematics_Controller::Kinematics_Controller(){
-    if (!kdl_parser::treeFromFile(ament_index_cpp::get_package_share_directory("engineer_arm_controller") + "/urdf/engineer_arm_urdf.urdf", kdl_tree)){
-        throw std::runtime_error("Failed to construct kdl tree");
-   }
-    if(!kdl_tree.getChain("base_link", "link6", kdl_chain)){
-        throw std::runtime_error("Failed to construct kdl chain");
+Kinematics_Controller::Kinematics_Controller()
+{
+    const std::string urdf_path =
+        ament_index_cpp::get_package_share_directory("engineer_arm_controller") + "/urdf/rm_arm.urdf";
+    if (!kdl_parser::treeFromFile(urdf_path, kdl_tree)) {
+        throw std::runtime_error("Failed to construct kdl tree from: " + urdf_path);
     }
-    fk_solver =  new KDL::ChainFkSolverPos_recursive(kdl_chain);
+    if (!kdl_tree.getChain("base_link", "tcp", kdl_chain)) {
+        throw std::runtime_error("Failed to construct kdl chain (base_link -> tcp)");
+    }
+    if (kdl_chain.getNrOfJoints() != 6) {
+        throw std::runtime_error("Expected 6 movable joints in base_link -> tcp chain");
+    }
+
+    fk_solver = new KDL::ChainFkSolverPos_recursive(kdl_chain);
+    jac_solver = new KDL::ChainJntToJacSolver(kdl_chain);
+
+    // RM_Arm 正装模型关节限位（rad），与 rm_arm.urdf / rm_arm.xml 一致
+    joint_min_ << -M_PI, -1.25, -1.70, -2.80, -1.10, -M_PI;
+    joint_max_ <<  M_PI,  1.25,  0.90,  2.80,  1.10,  M_PI;
+
     now_joint_angles_.setZero();
     target_joint_angles_.setZero();
     now_end_Effector_euler_.setZero();
-    now_end_Effector_rotation_matrix_.setZero();
-    target_end_Effector_rotation_matrix_.setZero();
+    now_end_Effector_rotation_matrix_.setIdentity();
+    target_end_Effector_rotation_matrix_.setIdentity();
 
-    setTargetEndEffector(0.5, 0.2, 0.0, M_PI, 0.0, 0.0);
+    // 以正装零位 TCP 位姿作为初始目标，避免上电/启动时发生大跳变
+    forwardKinematicsUnlocked();
+    target_end_Effector_rotation_matrix_ = now_end_Effector_rotation_matrix_;
 }
 
-Kinematics_Controller::~Kinematics_Controller(){
+Kinematics_Controller::~Kinematics_Controller()
+{
     delete fk_solver;
+    delete jac_solver;
+}
+
+Eigen::Matrix<double, 6, 1> Kinematics_Controller::clampJoints(const Eigen::Matrix<double, 6, 1>& q) const
+{
+    Eigen::Matrix<double, 6, 1> clamped;
+    for (int i = 0; i < 6; ++i) {
+        clamped(i) = std::max(joint_min_(i), std::min(joint_max_(i), q(i)));
+    }
+    return clamped;
 }
 
 /**
  * @brief Set the now joint angles
-*/
-void Kinematics_Controller::setNowJointAngles(double joint1, double joint2, double joint3, double joint4, double joint5, double joint6)
+ */
+void Kinematics_Controller::setNowJointAngles(double joint1, double joint2, double joint3,
+                                              double joint4, double joint5, double joint6)
 {
+    std::lock_guard<std::mutex> lock(mutex_);
     now_joint_angles_(0, 0) = joint1;
     now_joint_angles_(1, 0) = joint2;
     now_joint_angles_(2, 0) = joint3;
@@ -35,275 +68,262 @@ void Kinematics_Controller::setNowJointAngles(double joint1, double joint2, doub
 }
 
 /**
- * @brief Set the target end effector
-*/
-void Kinematics_Controller::setTargetEndEffector(double x, double y, double z, double roll, double pitch, double yaw){
-    //避免xyz为0导致IKFast算不出来
-    //我也不知道为什么。除0错误？
-    if(x == 0.0){
-        x = 0.0001;
-    }
-    if(y == 0.0){
-        y = 0.0001;
-    }
-    if(z == 0.0){
-        z = 0.0001;
-    }
-    
+ * @brief Set the target end effector (base_link -> tcp, XYZ + RPY)
+ */
+void Kinematics_Controller::setTargetEndEffector(double x, double y, double z,
+                                                 double roll, double pitch, double yaw)
+{
+    std::lock_guard<std::mutex> lock(mutex_);
     Eigen::Vector3d translation(x, y, z);
     Eigen::Affine3d transform = Eigen::Translation3d(translation) *
                                 Eigen::AngleAxisd(yaw, Eigen::Vector3d::UnitZ()) *
                                 Eigen::AngleAxisd(pitch, Eigen::Vector3d::UnitY()) *
                                 Eigen::AngleAxisd(roll, Eigen::Vector3d::UnitX());
 
-    if (yaw  < 0.001f && yaw > -0.001f && pitch > 1.569f)
-    {
+    if (yaw < 0.001 && yaw > -0.001 && pitch > 1.569) {
         groundMode = true;
-    }
-    else{
+    } else {
         groundMode = false;
     }
-    
 
     target_end_Effector_rotation_matrix_ = transform.matrix();
 }
 
-/**
- * @brief 判断解是否合法
-*/
-bool isValidJoint(std::vector<IkReal> solution){
-    if(solution[0] > M_PI * 4.0 / 18.0) return false;
-    if(solution[0] < -M_PI * 5.0 / 18.0) return false;
-    if(solution[1] > 0.24) return false;
-    if (solution[2] < 0.0) return false;
-    if(solution[4] > M_PI / 2) return false;
-    if(solution[4] < -M_PI / 2) return false;
-    return true;
-}
+bool Kinematics_Controller::solveSingleSeed(const KDL::Frame& target_frame,
+                                            const Eigen::Matrix<double, 6, 1>& q_seed,
+                                            const Eigen::Matrix<double, 6, 1>& weights,
+                                            Eigen::Matrix<double, 6, 1>& q_sol,
+                                            double& final_cost)
+{
+    Eigen::Matrix<double, 6, 1> q = clampJoints(q_seed);
+    const Eigen::Matrix<double, 6, 6> W = weights.asDiagonal();
 
+    KDL::JntArray q_kdl(6);
+    KDL::Frame cur_frame;
+    KDL::Jacobian jac(6);
 
-//角度归一化
-double NormAngle(double angle){
-    float a = std::fmod(angle + M_PI, 2.0 * M_PI);
-    if (a < 0.0)
-    {
-        a += 2.0 * M_PI;
+    auto eval_state = [&](const Eigen::Matrix<double, 6, 1>& q_in,
+                          Eigen::Matrix<double, 6, 1>& err_out,
+                          Eigen::Matrix<double, 6, 6>& J_out) -> bool {
+        for (int i = 0; i < 6; ++i) {
+            q_kdl(i) = q_in(i);
+        }
+        if (fk_solver->JntToCart(q_kdl, cur_frame) < 0) {
+            return false;
+        }
+        if (jac_solver->JntToJac(q_kdl, jac) < 0) {
+            return false;
+        }
+        const KDL::Twist twist_err = KDL::diff(cur_frame, target_frame);
+        err_out << twist_err.vel.x(), twist_err.vel.y(), twist_err.vel.z(),
+                   twist_err.rot.x(), twist_err.rot.y(), twist_err.rot.z();
+        J_out = jac.data.topLeftCorner<6, 6>();
+        return true;
+    };
+
+    Eigen::Matrix<double, 6, 1> err;
+    Eigen::Matrix<double, 6, 6> J;
+    if (!eval_state(q, err, J)) {
+        final_cost = std::numeric_limits<double>::max();
+        return false;
     }
-    return a - M_PI;
+
+    double cost = err.transpose() * W * err;
+    double lambda = 1e-2;
+    const double max_step = 0.5;
+
+    for (int iter = 0; iter < 80; ++iter) {
+        const double pos_err = err.head<3>().norm();
+        const double ori_err = (weights.tail<3>().cwiseProduct(err.tail<3>())).norm();
+        if (pos_err < 1e-4 && ori_err < 1e-3) {
+            q_sol = q;
+            final_cost = std::sqrt(cost);
+            return true;
+        }
+
+        Eigen::Matrix<double, 6, 6> H = J.transpose() * W * J;
+        for (int i = 0; i < 6; ++i) {
+            H(i, i) += lambda * lambda;
+        }
+        const Eigen::Matrix<double, 6, 1> g = J.transpose() * W * err;
+        Eigen::Matrix<double, 6, 1> dq = H.ldlt().solve(g);
+
+        if (!dq.allFinite()) {
+            lambda = std::min(10.0, lambda * 5.0);
+            continue;
+        }
+
+        const double step_norm = dq.norm();
+        if (step_norm > max_step) {
+            dq *= (max_step / step_norm);
+        }
+
+        const Eigen::Matrix<double, 6, 1> q_try = clampJoints(q + dq);
+        Eigen::Matrix<double, 6, 1> err_try;
+        Eigen::Matrix<double, 6, 6> J_try;
+        if (!eval_state(q_try, err_try, J_try)) {
+            lambda = std::min(10.0, lambda * 3.0);
+            continue;
+        }
+
+        const double cost_try = err_try.transpose() * W * err_try;
+        if (cost_try < cost) {
+            q = q_try;
+            err = err_try;
+            J = J_try;
+            cost = cost_try;
+            lambda = std::max(1e-5, lambda * 0.5);
+        } else {
+            lambda = std::min(10.0, lambda * 3.0);
+        }
+    }
+
+    q_sol = q;
+    final_cost = std::sqrt(cost);
+    const double pos_err = err.head<3>().norm();
+    const double ori_err = (weights.tail<3>().cwiseProduct(err.tail<3>())).norm();
+    return (pos_err < 2e-3 && ori_err < 2e-2);
 }
 
-/**
- * @brief Inverse kinematics based on IKFAST
-*/
-void Kinematics_Controller::inverseKinematics(){
-    ikfast::IkSolutionList<IkReal> solutions;
-    IkReal eerot[9],eetrans[3];
-    eerot[0] = target_end_Effector_rotation_matrix_(0, 0);
-    eerot[1] = target_end_Effector_rotation_matrix_(0, 1);
-    eerot[2] = target_end_Effector_rotation_matrix_(0, 2);
-    eetrans[0] = target_end_Effector_rotation_matrix_(0, 3);
-    eerot[3] = target_end_Effector_rotation_matrix_(1, 0);
-    eerot[4] = target_end_Effector_rotation_matrix_(1, 1);
-    eerot[5] = target_end_Effector_rotation_matrix_(1, 2);
-    eetrans[1] = target_end_Effector_rotation_matrix_(1, 3);
-    eerot[6] = target_end_Effector_rotation_matrix_(2, 0);
-    eerot[7] = target_end_Effector_rotation_matrix_(2, 1);
-    eerot[8] = target_end_Effector_rotation_matrix_(2, 2);
-    eetrans[2] = target_end_Effector_rotation_matrix_(2, 3);
+bool Kinematics_Controller::solveIKWithWeightsUnlocked(const Eigen::Matrix<double, 6, 1>& weights)
+{
+    const KDL::Frame target_frame(
+        KDL::Rotation(
+            target_end_Effector_rotation_matrix_(0, 0), target_end_Effector_rotation_matrix_(0, 1), target_end_Effector_rotation_matrix_(0, 2),
+            target_end_Effector_rotation_matrix_(1, 0), target_end_Effector_rotation_matrix_(1, 1), target_end_Effector_rotation_matrix_(1, 2),
+            target_end_Effector_rotation_matrix_(2, 0), target_end_Effector_rotation_matrix_(2, 1), target_end_Effector_rotation_matrix_(2, 2)),
+        KDL::Vector(
+            target_end_Effector_rotation_matrix_(0, 3),
+            target_end_Effector_rotation_matrix_(1, 3),
+            target_end_Effector_rotation_matrix_(2, 3)));
 
-    //RCLCPP_INFO(node->get_logger(), "x: %f, y: %f, z: %f", eetrans[0], eetrans[1], eetrans[2]);
+    const double base_yaw = std::atan2(target_end_Effector_rotation_matrix_(1, 3),
+                                       target_end_Effector_rotation_matrix_(0, 3));
 
-    // bool bSuccess = ComputeIk(eetrans, eerot, NULL, solutions);
-    // if(!bSuccess){
-    //     std::cout << "Inverse kinematics failed." << std::endl;
-    //     //print the target_end_Effector_rotation_matrix_
-    //     std::cout << "target_end_Effector_rotation_matrix_:" << std::endl;
-    //     std::cout << target_end_Effector_rotation_matrix_ << std::endl;
-    //     return;
-    // }
-    //如果计算不成功，则x和z以不同比例往里收，直至成功
-    int count = 0;
-    bool bSuccess = false;
-    while (!bSuccess)
-    {
-        bSuccess = ComputeIk(eetrans, eerot, NULL, solutions);
+    // 优先从当前关节角热启动（保证轨迹连续性），失败时再尝试非奇异备用种子
+    std::vector<Eigen::Matrix<double, 6, 1>> seeds;
+    seeds.reserve(5);
+    seeds.push_back(now_joint_angles_);
+    Eigen::Matrix<double, 6, 1> s1, s2, s3, s4;
+    s1 << base_yaw, -0.20, -0.30, 0.0,  0.35, 0.0;
+    s2 << base_yaw, -0.20, -0.30, 0.0, -0.35, 0.0;
+    s3 << 0.0,      -0.25, -0.25, 0.0,  0.35, 0.0;
+    s4 << 0.0,      -0.25, -0.25, 0.0, -0.35, 0.0;
+    seeds.push_back(s1);
+    seeds.push_back(s2);
+    seeds.push_back(s3);
+    seeds.push_back(s4);
 
-        if (bSuccess)
-        {
-            std::vector<IkReal> solvalues(GetNumJoints());
-            std::vector<IkReal> closestSolution = {10.0, 0.0, 0.0, 0.0, 0.0, 0.0};
-            double minError = std::numeric_limits<double>::max();
+    // 首先尝试热启动解，一旦收敛直接采纳，确保关节连续平滑
+    Eigen::Matrix<double, 6, 1> q_cand;
+    double cost_cand = std::numeric_limits<double>::max();
+    if (solveSingleSeed(target_frame, seeds[0], weights, q_cand, cost_cand)) {
+        target_joint_angles_ = q_cand;
+        return true;
+    }
 
-            for (std::size_t i = 0; i < solutions.GetNumSolutions(); ++i) {
-                const ikfast::IkSolutionBase<IkReal>& sol = solutions.GetSolution(i);
-                std::vector<IkReal> vsolfree(sol.GetFree().size());
-                sol.GetSolution(&solvalues[0], vsolfree.size() > 0 ? &vsolfree[0] : NULL);
+    // 热启动未收敛时，遍历备用种子选取最接近当前关节角的可行解
+    bool found_converged = false;
+    double best_dist = std::numeric_limits<double>::max();
+    Eigen::Matrix<double, 6, 1> best_q = target_joint_angles_;
 
-                // 计算当前解与当前位置的平方误差
-                double error = 0.0;
-                for (std::size_t j = 0; j < solvalues.size(); ++j) {
-                    double jointError = NormAngle(solvalues[j] - now_joint_angles_(j));
-                    error += jointError * jointError;
-                }
-
-                // 如果当前解的误差更小，则更新最小误差和最接近的解
-                if (error < minError && isValidJoint(solvalues)) {
-                    minError = error;
-                    closestSolution = solvalues;
-                }
-            }
-
-            if (closestSolution[0] < 4.0)
-            {
-                for (size_t i = 0; i < 6; i++)
-                {
-                    target_joint_angles_(i, 0) = closestSolution[i];
-                }
-            }
-            else{
-                bSuccess = false;
-                std::cout << "No valid solutions!" << std::endl;
+    for (size_t i = 1; i < seeds.size(); ++i) {
+        Eigen::Matrix<double, 6, 1> q_try;
+        double cost_try = std::numeric_limits<double>::max();
+        if (solveSingleSeed(target_frame, seeds[i], weights, q_try, cost_try)) {
+            const double dist = (q_try - now_joint_angles_).squaredNorm();
+            if (!found_converged || dist < best_dist) {
+                found_converged = true;
+                best_dist = dist;
+                best_q = q_try;
             }
         }
-        
-        if (!bSuccess)
-        {
-            if(fabs(eetrans[2] / eetrans[0]) > 0.6){
-                if (eetrans[0] < 0.3)
-                {
-                    eetrans[2] *= 0.8;
-                }
-                else if (eetrans[0] < 0.35)
-                {
-                    eetrans[0] *= 0.9;
-                }
-                else if (eetrans[0] < 0.4)
-                {
-                    eetrans[0] *= 0.95;
-                }
-                else
-                {
-                    eetrans[2] *= 0.98;
-                }
-            }
-            else{
-                eetrans[0] *= 0.995;
-            }
-
-            if (eetrans[1] < -0.2)
-            {
-                eetrans[1] *= 0.98;
-            }
-        }
-        
-
-        count ++;
-        if (count > 50)
-        {
-            std::cerr << "Inverse kinematics failed." << std::endl;
-            return;
-        }
-        
     }
-    
-    
-    
 
-    // // 输出最接近的解
-    // std::cout << "Closest Solution: ";
-    // for (const auto& jointValue : closestSolution) {
-    //     std::cout << jointValue << ", ";
-    // }
-    // std::cout << std::endl;
+    if (found_converged) {
+        target_joint_angles_ = best_q;
+        return true;
+    }
+
+    return false;
 }
 
 /**
- * @brief Inverse kinematics for ground mode
-*/
-void Kinematics_Controller::inverseKinematicsGround(){
-    //大小臂长度
-    double lf = 0.325;
-    double lt = 0.240;
-    //计算虚拟臂长度
-    double x = target_end_Effector_rotation_matrix_(0, 3) * 0.85;
-    double y = target_end_Effector_rotation_matrix_(1, 3);
-    double z = target_end_Effector_rotation_matrix_(2, 3);
-    double lVirtual = sqrt(x*x + y*y + z*z);
-    float sigma, alpha, beta, theta;
-    if (lVirtual > lf + lt - 0.002)
-    {
-        return; //无解
+ * @brief Inverse kinematics based on KDL + Eigen Damped Least-Squares (LM)
+ */
+void Kinematics_Controller::inverseKinematics()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
+    Eigen::Matrix<double, 6, 1> weights;
+    weights << 10.0, 10.0, 10.0, 1.0, 1.0, 1.0;
+    if (!solveIKWithWeightsUnlocked(weights)) {
+        std::cerr << "Inverse kinematics failed (target may be out of RM_Arm workspace)." << std::endl;
     }
-    if (x < 0.15)
-    {
-        return;
-    }
-    
-    sigma = asin(y/lVirtual);
-    alpha = acos((lVirtual * lVirtual + lf * lf - lt * lt) / (2 * lf * lVirtual));
-    beta = acos((lf*lf +lt*lt - lVirtual * lVirtual) / (2 * lt * lf));
-    theta = asin(z/x);
-
-    if (isnan(sigma) || isnan(alpha) || isnan(beta) || isnan(theta))
-    {
-        return;
-    }
-
-    target_joint_angles_(0, 0) = theta;
-    target_joint_angles_(1, 0) = -alpha - sigma;
-    target_joint_angles_(2, 0) = -beta + M_PI;
-    target_joint_angles_(3, 0) = -target_joint_angles_(1, 0) - target_joint_angles_(2, 0);
-    target_joint_angles_(4, 0) = theta + M_PI / 2;
 }
 
 /**
- * @brief Forward kinematics based on KDL
-*/
-void Kinematics_Controller::forwardKinematics(){
-    //define kdl_frame_
+ * @brief Inverse kinematics for ground mode (prioritize XYZ position, relax yaw/orientation)
+ */
+void Kinematics_Controller::inverseKinematicsGround()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
+    Eigen::Matrix<double, 6, 1> weights;
+    weights << 10.0, 10.0, 10.0, 0.3, 0.3, 0.0;
+    if (!solveIKWithWeightsUnlocked(weights)) {
+        std::cerr << "Ground-mode inverse kinematics failed." << std::endl;
+    }
+}
 
+/**
+ * @brief Forward kinematics based on KDL (base_link -> tcp)
+ */
+void Kinematics_Controller::forwardKinematics()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
+    forwardKinematicsUnlocked();
+}
+
+void Kinematics_Controller::forwardKinematicsUnlocked()
+{
     KDL::JntArray jnt_pos_in(kdl_chain.getNrOfJoints());
-    KDL::JntArray jnt_pos_out(kdl_chain.getNrOfJoints());
-    for (size_t i = 0; i < 6; i++)
-    {
+    for (size_t i = 0; i < 6; ++i) {
         jnt_pos_in(i) = now_joint_angles_(i, 0);
     }
     fk_solver->JntToCart(jnt_pos_in, kdl_frame);
-    kdl_frame.M.GetRPY(now_end_Effector_euler_(3, 0), now_end_Effector_euler_(4, 0), now_end_Effector_euler_(5, 0));
-    //get XYZ
+    kdl_frame.M.GetRPY(now_end_Effector_euler_(3, 0),
+                       now_end_Effector_euler_(4, 0),
+                       now_end_Effector_euler_(5, 0));
     now_end_Effector_euler_(0, 0) = kdl_frame.p.x();
     now_end_Effector_euler_(1, 0) = kdl_frame.p.y();
     now_end_Effector_euler_(2, 0) = kdl_frame.p.z();
-    //get rotation matrix
-    Eigen::Vector3d translation(kdl_frame.p.x(), kdl_frame.p.y(), kdl_frame.p.z());
-    Eigen::Affine3d transform = Eigen::Translation3d(translation) *
-                                Eigen::AngleAxisd(now_end_Effector_euler_(5, 0), Eigen::Vector3d::UnitZ()) *
-                                Eigen::AngleAxisd(now_end_Effector_euler_(4, 0), Eigen::Vector3d::UnitY()) *
-                                Eigen::AngleAxisd(now_end_Effector_euler_(3, 0), Eigen::Vector3d::UnitX());
-    now_end_Effector_rotation_matrix_ = transform.matrix();
-    
-    // now_end_Effector_rotation_matrix_ = kdl_frame.M.data;
-    // now_end_Effector_euler_ = kdl_frame.M.GetEulerZYX(2, 1, 0);
+
+    Eigen::Matrix4d T = Eigen::Matrix4d::Identity();
+    for (int r = 0; r < 3; ++r) {
+        for (int c = 0; c < 3; ++c) {
+            T(r, c) = kdl_frame.M(r, c);
+        }
+    }
+    T(0, 3) = kdl_frame.p.x();
+    T(1, 3) = kdl_frame.p.y();
+    T(2, 3) = kdl_frame.p.z();
+    now_end_Effector_rotation_matrix_ = T;
 }
 
-/**
- * @brief Get the target joint angles
-*/
-Eigen::Matrix<double, 6, 1> Kinematics_Controller::getTargetJointAngles(){
+Eigen::Matrix<double, 6, 1> Kinematics_Controller::getTargetJointAngles()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
     return target_joint_angles_;
 }
 
-/**
- * @brief Get the now end effector euler
-*/
-Eigen::Matrix<double, 6, 1> Kinematics_Controller::getNowEndEffectorEuler(){
+Eigen::Matrix<double, 6, 1> Kinematics_Controller::getNowEndEffectorEuler()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
     return now_end_Effector_euler_;
 }
 
-/**
- * @brief Get the now end effector rotation matrix
-*/
-Eigen::Matrix4d Kinematics_Controller::getNowEndEffectorRotationMatrix(){
+Eigen::Matrix4d Kinematics_Controller::getNowEndEffectorRotationMatrix()
+{
+    std::lock_guard<std::mutex> lock(mutex_);
     return now_end_Effector_rotation_matrix_;
 }
 

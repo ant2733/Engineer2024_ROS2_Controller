@@ -1,0 +1,1043 @@
+[0.000000] (-) TimerEvent: {}
+[0.000146] (-) JobUnselected: {'identifier': 'customctrl_serial_communication'}
+[0.000192] (-) JobUnselected: {'identifier': 'engineer_hw'}
+[0.000212] (-) JobUnselected: {'identifier': 'engineer_msg'}
+[0.000233] (engineer_arm_controller) JobQueued: {'identifier': 'engineer_arm_controller', 'dependencies': OrderedDict([('engineer_msg', '/zhongzhuang/install/engineer_msg')])}
+[0.000256] (engineer_arm_sim) JobQueued: {'identifier': 'engineer_arm_sim', 'dependencies': OrderedDict([('engineer_msg', '/zhongzhuang/install/engineer_msg')])}
+[0.000293] (engineer_arm_controller) JobStarted: {'identifier': 'engineer_arm_controller'}
+[0.004563] (engineer_arm_sim) JobStarted: {'identifier': 'engineer_arm_sim'}
+[0.012309] (engineer_arm_controller) JobProgress: {'identifier': 'engineer_arm_controller', 'progress': 'cmake'}
+[0.012703] (engineer_arm_controller) JobProgress: {'identifier': 'engineer_arm_controller', 'progress': 'build'}
+[0.013199] (engineer_arm_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/zhongzhuang/build/engineer_arm_controller', '--', '-j12', '-l12'], 'cwd': '/zhongzhuang/build/engineer_arm_controller', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/zhongzhuang/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/zhongzhuang/install/engineer_msg:/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_arm_controller'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble')]), 'shell': False}
+[0.014930] (engineer_arm_sim) JobProgress: {'identifier': 'engineer_arm_sim', 'progress': 'cmake'}
+[0.015251] (engineer_arm_sim) JobProgress: {'identifier': 'engineer_arm_sim', 'progress': 'build'}
+[0.015480] (engineer_arm_sim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/zhongzhuang/build/engineer_arm_sim', '--', '-j12', '-l12'], 'cwd': '/zhongzhuang/build/engineer_arm_sim', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/zhongzhuang/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/zhongzhuang/install/engineer_msg:/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_arm_sim'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble')]), 'shell': False}
+[0.048674] (engineer_arm_sim) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target sim\x1b[0m\n'}
+[0.052309] (engineer_arm_controller) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target engineer_arm_controller\x1b[0m\n'}
+[0.062408] (engineer_arm_sim) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/sim.dir/src/sim.cpp.o\x1b[0m\n'}
+[0.062714] (engineer_arm_sim) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/sim.dir/src/ROS2_controller_thread.cpp.o\x1b[0m\n'}
+[0.089129] (engineer_arm_controller) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoPerlace1.cpp.o\x1b[0m\n'}
+[0.089373] (engineer_arm_controller) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSM.cpp.o\x1b[0m\n'}
+[0.089476] (engineer_arm_controller) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoTakeout1.cpp.o\x1b[0m\n'}
+[0.089587] (engineer_arm_controller) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoPerlace2.cpp.o\x1b[0m\n'}
+[0.089789] (engineer_arm_controller) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_AutoTakeout2.cpp.o\x1b[0m\n'}
+[0.092117] (engineer_arm_controller) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_BigSourceLand.cpp.o\x1b[0m\n'}
+[0.092488] (engineer_arm_controller) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_CustomControl.cpp.o\x1b[0m\n'}
+[0.093111] (engineer_arm_controller) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_Passive.cpp.o\x1b[0m\n'}
+[0.093258] (engineer_arm_controller) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_Defend.cpp.o\x1b[0m\n'}
+[0.094323] (engineer_arm_controller) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/FSM/FSMState_LittleSourceLand.cpp.o\x1b[0m\n'}
+[0.096785] (engineer_arm_controller) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/Kinematics_Controller/Kinematics_Controller.cpp.o\x1b[0m\n'}
+[0.099851] (engineer_arm_controller) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/engineer_arm_controller.dir/src/main.cpp.o\x1b[0m\n'}
+[0.100032] (-) TimerEvent: {}
+[0.200258] (-) TimerEvent: {}
+[0.301332] (-) TimerEvent: {}
+[0.403351] (-) TimerEvent: {}
+[0.504163] (-) TimerEvent: {}
+[0.604510] (-) TimerEvent: {}
+[0.704876] (-) TimerEvent: {}
+[0.806126] (-) TimerEvent: {}
+[0.906519] (-) TimerEvent: {}
+[1.006886] (-) TimerEvent: {}
+[1.107338] (-) TimerEvent: {}
+[1.208340] (-) TimerEvent: {}
+[1.308698] (-) TimerEvent: {}
+[1.410647] (-) TimerEvent: {}
+[1.511001] (-) TimerEvent: {}
+[1.611363] (-) TimerEvent: {}
+[1.711744] (-) TimerEvent: {}
+[1.812166] (-) TimerEvent: {}
+[1.913454] (-) TimerEvent: {}
+[2.013787] (-) TimerEvent: {}
+[2.117673] (-) TimerEvent: {}
+[2.218008] (-) TimerEvent: {}
+[2.318347] (-) TimerEvent: {}
+[2.419867] (-) TimerEvent: {}
+[2.520211] (-) TimerEvent: {}
+[2.620573] (-) TimerEvent: {}
+[2.721152] (-) TimerEvent: {}
+[2.822194] (-) TimerEvent: {}
+[2.922625] (-) TimerEvent: {}
+[3.023342] (-) TimerEvent: {}
+[3.123701] (-) TimerEvent: {}
+[3.224843] (-) TimerEvent: {}
+[3.325192] (-) TimerEvent: {}
+[3.412335] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid keyboard(GLFWwindow*, int, int, int, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.412568] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:26:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kwindow\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.412692] (engineer_arm_sim) StderrLine: {'line': b'   26 | void keyboard(\x1b[01;35m\x1b[KGLFWwindow* window\x1b[m\x1b[K, int key, int scancode, int act, int mods)\n'}
+[3.412783] (engineer_arm_sim) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[3.412872] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:26:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kscancode\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.412959] (engineer_arm_sim) StderrLine: {'line': b'   26 | void keyboard(GLFWwindow* window, int key, \x1b[01;35m\x1b[Kint scancode\x1b[m\x1b[K, int act, int mods)\n'}
+[3.413040] (engineer_arm_sim) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[3.413129] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:26:71:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmods\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.413212] (engineer_arm_sim) StderrLine: {'line': b'   26 | void keyboard(GLFWwindow* window, int key, int scancode, int act, \x1b[01;35m\x1b[Kint mods\x1b[m\x1b[K)\n'}
+[3.413300] (engineer_arm_sim) StderrLine: {'line': b'      |                                                                   \x1b[01;35m\x1b[K~~~~^~~~\x1b[m\x1b[K\n'}
+[3.413374] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid mouse_button(GLFWwindow*, int, int, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.413446] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:38:43:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kbutton\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.413516] (engineer_arm_sim) StderrLine: {'line': b'   38 | void mouse_button(GLFWwindow* window, \x1b[01;35m\x1b[Kint button\x1b[m\x1b[K, int act, int mods)\n'}
+[3.413584] (engineer_arm_sim) StderrLine: {'line': b'      |                                       \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[3.413656] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:38:55:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kact\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.413729] (engineer_arm_sim) StderrLine: {'line': b'   38 | void mouse_button(GLFWwindow* window, int button, \x1b[01;35m\x1b[Kint act\x1b[m\x1b[K, int mods)\n'}
+[3.413800] (engineer_arm_sim) StderrLine: {'line': b'      |                                                   \x1b[01;35m\x1b[K~~~~^~~\x1b[m\x1b[K\n'}
+[3.413870] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:38:64:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmods\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.413944] (engineer_arm_sim) StderrLine: {'line': b'   38 | void mouse_button(GLFWwindow* window, int button, int act, \x1b[01;35m\x1b[Kint mods\x1b[m\x1b[K)\n'}
+[3.414016] (engineer_arm_sim) StderrLine: {'line': b'      |                                                            \x1b[01;35m\x1b[K~~~~^~~~\x1b[m\x1b[K\n'}
+[3.415335] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid scroll(GLFWwindow*, double, double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.415535] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:86:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kwindow\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.415626] (engineer_arm_sim) StderrLine: {'line': b'   86 | void scroll(\x1b[01;35m\x1b[KGLFWwindow* window\x1b[m\x1b[K, double xoffset, double yoffset)\n'}
+[3.415707] (engineer_arm_sim) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[3.415787] (engineer_arm_sim) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_sim/src/sim.cpp:86:40:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kxoffset\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[3.415866] (engineer_arm_sim) StderrLine: {'line': b'   86 | void scroll(GLFWwindow* window, \x1b[01;35m\x1b[Kdouble xoffset\x1b[m\x1b[K, double yoffset)\n'}
+[3.415956] (engineer_arm_sim) StderrLine: {'line': b'      |                                 \x1b[01;35m\x1b[K~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[3.425339] (-) TimerEvent: {}
+[3.463322] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[3.463556] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_CustomControl.hpp:4\x1b[m\x1b[K,\n'}
+[3.463689] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_CustomControl.cpp:1\x1b[m\x1b[K:\n'}
+[3.463788] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.463878] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.463969] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[3.464050] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.464130] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.464211] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[3.464294] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.464366] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.464443] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[3.466420] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.466633] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.466733] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[3.466830] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.466920] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.467004] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[3.467097] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.467181] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.467260] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[3.467356] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.467435] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.467511] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[3.467581] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.467650] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.467721] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[3.467788] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.467856] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.470811] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[3.471043] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.471134] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.471238] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[3.471340] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.471417] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.471496] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[3.471571] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.471656] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.471736] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[3.471809] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.525451] (-) TimerEvent: {}
+[3.625890] (-) TimerEvent: {}
+[3.726340] (-) TimerEvent: {}
+[3.754145] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[3.757349] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/Kinematics_Controller/Kinematics_Controller.hpp:3\x1b[m\x1b[K,\n'}
+[3.757465] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/Kinematics_Controller/Kinematics_Controller.cpp:1\x1b[m\x1b[K:\n'}
+[3.757551] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.757631] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.757720] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[3.757804] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.757875] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.757948] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[3.758018] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.758087] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.758156] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[3.758223] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.758298] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.758381] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[3.758460] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.758531] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.758602] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[3.758670] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.758735] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.758806] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[3.758875] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.758943] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.759018] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[3.759090] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.759157] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.759224] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[3.759299] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.759367] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.759435] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[3.759500] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.759566] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.759633] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[3.759708] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.759787] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.759860] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[3.759930] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.760000] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[3.760067] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[3.760132] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.827344] (-) TimerEvent: {}
+[3.927697] (-) TimerEvent: {}
+[4.028481] (-) TimerEvent: {}
+[4.128828] (-) TimerEvent: {}
+[4.229339] (-) TimerEvent: {}
+[4.232308] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSM.cpp:1\x1b[m\x1b[K:\n'}
+[4.232528] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.232627] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.232718] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.232794] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.232864] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.232952] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.233032] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.233359] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.233465] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.233538] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.233607] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.233690] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.233768] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.233836] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.233929] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.234006] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.234077] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.234150] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.234222] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.234301] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.234375] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.234443] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.234514] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.234595] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.234672] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.234745] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.234820] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.234896] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.234973] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.235055] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.235134] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.235213] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.235298] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.235373] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.235444] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.235524] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.235602] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.252324] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.252588] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace2.hpp:4\x1b[m\x1b[K,\n'}
+[4.252690] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:1\x1b[m\x1b[K:\n'}
+[4.252775] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.252853] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.252937] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.253015] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.253090] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.253166] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.253237] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.253325] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.253429] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.255513] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.255652] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.255742] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.255818] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.255890] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.255976] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.256060] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.256131] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.256205] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.256286] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.256358] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.256428] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.256498] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.256567] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.256637] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.256703] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.256769] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.256851] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.256931] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.257006] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.257080] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.259213] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.259364] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.259453] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.259528] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.259601] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.259674] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.259744] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.259813] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.259882] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_Defend.hpp:4\x1b[m\x1b[K,\n'}
+[4.259951] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_Defend.cpp:1\x1b[m\x1b[K:\n'}
+[4.260030] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.260117] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.260190] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.260279] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.260357] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.260436] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.260510] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.260579] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.260649] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.260715] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.260780] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.260848] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.260918] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.260986] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.261059] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.261128] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.261197] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.261279] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.261350] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.261417] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.261498] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.261575] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.261643] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.261716] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.264325] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.264570] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.264670] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.264753] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.264829] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.264905] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.264978] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.265052] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.265147] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.265233] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.266441] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.266551] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.266629] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.285330] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.285550] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.285644] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.285729] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.285806] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.285879] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.285968] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.286055] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.286136] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.286214] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.286304] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.286385] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3\x1b[m\x1b[K,\n'}
+[4.286463] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace2.hpp:4\x1b[m\x1b[K,\n'}
+[4.286540] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:1\x1b[m\x1b[K:\n'}
+[4.286608] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void FSMState_AutoPerlace2::run()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.286678] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:84:49:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kuint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[4.286752] (engineer_arm_controller) StderrLine: {'line': b'   84 |                 RCLCPP_INFO(node->get_logger(), \x1b[01;35m\x1b[K"counter: %d"\x1b[m\x1b[K, \x1b[32m\x1b[Kthis->BagPlay_Counter\x1b[m\x1b[K);\n'}
+[4.286832] (engineer_arm_controller) StderrLine: {'line': b'      |                                                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.286908] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[4.286978] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[Kuint64_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[4.287049] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace2.cpp:84:60:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[4.287124] (engineer_arm_controller) StderrLine: {'line': b'   84 |                 RCLCPP_INFO(node->get_logger(), "counter: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", this->BagPlay_Counter);\n'}
+[4.287193] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[4.287259] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[4.287336] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.287403] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[4.330358] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.330681] (-) TimerEvent: {}
+[4.330823] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4\x1b[m\x1b[K,\n'}
+[4.330934] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1\x1b[m\x1b[K:\n'}
+[4.331021] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.331124] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.332110] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.332213] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.332297] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.332380] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.332456] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.332529] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.332607] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.332677] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.332747] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.332817] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.332887] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.332955] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.333025] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.333107] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.333184] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.333256] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.333341] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.333414] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.333485] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.333559] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.333631] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.333701] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.333767] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.333833] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.333902] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.333969] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.334032] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.334110] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.337182] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.337327] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.337429] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.337520] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.337602] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.337680] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.337755] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.360222] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.360512] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_BigSourceLand.hpp:4\x1b[m\x1b[K,\n'}
+[4.362744] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_BigSourceLand.cpp:1\x1b[m\x1b[K:\n'}
+[4.362860] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.362946] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.363032] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.363108] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.363183] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.363260] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.363345] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.363418] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.363494] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.363564] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.363633] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.363705] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.363790] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.363875] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.363955] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.364031] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.364102] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.364174] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.364244] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.364325] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.364408] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.364487] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.364556] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.364640] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.364717] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.364795] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.364864] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.364934] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.365001] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.365067] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.365132] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.365208] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.366497] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.366591] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.366663] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.366738] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.366809] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.366878] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.366949] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.367019] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.367090] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.367160] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.367230] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.367310] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.367377] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.367445] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.369491] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.369614] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.369696] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3\x1b[m\x1b[K,\n'}
+[4.369779] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4\x1b[m\x1b[K,\n'}
+[4.369869] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1\x1b[m\x1b[K:\n'}
+[4.369946] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void FSMState_LittleSourceLand::run()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.370026] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:109:53:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kuint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[4.370115] (engineer_arm_controller) StderrLine: {'line': b'  109 |                     RCLCPP_INFO(node->get_logger(), \x1b[01;35m\x1b[K"counter: %d"\x1b[m\x1b[K, \x1b[32m\x1b[Kthis->BagPlay_Counter\x1b[m\x1b[K);\n'}
+[4.370192] (engineer_arm_controller) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.370276] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                          \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[4.370351] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                          \x1b[32m\x1b[Kuint64_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[4.373358] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:109:64:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[4.373567] (engineer_arm_controller) StderrLine: {'line': b'  109 |                     RCLCPP_INFO(node->get_logger(), "counter: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", this->BagPlay_Counter);\n'}
+[4.373665] (engineer_arm_controller) StderrLine: {'line': b'      |                                                               \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[4.373739] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[4.373819] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.373888] (engineer_arm_controller) StderrLine: {'line': b'      |                                                               \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[4.373957] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.374026] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.374095] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.374162] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.374227] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.374307] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.374377] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.374446] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.374511] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.374580] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.374660] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.374736] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3\x1b[m\x1b[K,\n'}
+[4.374802] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4\x1b[m\x1b[K,\n'}
+[4.374868] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1\x1b[m\x1b[K:\n'}
+[4.374936] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:182:53:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kuint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[4.375010] (engineer_arm_controller) StderrLine: {'line': b'  182 |                     RCLCPP_INFO(node->get_logger(), \x1b[01;35m\x1b[K"counter: %d"\x1b[m\x1b[K, \x1b[32m\x1b[Kthis->BagPlay_Counter\x1b[m\x1b[K);\n'}
+[4.375080] (engineer_arm_controller) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.375147] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                          \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[4.375213] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                          \x1b[32m\x1b[Kuint64_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[4.375296] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:182:64:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[4.375372] (engineer_arm_controller) StderrLine: {'line': b'  182 |                     RCLCPP_INFO(node->get_logger(), "counter: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", this->BagPlay_Counter);\n'}
+[4.375447] (engineer_arm_controller) StderrLine: {'line': b'      |                                                               \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[4.375521] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[4.375590] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.375655] (engineer_arm_controller) StderrLine: {'line': b'      |                                                               \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[4.375724] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.375791] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.375858] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.375926] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.375993] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.376065] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.376138] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.376209] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.379252] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.379433] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.379523] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.379599] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3\x1b[m\x1b[K,\n'}
+[4.379670] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_LittleSourceLand.hpp:4\x1b[m\x1b[K,\n'}
+[4.379740] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:1\x1b[m\x1b[K:\n'}
+[4.379811] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:242:53:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kuint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[4.379888] (engineer_arm_controller) StderrLine: {'line': b'  242 |                     RCLCPP_INFO(node->get_logger(), \x1b[01;35m\x1b[K"counter: %d"\x1b[m\x1b[K, \x1b[32m\x1b[Kthis->BagPlay_Counter\x1b[m\x1b[K);\n'}
+[4.379959] (engineer_arm_controller) StderrLine: {'line': b'      |                                                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.380027] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                          \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[4.380095] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                          \x1b[32m\x1b[Kuint64_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[4.380164] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_LittleSourceLand.cpp:242:64:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[4.380233] (engineer_arm_controller) StderrLine: {'line': b'  242 |                     RCLCPP_INFO(node->get_logger(), "counter: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", this->BagPlay_Counter);\n'}
+[4.380316] (engineer_arm_controller) StderrLine: {'line': b'      |                                                               \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[4.380388] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[4.380457] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.380522] (engineer_arm_controller) StderrLine: {'line': b'      |                                                               \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[4.389274] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.389517] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace1.hpp:4\x1b[m\x1b[K,\n'}
+[4.389741] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:1\x1b[m\x1b[K:\n'}
+[4.389931] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.390944] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.391072] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.391173] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.391258] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.391355] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.391432] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.391507] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.391584] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.391661] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.391743] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.391826] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.391906] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.391983] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.392072] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.392157] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.392242] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.392339] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.392416] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.392491] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.392569] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.392643] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.392715] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.392788] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.392862] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.392934] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.393006] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.393075] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.393145] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.393215] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.393290] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.393356] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.393429] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.393502] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.396531] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.396740] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.396844] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.406171] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.409379] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_Passive.hpp:4\x1b[m\x1b[K,\n'}
+[4.409506] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_Passive.cpp:1\x1b[m\x1b[K:\n'}
+[4.409594] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.409678] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.409765] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.409839] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.409910] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.409997] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.410084] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.410155] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.410229] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.410312] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.410381] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.410451] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.410521] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.410602] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.410681] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.410750] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.410815] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.410886] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.410954] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.411021] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.411099] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.411172] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.411250] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.411345] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.411415] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.411483] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.411559] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.411631] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.411699] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.411767] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.411833] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.411912] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.411989] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.412061] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.412129] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.412195] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.415128] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.421182] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.421443] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.421543] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.421638] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.421722] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.421802] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.421887] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.421975] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.422065] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.422147] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.422224] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.422309] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3\x1b[m\x1b[K,\n'}
+[4.422378] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoPerlace1.hpp:4\x1b[m\x1b[K,\n'}
+[4.422447] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:1\x1b[m\x1b[K:\n'}
+[4.422515] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void FSMState_AutoPerlace1::run()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.422587] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:95:49:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kuint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[4.422680] (engineer_arm_controller) StderrLine: {'line': b'   95 |                 RCLCPP_INFO(node->get_logger(), \x1b[01;35m\x1b[K"counter: %d"\x1b[m\x1b[K, \x1b[32m\x1b[Kthis->BagPlay_Counter\x1b[m\x1b[K);\n'}
+[4.422769] (engineer_arm_controller) StderrLine: {'line': b'      |                                                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.422840] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[4.422914] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[Kuint64_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[4.422985] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoPerlace1.cpp:95:60:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[4.423062] (engineer_arm_controller) StderrLine: {'line': b'   95 |                 RCLCPP_INFO(node->get_logger(), "counter: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", this->BagPlay_Counter);\n'}
+[4.423133] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[4.423204] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[4.423285] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.423363] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[4.431337] (-) TimerEvent: {}
+[4.531663] (-) TimerEvent: {}
+[4.632344] (-) TimerEvent: {}
+[4.732751] (-) TimerEvent: {}
+[4.809336] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.809538] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/main.cpp:1\x1b[m\x1b[K:\n'}
+[4.809622] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.809698] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.809773] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.809842] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.809909] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.809978] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.810056] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.810132] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.810208] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.810288] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.810358] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.810428] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.810494] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.810560] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.810629] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.810698] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.810769] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.810841] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.813908] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.814141] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.814241] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.814335] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.814405] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.814477] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.814551] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.814621] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.814691] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.814757] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.814823] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.814901] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.814974] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.815046] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.815131] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.815201] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.815283] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.815362] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.815434] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.831610] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[4.831847] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout1.hpp:4\x1b[m\x1b[K,\n'}
+[4.831947] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:1\x1b[m\x1b[K:\n'}
+[4.832046] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.832140] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.832226] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[4.832323] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.835239] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.835466] (-) TimerEvent: {}
+[4.835609] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[4.835713] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.835795] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.835875] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[4.835954] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.836041] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.836132] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[4.836208] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.836299] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.836382] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[4.836458] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.836532] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.836607] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[4.836678] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.836744] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.836827] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[4.836914] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.836987] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.837061] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[4.837131] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.837199] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.837278] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[4.837369] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.837437] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.837506] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[4.837574] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.837643] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.837730] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[4.837804] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.837869] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[4.837936] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[4.838003] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.873231] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.873699] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.873796] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.873887] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.873978] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.874058] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.874131] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.874201] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.874279] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.874352] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.874423] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.874490] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3\x1b[m\x1b[K,\n'}
+[4.874560] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout1.hpp:4\x1b[m\x1b[K,\n'}
+[4.874631] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:1\x1b[m\x1b[K:\n'}
+[4.874700] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void FSMState_AutoTakeout1::run()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.874771] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:92:49:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kuint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[4.874845] (engineer_arm_controller) StderrLine: {'line': b'   92 |                 RCLCPP_INFO(node->get_logger(), \x1b[01;35m\x1b[K"counter: %d"\x1b[m\x1b[K, \x1b[32m\x1b[Kthis->BagPlay_Counter\x1b[m\x1b[K);\n'}
+[4.874926] (engineer_arm_controller) StderrLine: {'line': b'      |                                                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.875000] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[4.875068] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[Kuint64_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[4.878002] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout1.cpp:92:60:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[4.878215] (engineer_arm_controller) StderrLine: {'line': b'   92 |                 RCLCPP_INFO(node->get_logger(), "counter: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", this->BagPlay_Counter);\n'}
+[4.878313] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[4.878390] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[4.878477] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.878558] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[4.897808] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/main.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid fsmStateCallback(std::shared_ptr<engineer_msg::srv::FSMState_Request_<std::allocator<void> > >, std::shared_ptr<engineer_msg::srv::FSMState_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.898010] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/main.cpp:167:83:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Krequest\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[4.898126] (engineer_arm_controller) StderrLine: {'line': b'  167 | void fsmStateCallback(\x1b[01;35m\x1b[Kconst std::shared_ptr<engineer_msg::srv::FSMState::Request> request\x1b[m\x1b[K,\n'}
+[4.898232] (engineer_arm_controller) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[4.935592] (-) TimerEvent: {}
+[5.035927] (-) TimerEvent: {}
+[5.107321] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:4\x1b[m\x1b[K,\n'}
+[5.107582] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout2.hpp:4\x1b[m\x1b[K,\n'}
+[5.107683] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:1\x1b[m\x1b[K:\n'}
+[5.107764] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid FSMStateList::deletePtr()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.107854] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:32:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.107950] (engineer_arm_controller) StderrLine: {'line': b'   32 |         \x1b[01;35m\x1b[Kdelete invalid\x1b[m\x1b[K;\n'}
+[5.108028] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.108097] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:33:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.108170] (engineer_arm_controller) StderrLine: {'line': b'   33 |         \x1b[01;35m\x1b[Kdelete passive\x1b[m\x1b[K;\n'}
+[5.110223] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.110364] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:34:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.110465] (engineer_arm_controller) StderrLine: {'line': b'   34 |         \x1b[01;35m\x1b[Kdelete custom_control\x1b[m\x1b[K;\n'}
+[5.110555] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.110631] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:35:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.110707] (engineer_arm_controller) StderrLine: {'line': b'   35 |         \x1b[01;35m\x1b[Kdelete auto_perlace_1\x1b[m\x1b[K;\n'}
+[5.110780] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.110853] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:36:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.110926] (engineer_arm_controller) StderrLine: {'line': b'   36 |         \x1b[01;35m\x1b[Kdelete auto_perlace_2\x1b[m\x1b[K;\n'}
+[5.110994] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.111063] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:37:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.111146] (engineer_arm_controller) StderrLine: {'line': b'   37 |         \x1b[01;35m\x1b[Kdelete auto_takeout_1\x1b[m\x1b[K;\n'}
+[5.111223] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.111303] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:38:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.111375] (engineer_arm_controller) StderrLine: {'line': b'   38 |         \x1b[01;35m\x1b[Kdelete auto_takeout_2\x1b[m\x1b[K;\n'}
+[5.111442] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.111508] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:39:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.111579] (engineer_arm_controller) StderrLine: {'line': b'   39 |         \x1b[01;35m\x1b[Kdelete little_source_land\x1b[m\x1b[K;\n'}
+[5.111644] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.111710] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:40:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.111793] (engineer_arm_controller) StderrLine: {'line': b'   40 |         \x1b[01;35m\x1b[Kdelete auto_defent_on\x1b[m\x1b[K;\n'}
+[5.111871] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.111942] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:41:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.112013] (engineer_arm_controller) StderrLine: {'line': b'   41 |         \x1b[01;35m\x1b[Kdelete auto_defent_off\x1b[m\x1b[K;\n'}
+[5.115088] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.115202] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:42:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.115315] (engineer_arm_controller) StderrLine: {'line': b'   42 |         \x1b[01;35m\x1b[Kdelete big_source_land\x1b[m\x1b[K;\n'}
+[5.115392] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.115466] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSM.hpp:43:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kdeleting object of abstract class type \xe2\x80\x98\x1b[01m\x1b[KFSMState\x1b[m\x1b[K\xe2\x80\x99 which has non-virtual destructor will cause undefined behavior [\x1b[01;35m\x1b[K-Wdelete-non-virtual-dtor\x1b[m\x1b[K]\n'}
+[5.115542] (engineer_arm_controller) StderrLine: {'line': b'   43 |         \x1b[01;35m\x1b[Kdelete defend\x1b[m\x1b[K;\n'}
+[5.115615] (engineer_arm_controller) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.136047] (-) TimerEvent: {}
+[5.141225] (engineer_arm_controller) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[5.141435] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[5.141507] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[5.141559] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[5.141606] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[5.141651] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[5.141698] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[5.141744] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[5.141791] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[5.141839] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[5.141886] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[5.141945] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/main.hpp:3\x1b[m\x1b[K,\n'}
+[5.142004] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/include/FSM/FSMState_AutoTakeout2.hpp:4\x1b[m\x1b[K,\n'}
+[5.142052] (engineer_arm_controller) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:1\x1b[m\x1b[K:\n'}
+[5.142093] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void FSMState_AutoTakeout2::run()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.142194] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:92:49:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kuint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K-Wformat=\x1b[m\x1b[K]\n'}
+[5.142381] (engineer_arm_controller) StderrLine: {'line': b'   92 |                 RCLCPP_INFO(node->get_logger(), \x1b[01;35m\x1b[K"counter: %d"\x1b[m\x1b[K, \x1b[32m\x1b[Kthis->BagPlay_Counter\x1b[m\x1b[K);\n'}
+[5.142437] (engineer_arm_controller) StderrLine: {'line': b'      |                                                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.142484] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[5.142530] (engineer_arm_controller) StderrLine: {'line': b'      |                                                                      \x1b[32m\x1b[Kuint64_t {aka long unsigned int}\x1b[m\x1b[K\n'}
+[5.143148] (engineer_arm_controller) StderrLine: {'line': b'\x1b[01m\x1b[K/zhongzhuang/engineer_arm_controller/src/FSM/FSMState_AutoTakeout2.cpp:92:60:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[5.143303] (engineer_arm_controller) StderrLine: {'line': b'   92 |                 RCLCPP_INFO(node->get_logger(), "counter: \x1b[01;36m\x1b[K%d\x1b[m\x1b[K", this->BagPlay_Counter);\n'}
+[5.143367] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[5.143430] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[5.143535] (engineer_arm_controller) StderrLine: {'line': b'      |                                                            \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[5.143595] (engineer_arm_controller) StderrLine: {'line': b'      |                                                           \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[5.236328] (-) TimerEvent: {}
+[5.336850] (-) TimerEvent: {}
+[5.437157] (-) TimerEvent: {}
+[5.538095] (-) TimerEvent: {}
+[5.638459] (-) TimerEvent: {}
+[5.742524] (-) TimerEvent: {}
+[5.842890] (-) TimerEvent: {}
+[5.943227] (-) TimerEvent: {}
+[6.043546] (-) TimerEvent: {}
+[6.143845] (-) TimerEvent: {}
+[6.244168] (-) TimerEvent: {}
+[6.344487] (-) TimerEvent: {}
+[6.444816] (-) TimerEvent: {}
+[6.545100] (-) TimerEvent: {}
+[6.645329] (-) TimerEvent: {}
+[6.745599] (-) TimerEvent: {}
+[6.845890] (-) TimerEvent: {}
+[6.946255] (-) TimerEvent: {}
+[7.046601] (-) TimerEvent: {}
+[7.146953] (-) TimerEvent: {}
+[7.247304] (-) TimerEvent: {}
+[7.347654] (-) TimerEvent: {}
+[7.448023] (-) TimerEvent: {}
+[7.548376] (-) TimerEvent: {}
+[7.648732] (-) TimerEvent: {}
+[7.749074] (-) TimerEvent: {}
+[7.849428] (-) TimerEvent: {}
+[7.949750] (-) TimerEvent: {}
+[8.050124] (-) TimerEvent: {}
+[8.150489] (-) TimerEvent: {}
+[8.250827] (-) TimerEvent: {}
+[8.351180] (-) TimerEvent: {}
+[8.451525] (-) TimerEvent: {}
+[8.551864] (-) TimerEvent: {}
+[8.652207] (-) TimerEvent: {}
+[8.752445] (-) TimerEvent: {}
+[8.852804] (-) TimerEvent: {}
+[8.953136] (-) TimerEvent: {}
+[9.053420] (-) TimerEvent: {}
+[9.153754] (-) TimerEvent: {}
+[9.253992] (-) TimerEvent: {}
+[9.354232] (-) TimerEvent: {}
+[9.454486] (-) TimerEvent: {}
+[9.554768] (-) TimerEvent: {}
+[9.655134] (-) TimerEvent: {}
+[9.755500] (-) TimerEvent: {}
+[9.855837] (-) TimerEvent: {}
+[9.956080] (-) TimerEvent: {}
+[10.056352] (-) TimerEvent: {}
+[10.156616] (-) TimerEvent: {}
+[10.256892] (-) TimerEvent: {}
+[10.357177] (-) TimerEvent: {}
+[10.457506] (-) TimerEvent: {}
+[10.557777] (-) TimerEvent: {}
+[10.658061] (-) TimerEvent: {}
+[10.758348] (-) TimerEvent: {}
+[10.858607] (-) TimerEvent: {}
+[10.958867] (-) TimerEvent: {}
+[11.059126] (-) TimerEvent: {}
+[11.159382] (-) TimerEvent: {}
+[11.259639] (-) TimerEvent: {}
+[11.359940] (-) TimerEvent: {}
+[11.460253] (-) TimerEvent: {}
+[11.560515] (-) TimerEvent: {}
+[11.620477] (engineer_arm_sim) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX executable sim\x1b[0m\n'}
+[11.660610] (-) TimerEvent: {}
+[11.760873] (-) TimerEvent: {}
+[11.861212] (-) TimerEvent: {}
+[11.961452] (-) TimerEvent: {}
+[12.061686] (-) TimerEvent: {}
+[12.117395] (engineer_arm_sim) StdoutLine: {'line': b'[100%] Built target sim\n'}
+[12.124568] (engineer_arm_sim) CommandEnded: {'returncode': 0}
+[12.124898] (engineer_arm_sim) JobProgress: {'identifier': 'engineer_arm_sim', 'progress': 'install'}
+[12.131175] (engineer_arm_sim) Command: {'cmd': ['/usr/bin/cmake', '--install', '/zhongzhuang/build/engineer_arm_sim'], 'cwd': '/zhongzhuang/build/engineer_arm_sim', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/zhongzhuang/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/zhongzhuang/install/engineer_msg:/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_arm_sim'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble')]), 'shell': False}
+[12.136193] (engineer_arm_sim) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.136286] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf\n'}
+[12.136321] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/engineer_arm.xml\n'}
+[12.136351] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/engineer_arm_urdf.urdf\n'}
+[12.136380] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes\n'}
+[12.136408] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/base_link.STL\n'}
+[12.136470] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link1.STL\n'}
+[12.136498] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link2.STL\n'}
+[12.136591] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link3.STL\n'}
+[12.136632] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link4.STL\n'}
+[12.136659] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link5.STL\n'}
+[12.136684] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/link6.STL\n'}
+[12.136709] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/carriage_alloy.stl\n'}
+[12.136734] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/carriage_amber.stl\n'}
+[12.136761] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_alloy.stl\n'}
+[12.136787] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_amber.stl\n'}
+[12.136812] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_carbon.stl\n'}
+[12.136838] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_drive.stl\n'}
+[12.136863] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/elbow_steel.stl\n'}
+[12.136888] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_carbon.stl\n'}
+[12.136916] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_rubber.stl\n'}
+[12.136943] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_minus_steel.stl\n'}
+[12.136970] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_carbon.stl\n'}
+[12.136998] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_rubber.stl\n'}
+[12.137024] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/finger_plus_steel.stl\n'}
+[12.137050] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_alloy.stl\n'}
+[12.137078] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_amber.stl\n'}
+[12.137104] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_carbon.stl\n'}
+[12.137130] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_drive.stl\n'}
+[12.137155] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/forearm_steel.stl\n'}
+[12.137180] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_alloy.stl\n'}
+[12.137205] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_amber.stl\n'}
+[12.137230] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_carbon.stl\n'}
+[12.137255] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_drive.stl\n'}
+[12.137283] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_rubber.stl\n'}
+[12.137308] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/gripper_steel.stl\n'}
+[12.137333] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/rod_minus_alloy.stl\n'}
+[12.137361] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/rod_plus_alloy.stl\n'}
+[12.137387] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_alloy.stl\n'}
+[12.137411] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_amber.stl\n'}
+[12.137435] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_carbon.stl\n'}
+[12.137461] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_drive.stl\n'}
+[12.137487] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/shoulder_steel.stl\n'}
+[12.137512] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_alloy.stl\n'}
+[12.137538] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_amber.stl\n'}
+[12.137564] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_carbon.stl\n'}
+[12.137591] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_drive.stl\n'}
+[12.137617] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/upper_arm_steel.stl\n'}
+[12.137643] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_alloy.stl\n'}
+[12.137669] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_amber.stl\n'}
+[12.137694] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_carbon.stl\n'}
+[12.137720] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/meshes/wrist_drive.stl\n'}
+[12.137745] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/rm_arm.urdf\n'}
+[12.137770] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//mjcf/rm_arm.xml\n'}
+[12.137795] (engineer_arm_sim) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_arm_sim/lib/engineer_arm_sim/sim\n'}
+[12.145426] (engineer_arm_sim) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_arm_sim/lib/engineer_arm_sim/sim" to ""\n'}
+[12.145471] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch\n'}
+[12.145500] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch/sim.launch.py\n'}
+[12.145529] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim//launch/sim_only.launch.py\n'}
+[12.145558] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/package_run_dependencies/engineer_arm_sim\n'}
+[12.145587] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/parent_prefix_path/engineer_arm_sim\n'}
+[12.145636] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/ament_prefix_path.sh\n'}
+[12.145705] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/ament_prefix_path.dsv\n'}
+[12.145735] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/path.sh\n'}
+[12.145762] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/environment/path.dsv\n'}
+[12.145788] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.bash\n'}
+[12.145813] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.sh\n'}
+[12.145839] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.zsh\n'}
+[12.145865] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/local_setup.dsv\n'}
+[12.145889] (engineer_arm_sim) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.dsv\n'}
+[12.145915] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/ament_index/resource_index/packages/engineer_arm_sim\n'}
+[12.145941] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/cmake/engineer_arm_simConfig.cmake\n'}
+[12.145966] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/cmake/engineer_arm_simConfig-version.cmake\n'}
+[12.145994] (engineer_arm_sim) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_sim/share/engineer_arm_sim/package.xml\n'}
+[12.146980] (engineer_arm_sim) CommandEnded: {'returncode': 0}
+[12.160508] (engineer_arm_sim) JobEnded: {'identifier': 'engineer_arm_sim', 'rc': 0}
+[12.161774] (-) TimerEvent: {}
+[12.262020] (-) TimerEvent: {}
+[12.362289] (-) TimerEvent: {}
+[12.462608] (-) TimerEvent: {}
+[12.562919] (-) TimerEvent: {}
+[12.663235] (-) TimerEvent: {}
+[12.763561] (-) TimerEvent: {}
+[12.863880] (-) TimerEvent: {}
+[12.964187] (-) TimerEvent: {}
+[13.064510] (-) TimerEvent: {}
+[13.164841] (-) TimerEvent: {}
+[13.265166] (-) TimerEvent: {}
+[13.365501] (-) TimerEvent: {}
+[13.465818] (-) TimerEvent: {}
+[13.566134] (-) TimerEvent: {}
+[13.666452] (-) TimerEvent: {}
+[13.766778] (-) TimerEvent: {}
+[13.867089] (-) TimerEvent: {}
+[13.967404] (-) TimerEvent: {}
+[14.067718] (-) TimerEvent: {}
+[14.168035] (-) TimerEvent: {}
+[14.268345] (-) TimerEvent: {}
+[14.368665] (-) TimerEvent: {}
+[14.468982] (-) TimerEvent: {}
+[14.569309] (-) TimerEvent: {}
+[14.669635] (-) TimerEvent: {}
+[14.769955] (-) TimerEvent: {}
+[14.870289] (-) TimerEvent: {}
+[14.970514] (-) TimerEvent: {}
+[15.070843] (-) TimerEvent: {}
+[15.171184] (-) TimerEvent: {}
+[15.271519] (-) TimerEvent: {}
+[15.371763] (-) TimerEvent: {}
+[15.472140] (-) TimerEvent: {}
+[15.572493] (-) TimerEvent: {}
+[15.672834] (-) TimerEvent: {}
+[15.773173] (-) TimerEvent: {}
+[15.820438] (engineer_arm_controller) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX executable engineer_arm_controller\x1b[0m\n'}
+[15.873362] (-) TimerEvent: {}
+[15.973646] (-) TimerEvent: {}
+[16.073986] (-) TimerEvent: {}
+[16.174327] (-) TimerEvent: {}
+[16.274661] (-) TimerEvent: {}
+[16.374923] (-) TimerEvent: {}
+[16.475254] (-) TimerEvent: {}
+[16.575586] (-) TimerEvent: {}
+[16.675920] (-) TimerEvent: {}
+[16.743093] (engineer_arm_controller) StdoutLine: {'line': b'[100%] Built target engineer_arm_controller\n'}
+[16.751790] (engineer_arm_controller) CommandEnded: {'returncode': 0}
+[16.752209] (engineer_arm_controller) JobProgress: {'identifier': 'engineer_arm_controller', 'progress': 'install'}
+[16.752546] (engineer_arm_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/zhongzhuang/build/engineer_arm_controller'], 'cwd': '/zhongzhuang/build/engineer_arm_controller', 'env': OrderedDict([('HOSTNAME', 'archLinux'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/zhongzhuang/install/engineer_msg/lib:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/root/.mujoco/mujoco210/bin:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/zhongzhuang/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/zhongzhuang/install/engineer_msg:/opt/ros/humble'), ('PWD', '/zhongzhuang/build/engineer_arm_controller'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/zhongzhuang/install/engineer_msg/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/zhongzhuang/install/engineer_msg:/zhongzhuang/install/engineer_arm_controller:/zhongzhuang/install/engineer_arm_sim:/opt/ros/humble')]), 'shell': False}
+[16.757480] (engineer_arm_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[16.757639] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf\n'}
+[16.757693] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/engineer_arm_urdf.urdf\n'}
+[16.757739] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes\n'}
+[16.757783] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/base_link.STL\n'}
+[16.757826] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link1.STL\n'}
+[16.757870] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link2.STL\n'}
+[16.757968] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link3.STL\n'}
+[16.758025] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link4.STL\n'}
+[16.758072] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link5.STL\n'}
+[16.758115] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/link6.STL\n'}
+[16.758157] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/carriage_alloy.stl\n'}
+[16.758200] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/carriage_amber.stl\n'}
+[16.758242] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_alloy.stl\n'}
+[16.758291] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_amber.stl\n'}
+[16.758335] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_carbon.stl\n'}
+[16.758379] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_drive.stl\n'}
+[16.758422] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/elbow_steel.stl\n'}
+[16.758541] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_minus_carbon.stl\n'}
+[16.758586] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_minus_rubber.stl\n'}
+[16.758625] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_minus_steel.stl\n'}
+[16.758665] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_plus_carbon.stl\n'}
+[16.758708] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_plus_rubber.stl\n'}
+[16.758751] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/finger_plus_steel.stl\n'}
+[16.758793] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_alloy.stl\n'}
+[16.758834] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_amber.stl\n'}
+[16.758872] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_carbon.stl\n'}
+[16.758910] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_drive.stl\n'}
+[16.758948] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/forearm_steel.stl\n'}
+[16.758988] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_alloy.stl\n'}
+[16.759030] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_amber.stl\n'}
+[16.759070] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_carbon.stl\n'}
+[16.759119] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_drive.stl\n'}
+[16.759170] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_rubber.stl\n'}
+[16.759207] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/gripper_steel.stl\n'}
+[16.759247] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/rod_minus_alloy.stl\n'}
+[16.759292] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/rod_plus_alloy.stl\n'}
+[16.759340] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_alloy.stl\n'}
+[16.759393] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_amber.stl\n'}
+[16.759444] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_carbon.stl\n'}
+[16.759486] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_drive.stl\n'}
+[16.759525] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/shoulder_steel.stl\n'}
+[16.759571] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_alloy.stl\n'}
+[16.759617] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_amber.stl\n'}
+[16.759663] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_carbon.stl\n'}
+[16.759703] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_drive.stl\n'}
+[16.759743] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/upper_arm_steel.stl\n'}
+[16.759784] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_alloy.stl\n'}
+[16.759832] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_amber.stl\n'}
+[16.759882] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_carbon.stl\n'}
+[16.759923] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/meshes/wrist_drive.stl\n'}
+[16.759964] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller//urdf/rm_arm.urdf\n'}
+[16.760005] (engineer_arm_controller) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_arm_controller/lib/engineer_arm_controller/engineer_arm_controller\n'}
+[16.771193] (engineer_arm_controller) StdoutLine: {'line': b'-- Set runtime path of "/zhongzhuang/install/engineer_arm_controller/lib/engineer_arm_controller/engineer_arm_controller" to ""\n'}
+[16.771343] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/ament_index/resource_index/package_run_dependencies/engineer_arm_controller\n'}
+[16.771457] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/ament_index/resource_index/parent_prefix_path/engineer_arm_controller\n'}
+[16.771542] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/ament_prefix_path.sh\n'}
+[16.771617] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/ament_prefix_path.dsv\n'}
+[16.771699] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/path.sh\n'}
+[16.771756] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/environment/path.dsv\n'}
+[16.771805] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.bash\n'}
+[16.771856] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.sh\n'}
+[16.771909] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.zsh\n'}
+[16.771950] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/local_setup.dsv\n'}
+[16.771994] (engineer_arm_controller) StdoutLine: {'line': b'-- Installing: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.dsv\n'}
+[16.772032] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/ament_index/resource_index/packages/engineer_arm_controller\n'}
+[16.772076] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/cmake/engineer_arm_controllerConfig.cmake\n'}
+[16.772118] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/cmake/engineer_arm_controllerConfig-version.cmake\n'}
+[16.772159] (engineer_arm_controller) StdoutLine: {'line': b'-- Up-to-date: /zhongzhuang/install/engineer_arm_controller/share/engineer_arm_controller/package.xml\n'}
+[16.773141] (engineer_arm_controller) CommandEnded: {'returncode': 0}
+[16.776026] (-) TimerEvent: {}
+[16.785466] (engineer_arm_controller) JobEnded: {'identifier': 'engineer_arm_controller', 'rc': 0}
+[16.786571] (-) EventReactorShutdown: {}

@@ -3,6 +3,7 @@
     
 #include <string>
 #include <termios.h>
+#include <cstdint>
 #include <iostream>
 
 using std::string;

@@ -1,0 +1,10 @@
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/uninstall.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/engineer_arm_controller_uninstall.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/engineer_arm_controller.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/test.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/edit_cache.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/rebuild_cache.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/list_install_components.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/install.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/install/local.dir
+/zhongzhuang/build/engineer_arm_controller/CMakeFiles/install/strip.dir

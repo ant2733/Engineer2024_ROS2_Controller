@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include "enumClass.hpp"
 
 class FSMState
@@ -20,3 +21,4 @@ class FSMState
 extern uint8_t robotarm_state_code;
 extern bool robotarm_ready;
 extern bool lift_ready;
+extern bool enable_legacy_rosbag_actions;

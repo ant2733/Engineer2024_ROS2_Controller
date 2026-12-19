@@ -692,6 +692,11 @@ CMakeFiles/sim.dir/src/ROS2_controller_thread.cpp.o: /zhongzhuang/engineer_arm_s
   /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/string__traits.hpp \
   /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp \
   /opt/ros/humble/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__struct.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__type_support.hpp \
   /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/get_package_share_directory.hpp \
   /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/visibility_control.h \
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_state.hpp \
@@ -707,6 +712,11 @@ CMakeFiles/sim.dir/src/ROS2_controller_thread.cpp.o: /zhongzhuang/engineer_arm_s
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__builder.hpp \
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__traits.hpp \
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/sucket_state.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__struct.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__builder.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__traits.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.hpp \
   /zhongzhuang/engineer_arm_sim/include/engineer_arm_sim/alg_pid.h \
   /zhongzhuang/engineer_arm_sim/include/engineer_arm_sim/drv_math.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/limits.h \
@@ -1660,6 +1670,11 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
   /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/string__traits.hpp \
   /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp \
   /opt/ros/humble/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__struct.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp \
+  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__type_support.hpp \
   /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/get_package_share_directory.hpp \
   /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/visibility_control.h \
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/joint_state.hpp \
@@ -1675,6 +1690,11 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__builder.hpp \
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__traits.hpp \
   /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/sucket_state.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__struct.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__builder.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__traits.hpp \
+  /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.hpp \
   /zhongzhuang/engineer_arm_sim/include/engineer_arm_sim/alg_pid.h \
   /zhongzhuang/engineer_arm_sim/include/engineer_arm_sim/drv_math.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/limits.h \
@@ -1721,6 +1741,10 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 
 /zhongzhuang/engineer_arm_sim/include/engineer_arm_sim/drv_math.h:
 
+/zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__builder.hpp:
+
+/zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/sucket_state.hpp:
+
 /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__type_support.hpp:
 
 /zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/joint_command__struct.hpp:
@@ -1743,6 +1767,10 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 
 /opt/ros/humble/include/ament_index_cpp/ament_index_cpp/get_package_share_directory.hpp:
 
+/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__traits.hpp:
+
+/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__struct.hpp:
+
 /opt/ros/humble/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
 
 /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp:
@@ -1762,6 +1790,8 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 /opt/ros/humble/include/rclcpp/rclcpp/wait_set_policies/dynamic_storage.hpp:
 
 /opt/ros/humble/include/rclcpp/rclcpp/parameter_service.hpp:
+
+/opt/ros/humble/include/std_msgs/std_msgs/msg/float64.hpp:
 
 /opt/ros/humble/include/rclcpp/rclcpp/parameter_event_handler.hpp:
 
@@ -1982,6 +2012,8 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 /usr/include/x86_64-linux-gnu/bits/signum-arch.h:
 
 /opt/ros/humble/include/rmw/rmw/security_options.h:
+
+/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__builder.hpp:
 
 /usr/include/c++/11/cerrno:
 
@@ -2261,6 +2293,8 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 
 /usr/include/x86_64-linux-gnu/bits/long-double.h:
 
+/zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__struct.hpp:
+
 /usr/include/c++/11/bits/shared_ptr.h:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/floating_point_range__traits.hpp:
@@ -2339,6 +2373,8 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/cpu_defines.h:
 
+/zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__traits.hpp:
+
 /usr/include/x86_64-linux-gnu/sys/single_threaded.h:
 
 /usr/include/c++/11/pstl/pstl_config.h:
@@ -2414,6 +2450,8 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 /usr/include/c++/11/bits/basic_string.h:
 
 /usr/include/c++/11/atomic:
+
+/zhongzhuang/install/engineer_msg/include/engineer_msg/engineer_msg/msg/detail/sucket_state__type_support.hpp:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter__builder.hpp:
 
@@ -2894,6 +2932,8 @@ CMakeFiles/sim.dir/src/sim.cpp.o: /zhongzhuang/engineer_arm_sim/src/sim.cpp \
 /opt/ros/humble/include/rcl/rcl/event_callback.h:
 
 /opt/ros/humble/include/tracetools/tracetools/tracetools.h:
+
+/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/float64__type_support.hpp:
 
 /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_descriptor__builder.hpp:
 

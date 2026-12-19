@@ -26,7 +26,15 @@ void FSMState_AutoTakeout2::enter()
          rmw_get_serialization_format()});
 
     reader_ = std::make_unique<rosbag2_cpp::readers::SequentialReader>();
-    reader_->open(storage_options, converter_options);
+    try {
+        reader_->open(storage_options, converter_options);
+    } catch (const std::exception& e) {
+        RCLCPP_ERROR(node->get_logger(), "Failed to open auto_takeout_2 bag: %s", e.what());
+        reader_.reset();
+        robotarm_state_code = 0x00;
+        fsm.setCommand(FSMCommand::CUSTOM_CONTROL);
+        return;
+    }
 
     if (reader_->has_next())
     {
@@ -51,6 +59,11 @@ void FSMState_AutoTakeout2::enter()
 
 void FSMState_AutoTakeout2::run()
 {
+    if (!reader_) {
+        robotarm_state_code = 0x00;
+        fsm.setCommand(FSMCommand::CUSTOM_CONTROL);
+        return;
+    }
     engineer_msg::msg::LiftState lift_state;
     engineer_msg::msg::SucketState sucket_state;
 

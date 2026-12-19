@@ -1,4 +1,6 @@
 #include "main.hpp"
+#include <atomic>
+#include <thread>
 
 // initialize a FSM
 FSM fsm;
@@ -200,11 +202,13 @@ void RobotArmStateCallback(const engineer_msg::msg::RobotArmState::SharedPtr msg
 }
 
 
-int main()
+int main(int argc, char** argv)
 {
     // initialize a ROS2 node
-    rclcpp::init(0, nullptr);
+    rclcpp::init(argc, argv);
     node = rclcpp::Node::make_shared("engineer_arm_controller");
+    enable_legacy_rosbag_actions =
+        node->declare_parameter<bool>("enable_legacy_rosbag_actions", false);
 
     // initialize a ROS2 service to set command for the FSM
     auto fsm_command_service = node->create_service<engineer_msg::srv::FSMCommand>("fsm_command",
@@ -261,9 +265,10 @@ int main()
 
     
     // start a new thread,initialize a timer to run the FSM, 20ms per loop
+    std::atomic<bool> running(true);
     std::thread fsm_thread([&](){
         rclcpp::Rate loop_rate(50);
-        while(rclcpp::ok()){
+        while(running.load() && rclcpp::ok()){
             fsm.run();
 
             engineer_msg::msg::RobotArmState auto_state;
@@ -277,5 +282,23 @@ int main()
 
     // spin the node
     rclcpp::spin(node);
-    rclcpp::shutdown();
+
+    // Stop and join FSM thread cleanly before shutting down ROS2 (prevents SIGABRT on exit)
+    running.store(false);
+    if (fsm_thread.joinable()) {
+        fsm_thread.join();
+    }
+
+    // Release ROS2 publishers/node while rclcpp context is still valid
+    joint_command_publisher.reset();
+    end_effector_publisher.reset();
+    robotarm_command_publisher.reset();
+    sucket_command_publisher.reset();
+    lift_command_publisher.reset();
+    node.reset();
+
+    if (rclcpp::ok()) {
+        rclcpp::shutdown();
+    }
+    return 0;
 }

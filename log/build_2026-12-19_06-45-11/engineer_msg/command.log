@@ -1,0 +1,4 @@
+Invoking command in '/zhongzhuang/build/engineer_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /zhongzhuang/build/engineer_msg -- -j12 -l12
+Invoked command in '/zhongzhuang/build/engineer_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /zhongzhuang/build/engineer_msg -- -j12 -l12
+Invoking command in '/zhongzhuang/build/engineer_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /zhongzhuang/build/engineer_msg
+Invoked command in '/zhongzhuang/build/engineer_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /zhongzhuang/build/engineer_msg

@@ -32,13 +32,14 @@ void FSMState_Defend::run()
         }
     }
 
-    //call the ROS2 joint_command_publisher to publish the joint command
+    // RM_Arm 正装紧凑防御姿态（已在 MuJoCo 中校验零碰撞且在关节限位内）
     engineer_msg::msg::JointCommand joint_command;
-    joint_command.position[0] = -0;
-    joint_command.position[1] = -1.0f;
-    joint_command.position[2] = M_PI / 2 + 0.5;
-    joint_command.position[3] = -0.5;
+    joint_command.position[0] = 0.0;
+    joint_command.position[1] = -0.95;
+    joint_command.position[2] = 0.85;
+    joint_command.position[3] = 0.0;
     joint_command.position[4] = 0.0;
+    joint_command.position[5] = 0.0;
     joint_command_publisher->publish(joint_command);
 
     //call the ROS2 sucket_publisher to publish the sucket state
